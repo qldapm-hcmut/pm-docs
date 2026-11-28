@@ -129,7 +129,7 @@ Giá trị của ASM-02, ASM-06, ASM-07 do PM chốt ngày 12/10 dựa trên đ�
   \item \textbf{Bằng chứng:} Client Interaction Log phải lưu trao đổi và mốc thời gian thực tế; không cần biên bản có chữ ký riêng (P06).
 \end{itemize}
 \begin{itemize}
-  \item \textbf{Công cụ:} GitHub, Jira và Google Sheet (mục~\ref{sec:1-7}); CI/CD do repo code đảm nhiệm.
+  \item \textbf{Công cụ:} GitHub, Jira và Google Sheet (mục~\ref{sec:1-7}); không dựng CI/CD (TV1 chốt 28/11, mục~\ref{sec:3-7}); triển khai bằng Docker local.
   \item \textbf{Ngân sách:} không có ngân sách bằng tiền; vận hành dùng gói miễn phí (ASM-05).
 \end{itemize}
 Stack kỹ thuật được nhóm chốt tại họp ngày 18/10: React cho giao diện, Go cho API, PostgreSQL cho cơ sở dữ liệu. Trong nhóm đã có thành viên từng học và làm dự án với Go.
@@ -373,18 +373,18 @@ TV5 & Backend, DevOps (Hà Cao Đức Minh) & Backend (Go) cùng TV3, codebase, 
 \bottomrule
 \endlastfoot
 GitHub (tổ chức \texttt{qldapm-hcmut}) & Kho mã nguồn (\texttt{ticket-system-uni-be}, \texttt{ticket-system-uni-fe}) và tài liệu quản lý (\texttt{pm-docs}); mỗi công việc làm trên nhánh riêng, đưa vào \texttt{main} qua Pull Request, quy định ít nhất một người khác review \\
-CI/CD của repo code & Kế hoạch: build và test chạy trong repo code, do người dựng repo thiết lập; nhóm không dựng CI riêng cho repo tài liệu. Đến 23/11 chưa có workflow CI ở hai repo code (mục~\ref{sec:3-5}) \\
+CI/CD & Không dựng: TV1 chốt ngày 28/11 bỏ hạng mục CI vì dự án còn nhỏ, chưa phức tạp đến mức cần build và test tự động; kiểm thử chạy bằng script của TV2 trong Docker (mục~\ref{sec:3-5}) \\
 Jira & Space Uni-Ticket-System (key SCRUM), theo dõi công việc bằng sprint hằng tuần với trạng thái Backlog, In Progress, Done; thẻ gắn mã activity; worklog làm dữ liệu actual effort \\
 Google Sheet Master & Client Log, Traceability, Estimates, Risk Register, Weekly Log, Time Tracking \\
 Chat và thư mục tài liệu & Báo tiến độ, vướng mắc; thư mục phân quyền cho nhóm \\
 \end{longtable}
 \endgroup
-Ban đầu nhóm dùng GitLab tự host (Merge Request) và Jenkins. Ngày 22/10 phát sinh I03 (mục~\ref{sec:3-4}): GitLab chạy trên máy cá nhân nên các thành viên khác chưa truy cập được. Ngày 30/10 nhóm chuyển sang GitHub (tổ chức \texttt{qldapm-hcmut}) và I03 chấm dứt; đưa vào \texttt{main} qua Pull Request có người review; nguyên tắc review và lưu bằng chứng giữ nguyên. Trước khi đưa repo tài liệu lên công khai (30/10) nhóm đã quét secret. CI/CD do người dựng repo code thiết lập nên nhóm không dựng Jenkins hay CI riêng cho repo tài liệu; quyết định ``CI dùng Jenkins'' (21/10) không còn áp dụng.
+Ban đầu nhóm dùng GitLab tự host (Merge Request) và Jenkins. Ngày 22/10 phát sinh I03 (mục~\ref{sec:3-4}): GitLab chạy trên máy cá nhân nên các thành viên khác chưa truy cập được. Ngày 30/10 nhóm chuyển sang GitHub (tổ chức \texttt{qldapm-hcmut}) và I03 chấm dứt; đưa vào \texttt{main} qua Pull Request có người review; nguyên tắc review và lưu bằng chứng giữ nguyên. Trước khi đưa repo tài liệu lên công khai (30/10) nhóm đã quét secret. nhóm không dựng Jenkins hay CI nào, kể cả cho repo tài liệu (TV1 chốt bỏ hạng mục CI ngày 28/11); quyết định ``CI dùng Jenkins'' (21/10) không còn áp dụng.
 
 Link board, Sheet và thư mục tài liệu ở Phụ lục~\ref{app:repository}. Hiện trạng đã kiểm tra đến 23/11: hai repo code và \texttt{pm-docs} đều công khai; \texttt{pm-docs} có 11 Pull Request, 10 đã merge và 1 đóng; \texttt{main} chưa bật bảo vệ nhánh (nhóm quyết định không bật, TV1 chốt 26/11; TV3 là chủ hai repo code) và chưa thấy phê duyệt của thành viên khác trên các PR backend gần nhất (mục~\ref{sec:3-5}, R24).
 
 \subsection*{Kiến trúc kỹ thuật}
-Stack được nhóm chốt tại CP2 ngày 18/10: frontend React (web responsive, không làm ứng dụng di động riêng theo Q09, Q10), backend Go, cơ sở dữ liệu PostgreSQL. Hình~\ref{fig:architecture} ánh xạ từng khối tới activity tạo ra nó; thiết kế bảng và hợp đồng API là sản phẩm của A25 (PD-02). Hình vẽ theo hiện trạng ngày 23/11: chạy bằng Docker Compose trên máy (hosting là Could, quyết định D3), đăng nhập Google OIDC kèm tài khoản mẫu cho demo (CR-03); phần chưa có hoặc chưa làm (email thông báo, workflow CI) vẽ nét đứt.
+Stack được nhóm chốt tại CP2 ngày 18/10: frontend React (web responsive, không làm ứng dụng di động riêng theo Q09, Q10), backend Go, cơ sở dữ liệu PostgreSQL. Hình~\ref{fig:architecture} ánh xạ từng khối tới activity tạo ra nó; thiết kế bảng và hợp đồng API là sản phẩm của A25 (PD-02). Hình vẽ theo hiện trạng ngày 23/11: chạy bằng Docker Compose trên máy (hosting là Could, quyết định D3), đăng nhập Google OIDC kèm tài khoản mẫu cho demo (CR-03); phần chưa có hoặc chưa làm (email thông báo, khối CI đã bỏ ngày 28/11) vẽ nét đứt.
 
 \begin{figure}[H]
 \centering

@@ -93,7 +93,7 @@ Chi phí & Tính bằng person-hours, không quy ra tiền (E04) & Như dòng ef
 \end{longtable}
 \endgroup
 
-Ba điểm rút ra từ dữ liệu hiện có: backend, do một người đảm nhận, hoàn thành sớm hơn lịch; frontend, hạ tầng CI và kiểm thử trễ và nằm trên đường găng; thầy đưa change event ngày 16/11 (mốc demo và viva sớm hơn) nên quỹ A38 đã dùng (mục~\ref{sec:3-6}). Các nhận định về nguyên nhân cần giờ thực tế để kiểm chứng.
+Ba điểm rút ra từ dữ liệu hiện có: backend, do một người đảm nhận, hoàn thành sớm hơn lịch; frontend và kiểm thử trễ và nằm trên đường găng; thầy đưa change event ngày 16/11 (mốc demo và viva sớm hơn) nên quỹ A38 đã dùng (mục~\ref{sec:3-6}). Các nhận định về nguyên nhân cần giờ thực tế để kiểm chứng.
 
 UAT nội bộ (A41) gồm lượt TV2 tự đi tay toàn bộ luồng ngày 24/11 và lượt E2E tự động trên \texttt{main} ngày 27/11; kịch bản và biên bản ở \texttt{docs/\allowbreak quality/\allowbreak uat/}.
 
@@ -146,11 +146,11 @@ TV1 là người nộp bài và nộp vào Chủ nhật 29/11/2026 (TV1 báo 26/
 \endlastfoot
 Bàn giao mã nguồn & Gắn tag bản phát hành trên hai repo code sau khi PR \#6 merge; ghi commit đã kiểm thử & TV1 nộp; 29/11 \\
 Bàn giao tài liệu & Đồng bộ \texttt{pm-docs} với Sheet và báo cáo; xuất báo cáo PDF (hai tag \texttt{baseline-v1.0}, \texttt{baseline-v2.0} đã gắn) & TV1; 29/11 \\
-Lưu trữ dữ liệu quản lý & Export Sheet master, Jira (issue và worklog), board, log CI nếu có vào \texttt{pm-docs} trước khi nộp & TV1; 29/11 \\
+Lưu trữ dữ liệu quản lý & Export Sheet master, Jira (issue và worklog), board vào \texttt{pm-docs} trước khi nộp & TV1; 29/11 \\
 Quyền truy cập & Sheet master (TV1 là chủ) và thư mục Drive hiện cho bất kỳ ai có link chỉnh sửa (R20): giới hạn lại sau khi nộp; xác nhận hai repo công khai (TV3 là chủ) không chứa khóa hoặc dữ liệu thật & TV1 (Sheet), TV3 (repo code); sau 29/11 \\
 Dữ liệu demo & Xóa token, dữ liệu thử và cơ sở dữ liệu tạm; không giữ khóa thật & TV1; 29/11 \\
 Phản hồi client & Client không ký biên bản (P06); ghi vào Client Log việc gửi link và báo cáo cho thầy, nếu thầy phản hồi & TV1; 29/11 \\
-Vấn đề còn mở & Danh sách defect và hạng mục chưa làm bàn giao kèm khuyến nghị (D01 đến D03 đã sửa; còn form sự kiện chỉ báo lỗi bằng toast, T-AUTH-01, T-CI-03, REQ-16 đến 20, email, CI) & TV1; 29/11 \\
+Vấn đề còn mở & Danh sách defect và hạng mục chưa làm bàn giao kèm khuyến nghị (D01 đến D03 đã sửa; còn form sự kiện chỉ báo lỗi bằng toast, T-AUTH-01, T-CI-03, REQ-16 đến 20, email; CI không dựng theo quyết định 28/11) & TV1; 29/11 \\
 \end{longtable}
 \endgroup
 
@@ -176,7 +176,7 @@ Nhóm không tổ chức họp riêng cho A44: các thành viên xem qua các b�
   \item \textbf{Hiểu nhầm mốc (I01).} Nhóm tưởng Milestone 1 là hạn nộp 11/10 trong khi là buổi trình bày 05/10, nên phải thu hẹp nội dung và dời Task~2. Bài học: đối chiếu mốc với nguồn chính thức (đề, thông báo trên lớp) và hỏi client ngay từ đầu thay vì suy luận.
   \item \textbf{Không log work từ đầu (I02).} Từ đầu dự án không ai ghi giờ trên Jira; đến 23/11 giờ thực tế vẫn thiếu nên không so sánh được effort (mục~\ref{sec:3-3}). Bài học: gắn việc ghi giờ vào nhịp tuần ngay từ tuần đầu, kiểm tra ở họp Chủ nhật, không thu hồi tưởng cuối kỳ.
   \item \textbf{Hạ tầng đặt trên máy cá nhân (I03).} GitLab tự host chạy trên máy của một người nên các thành viên khác không truy cập được; nhóm chuyển sang GitHub ngày 30/10. Bài học: chọn nền tảng dùng chung, truy cập được cho cả nhóm, trước khi giao việc phụ thuộc vào nó.
-  \item \textbf{Tiến độ lệch giữa các phần.} Backend do một người làm tiến sớm, trong khi frontend, CI và kiểm thử trễ và nằm trên đường găng (R15, R23, R24). Bài học: phụ thuộc vào một người và chuỗi găng cần theo dõi theo tuần bằng trạng thái thật, không theo trạng thái Jira vốn chưa cập nhật.
+  \item \textbf{Tiến độ lệch giữa các phần.} Backend do một người làm tiến sớm, trong khi frontend và kiểm thử trễ và nằm trên đường găng (R15, R23, R24). Bài học: phụ thuộc vào một người và chuỗi găng cần theo dõi theo tuần bằng trạng thái thật, không theo trạng thái Jira vốn chưa cập nhật.
   \item \textbf{Quy trình review và change request chưa được giữ.} Quy định ``ít nhất một người khác review'' chưa thấy thực hiện trên các PR backend gần nhất (mục~\ref{sec:3-5}); CR-02 và CR-03 được ghi nhận sau khi code đã làm (mục~\ref{sec:3-7}). Bài học: bật bảo vệ nhánh từ đầu và duyệt change request trước khi làm.
 \end{itemize}
 
@@ -215,7 +215,7 @@ Phần reflection của TV1 do AI soạn từ nhật ký dự án theo yêu cầ
   \item Không bắt buộc log work từ tuần đầu (I02), nên không có effort thực tế trước 21/10 và không so sánh được effort kế hoạch với thực tế.
   \item Theo dõi tiến độ dựa vào trạng thái Jira vốn lệch thực tế, nên biết muộn việc frontend chưa vào \texttt{main} (I05).
   \item Quy định review chéo và change request trước khi code không được giữ (I07, CR-02, CR-03 ghi sau khi code làm xong).
-  \item Phần lớn tài liệu và báo cáo có AI hỗ trợ (57 lần ghi ở Phụ lục~\ref{app:ai-declaration}); tôi phải duyệt từng phần, và vẫn chưa có vòng ước lượng chéo độc lập cho effort.
+  \item Phần lớn tài liệu và báo cáo có AI hỗ trợ (58 lần ghi ở Phụ lục~\ref{app:ai-declaration}); tôi phải duyệt từng phần, và vẫn chưa có vòng ước lượng chéo độc lập cho effort.
 \end{itemize}
 
 \textbf{Điều sẽ làm khác.}
