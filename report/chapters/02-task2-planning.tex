@@ -16,7 +16,7 @@ Sơ đồ là kết quả A15 (TV3, TV5); bộ mã M/S là mã sản phẩm chí
 
 \section{Mô tả sản phẩm (Product Descriptions)}
 \label{sec:2-2}
-Năm Product Description dưới đây mô tả các sản phẩm quyết định việc nghiệm thu và kiểm thử: S1, S21, S34, S41, S51 (mã theo PBS ở mục~\ref{sec:2-1}). Mỗi PD gồm các trường định danh, mục đích, nguồn tạo ra, thành phần, định dạng, tiêu chuẩn liên quan, tiêu chí chất lượng và phương pháp kiểm tra. Nội dung lấy từ tab Product Description của Sheet master; các PD được thành viên duyệt ngày 14/10, bổ sung ngày 20/10 theo phản hồi Q12, Q19, Q20 và stack đã chốt (React, Go, PostgreSQL).
+Năm Product Description dưới đây mô tả các sản phẩm quyết định việc nghiệm thu và kiểm thử: S1, S21, S34, S41, S51 (mã theo PBS ở mục~\ref{sec:2-1}; Bảng~\ref{tab:pd-01} đến~\ref{tab:pd-05}). Mỗi PD gồm các trường định danh, mục đích, nguồn tạo ra, thành phần, định dạng, tiêu chuẩn liên quan, tiêu chí chất lượng và phương pháp kiểm tra. Nội dung lấy từ tab Product Description của Sheet master; các PD được thành viên duyệt ngày 14/10, bổ sung ngày 20/10 theo phản hồi Q12, Q19, Q20 và stack đã chốt (React, Go, PostgreSQL).
 
 \subsection*{PD-01 -- S1 Validated Scope \& Requirements}
 \noindent\textit{TV2 duyệt 14/10; bổ sung Q12, Q19, Q20 ngày 20/10.}
@@ -127,7 +127,7 @@ Phương pháp và người kiểm tra & Review bởi TV1 và TV4; kết quả c
 \endgroup
 
 \subsection*{PD-05 -- S51 Deployed System}
-\noindent\textit{TV2 duyệt 14/10.}
+\noindent\textit{TV2 duyệt 14/10; TV2 đã kiểm (TV1 báo 29/11).}
 
 \begingroup\tblsetup\tblzebra
 \begin{longtable}{L{3.4cm}L{11.6cm}}
@@ -204,7 +204,7 @@ Khi đối chiếu PFD với mạng hoạt động, nhóm phát hiện các đi�
   \item \textbf{Spike QR:} A20 không còn chặn A24 (dựng codebase); A24 chờ A25 vì cần thiết kế và stack đã chốt; A20 phải xong trước A33 để kết quả spike là đầu vào của điểm danh (PM chốt 15/10).
 \end{itemize}
 
-Khi lập lịch ở A21 và san tải ở A50 (20/10), PM chọn thêm bốn thay đổi phụ thuộc trong các phương án AI đề xuất; nhóm xác nhận tại A23:
+Khi lập lịch ở A21 và san tải ở A50 (20/10), PM chọn thêm bốn thay đổi phụ thuộc trong các phương án AI đề xuất; nhóm xác nhận tại A23 ngày 25/10:
 \begin{itemize}
   \item \textbf{L8 -- gối đầu Increment 1:} A24, A28, A31 bắt đầu sau A25, A26 sau A24, không chờ A23; A27 chờ A23. Lý do: CP2 đã duyệt scope, điều kiện còn lại chỉ là lịch và tài nguyên.
   \item \textbf{L9 -- chuyển việc khỏi TV1:} TV2 thực hiện khoảng 19 giờ (A22, A43, phần kiểm thử của A42, A45), TV1 vẫn là owner và người duyệt; A34 làm chung TV3, TV5; A39 làm chung TV2, TV4.
@@ -244,7 +244,7 @@ M1 (A49) & 05/10/2026 (trình bày trên lớp) & Sáu mục Initiation \& Defin
 CP2 (A23) & 18/10/2026 (thực tế; kế hoạch 16/10; mốc nội bộ của nhóm) & Baseline V1.0: truy vết nhất quán, ước lượng có giả định, rủi ro có owner, lịch khả thi về tài nguyên; đã rà các điểm ảnh hưởng scope (A58) & Cả nhóm xác nhận, TV1 ký (client không duyệt toàn bộ baseline, P05) & Dùng float còn lại trong tuần nghỉ; Increment 1 vẫn bắt đầu 20/10 & Đạt có điều kiện; hạn hoàn tất điều kiện 23/10; họp chốt A23 ngày 25/10 (TV1 chốt 21/10) \\
 CP3 (A30) & 11--16/11/2026 (dự kiến theo lịch A21; kế hoạch ban đầu 01/11, trễ 15 ngày) & Increment 1 chạy end-to-end: đăng nhập, tạo sự kiện, đăng ký, hủy, danh sách chờ; test case đạt & TV2 (QA) & Ghi deviation, chuyển phần dở sang tuần sau, cắt phần Could khỏi Increment 2 &  \\
 CP4 (A51) & 09/11/2026 (Progress Check, cố định) & Theo Q21 (25/10): chưa bắt buộc hoàn thiện toàn bộ workflow (gồm QR check-in, báo cáo và CSV); phần đã xong phải demo chạy được; phần đang làm nêu tiến độ và kế hoạch; actual effort và lịch so với V1.0; sổ rủi ro cập nhật & Client (giảng viên) & Demo phần đã xong, trình bày deviation và kế hoạch khắc phục; dùng contingency (A38) &  \\
-CP5 (A41) & 01--05/12/2026 (dự kiến theo lịch A21; kế hoạch ban đầu 23--24/11, trễ 11 ngày) & Client nghiệm thu theo tiêu chí acceptance đã thống nhất & Client & Sửa trong tuần kế tiếp; mục chưa đạt ghi vào outstanding issues của kế hoạch đóng dự án &  \\
+CP5 (A41) & 01--05/12/2026 (dự kiến theo lịch A21; kế hoạch ban đầu 23--24/11, trễ 11 ngày) & Client nghiệm thu theo tiêu chí acceptance đã thống nhất (thực tế: UAT nội bộ do TV2 và TV1 làm, thầy xem demo trực tiếp) & Client (kế hoạch); TV2, TV1 (thực tế) & Sửa trong tuần kế tiếp; mục chưa đạt ghi vào outstanding issues của kế hoạch đóng dự án &  \\
 \end{longtable}
 \endgroup
 

@@ -1,12 +1,14 @@
 \chapter{Bàn giao và đánh giá (Task 4)}
 \label{chap:task4}
 
-Chương này tổng hợp từ bằng chứng đến 26/11 (kết quả kiểm thử của TV2, GitHub, Jira, Sheet). Ngày 28/11 TV2 cập nhật các phần về kiểm thử lại trên \texttt{main}, UAT (A41), kế hoạch bàn giao (A43) và reflection của TV2; mục còn thiếu dữ kiện giữ ghi chú \texttt{\textbackslash todo}. Khung chương do AI dựng ngày 23/11; phần đóng góp ở mục 4.6 và Phụ lục~\ref{app:contributions} do AI tổng hợp theo yêu cầu của TV1 (26/11); các lần dùng AI khai báo ở Phụ lục~\ref{app:ai-declaration}.
+Chương này tổng hợp từ bằng chứng đến 28/11 (kết quả kiểm thử của TV2, GitHub, Jira, Sheet). Khung chương do AI dựng ngày 23/11; TV2 cập nhật các phần về kiểm thử lại trên \texttt{main}, UAT (A41) và kế hoạch bàn giao (A43) ngày 28/11; phần đóng góp ở mục 4.6 và Phụ lục~\ref{app:contributions} do AI tổng hợp theo yêu cầu của TV1 (26/11); các lần dùng AI khai báo ở Phụ lục~\ref{app:ai-declaration}.
 
 \section{Bàn giao và phân loại phạm vi}
 \label{sec:4-1}
 
 \subsection*{Sản phẩm bàn giao}
+Bảng~\ref{tab:deliverables} liệt kê sản phẩm bàn giao và trạng thái của từng sản phẩm.
+
 \begingroup\tblsetup\tblzebra
 \begin{longtable}{L{4.2cm}L{4.4cm}L{4.4cm}}
 \caption{Sản phẩm bàn giao và trạng thái đến 28/11}\label{tab:deliverables}\\
@@ -22,7 +24,7 @@ Chương này tổng hợp từ bằng chứng đến 26/11 (kết quả kiểm 
 \endlastfoot
 Backend (Go, PostgreSQL) & \texttt{ticket-system-uni-be}, nhánh \texttt{main} & Có trên \texttt{main}; PR \#31 (import, admin CLI, email) hoãn, chưa merge \\
 Frontend (React) & \texttt{ticket-system-uni-fe} & Có trên \texttt{main}: PR \#6 và \#11 merge 26/11, PR \#12 (sửa D03) merge 27/11 \\
-Hướng dẫn chạy, tài khoản mẫu & Phụ lục~\ref{app:repository}; README hai repo & Có; TV2 dựng và chạy trên máy của TV2; chưa có người ngoài nhóm dựng từ máy sạch (PD-05) \\
+Hướng dẫn chạy, tài khoản mẫu & Phụ lục~\ref{app:repository}; README hai repo & Có; TV2 dựng và chạy trên máy của TV2; PD-05 đã được TV2 kiểm (TV1 báo 29/11) \\
 Kết quả kiểm thử, test case, defect & \texttt{pm-docs/\allowbreak docs/\allowbreak quality/} & Có kết quả CP3 và hồi quy 18--20/11, kiểm thử lại trên \texttt{main} 27/11; UAT nội bộ 24/11 và 27/11 \\
 Hồ sơ quản lý (PBS, PD, ước lượng, rủi ro, change request, log) & \texttt{pm-docs}, Sheet master, Jira & Có; Sheet và báo cáo còn vài chỗ lệch cần đồng bộ \\
 Baseline V1.0 & \texttt{pm-docs/\allowbreak docs/\allowbreak baseline/v1.0.pdf} & Có; dựng từ báo cáo 22/10 và biên bản A23, không phải bản chụp ngày 25/10 (Phụ lục~\ref{app:baselines}) \\
@@ -73,6 +75,8 @@ Bảng được cập nhật theo kết quả kiểm thử lại ngày 27/11 (m�
 \section{So sánh kế hoạch và thực tế}
 \label{sec:4-2}
 
+Bảng~\ref{tab:baseline-vs-actual} đặt baseline cạnh số liệu thực tế đến 28/11.
+
 \begingroup\tblsetup\tblzebra
 \begin{longtable}{L{2.2cm}L{4.4cm}L{6.4cm}}
 \caption{Baseline và thực tế đến 28/11}\label{tab:baseline-vs-actual}\\
@@ -97,12 +101,12 @@ Ba điểm rút ra từ dữ liệu hiện có: backend, do một người đả
 
 UAT nội bộ (A41) gồm lượt TV2 tự đi tay toàn bộ luồng ngày 24/11 và lượt E2E tự động trên \texttt{main} ngày 27/11; kịch bản và biên bản ở \texttt{docs/\allowbreak quality/\allowbreak uat/}.
 
-TV1 xác nhận ngày 28/11: UAT nội bộ \textbf{đạt có giới hạn}. TV2 chạy UAT, TV1 xác nhận qua review biên bản. Đạt: 13/13 ca chính E2E trên \texttt{main} sau FE PR \#12 và lượt TV2 tự đi tay ngày 24/11. Giới hạn: lượt ngày 24/11 không có ảnh, bản ghi từng ca hay người thứ hai xác nhận; U3 (form sự kiện) đạt một phần vì lỗi chỉ hiện ở toast, không ở từng trường; T-AUTH-01 chưa kiểm vì chưa có Google Client ID; T-CI-03 mới có một thiết bị; chưa có người ngoài nhóm dựng hệ thống từ máy sạch (PD-05).
+TV1 xác nhận ngày 28/11: UAT nội bộ \textbf{đạt có giới hạn}. TV2 chạy UAT, TV1 xác nhận qua review biên bản. Đạt: 13/13 ca chính E2E trên \texttt{main} sau FE PR \#12 và lượt TV2 tự đi tay ngày 24/11. Giới hạn: lượt ngày 24/11 không có ảnh, bản ghi từng ca hay người thứ hai xác nhận; U3 (form sự kiện) đạt một phần vì lỗi chỉ hiện ở toast, không ở từng trường; T-AUTH-01 chưa kiểm vì chưa có Google Client ID; T-CI-03 mới có một thiết bị; PD-05 (dựng hệ thống theo README) đã được TV2 kiểm theo TV1 báo ngày 29/11.
 
 \section{Đánh giá mục tiêu và MoE}
 \label{sec:4-3}
 
-Mục này tách hai câu hỏi: \emph{sản phẩm đã xong} (mục~\ref{sec:4-1}) và \emph{mục tiêu đã đạt}. Các số đo dưới đây lấy trong môi trường kiểm thử của nhóm, bằng dữ liệu tổng hợp và tài khoản demo; không có sinh viên hay sự kiện thật tham gia (P03) và các mốc hiện trạng 15 giây mỗi người và 20 phút mỗi sự kiện là giả định (ASM-07), nên mức cải thiện so với hiện trạng không được đo.
+Mục này tách hai câu hỏi: \emph{sản phẩm đã xong} (mục~\ref{sec:4-1}) và \emph{mục tiêu đã đạt}. Các số đo ở Bảng~\ref{tab:moe-eval} lấy trong môi trường kiểm thử của nhóm, bằng dữ liệu tổng hợp và tài khoản demo; không có sinh viên hay sự kiện thật tham gia (P03) và các mốc hiện trạng 15 giây mỗi người và 20 phút mỗi sự kiện là giả định (ASM-07), nên mức cải thiện so với hiện trạng không được đo.
 
 \begingroup\tblsetup\tblzebra
 \begin{longtable}{L{1.0cm}L{4.4cm}L{5.0cm}L{2.6cm}}
@@ -154,7 +158,7 @@ Vấn đề còn mở & Danh sách defect và hạng mục chưa làm bàn giao 
 \end{longtable}
 \endgroup
 
-TV2 soạn bản nháp kế hoạch bàn giao (A43) ngày 27/11 ở \texttt{docs/\allowbreak task4/\allowbreak 4.4-closure-handover.md}. Bản nháp ghi cách dựng lại hệ thống từ hai commit đã kiểm thử (backend \texttt{24e08ce}, frontend \texttt{ff9ea2d}) và đăng nhập bằng tài khoản demo, danh sách vấn đề còn lại, nơi lưu trữ, tài nguyên cần thu hồi và phần bàn giao của từng thành viên. Các mục về bản export cuối, quyền Sheet và người nhận bàn giao chờ TV1 xác nhận.
+TV2 soạn bản nháp kế hoạch bàn giao (A43) ngày 27/11 ở \texttt{docs/\allowbreak task4/\allowbreak 4.4-closure-handover.md}. Bản nháp ghi cách dựng lại hệ thống từ hai commit đã kiểm thử (backend \texttt{24e08ce}, frontend \texttt{ff9ea2d}) và đăng nhập bằng tài khoản demo, danh sách vấn đề còn lại, nơi lưu trữ, tài nguyên cần thu hồi và phần bàn giao của từng thành viên. Các mục về bản export cuối, quyền Sheet và bàn giao do TV1 thực hiện khi nộp ngày 29/11 (bảng trên).
 
 \section{Bài học kinh nghiệm}
 \label{sec:4-5}
@@ -174,7 +178,7 @@ Nhóm không tổ chức họp riêng cho A44: các thành viên xem qua các b�
 
 \begin{itemize}
   \item \textbf{Hiểu nhầm mốc (I01).} Nhóm tưởng Milestone 1 là hạn nộp 11/10 trong khi là buổi trình bày 05/10, nên phải thu hẹp nội dung và dời Task~2. Bài học: đối chiếu mốc với nguồn chính thức (đề, thông báo trên lớp) và hỏi client ngay từ đầu thay vì suy luận.
-  \item \textbf{Không log work từ đầu (I02).} Từ đầu dự án không ai ghi giờ trên Jira; đến 23/11 giờ thực tế vẫn thiếu nên không so sánh được effort (mục~\ref{sec:3-3}). Bài học: gắn việc ghi giờ vào nhịp tuần ngay từ tuần đầu, kiểm tra ở họp Chủ nhật, không thu hồi tưởng cuối kỳ.
+  \item \textbf{Không log work từ đầu (I02).} Từ đầu dự án không ai ghi giờ trên Jira; nhóm không thu giờ hồi tưởng, nên chỉ có giờ ghi trên Jira từ 21/10 và effort không so sánh được đầy đủ (mục~\ref{sec:3-3}). Bài học: gắn việc ghi giờ vào nhịp tuần ngay từ tuần đầu, kiểm tra ở họp Chủ nhật, không thu hồi tưởng cuối kỳ.
   \item \textbf{Hạ tầng đặt trên máy cá nhân (I03).} GitLab tự host chạy trên máy của một người nên các thành viên khác không truy cập được; nhóm chuyển sang GitHub ngày 30/10. Bài học: chọn nền tảng dùng chung, truy cập được cho cả nhóm, trước khi giao việc phụ thuộc vào nó.
   \item \textbf{Tiến độ lệch giữa các phần.} Backend do một người làm tiến sớm, trong khi frontend và kiểm thử trễ và nằm trên đường găng (R15, R23, R24). Bài học: phụ thuộc vào một người và chuỗi găng cần theo dõi theo tuần bằng trạng thái thật, không theo trạng thái Jira vốn chưa cập nhật.
   \item \textbf{Quy trình review và change request chưa được giữ.} Quy định ``ít nhất một người khác review'' chưa thấy thực hiện trên các PR backend gần nhất (mục~\ref{sec:3-5}); CR-02 và CR-03 được ghi nhận sau khi code đã làm (mục~\ref{sec:3-7}). Bài học: bật bảo vệ nhánh từ đầu và duyệt change request trước khi làm.
@@ -215,7 +219,7 @@ Phần reflection của TV1 do AI soạn từ nhật ký dự án theo yêu cầ
   \item Không bắt buộc log work từ tuần đầu (I02), nên không có effort thực tế trước 21/10 và không so sánh được effort kế hoạch với thực tế.
   \item Theo dõi tiến độ dựa vào trạng thái Jira vốn lệch thực tế, nên biết muộn việc frontend chưa vào \texttt{main} (I05).
   \item Quy định review chéo và change request trước khi code không được giữ (I07, CR-02, CR-03 ghi sau khi code làm xong).
-  \item Phần lớn tài liệu và báo cáo có AI hỗ trợ (58 lần ghi ở Phụ lục~\ref{app:ai-declaration}); tôi phải duyệt từng phần, và vẫn chưa có vòng ước lượng chéo độc lập cho effort.
+  \item Phần lớn tài liệu và báo cáo có AI hỗ trợ (59 lần ghi ở Phụ lục~\ref{app:ai-declaration}); tôi phải duyệt từng phần, và vẫn chưa có vòng ước lượng chéo độc lập cho effort.
 \end{itemize}
 
 \textbf{Điều sẽ làm khác.}

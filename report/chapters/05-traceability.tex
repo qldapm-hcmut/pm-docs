@@ -1,11 +1,11 @@
 \chapter{Ma trận truy vết}
 \label{chap:traceability}
 
-Mỗi dòng nối một chuỗi Objective $\rightarrow$ Requirement/Product $\rightarrow$ Activity $\rightarrow$ Resource $\rightarrow$ Risk $\rightarrow$ Test $\rightarrow$ Checkpoint bằng mã định danh. Mã objective theo Bảng~\ref{tab:objectives}, mã yêu cầu theo Bảng~\ref{tab:moscow}, mã sản phẩm S theo PBS (mục~\ref{sec:2-1}), activity theo mạng hoạt động (mục~\ref{sec:2-4}), rủi ro theo Bảng~\ref{tab:risk-high} và~\ref{tab:risk-activity}, checkpoint theo Bảng~\ref{tab:checkpoints}. Ma trận lấy từ tab Traceability của Sheet master (bản export 22/10); cột người duyệt là thành viên xác nhận dòng đó.
+Mỗi dòng của Bảng~\ref{tab:traceability} nối một chuỗi Objective $\rightarrow$ Requirement/Product $\rightarrow$ Activity $\rightarrow$ Resource $\rightarrow$ Risk $\rightarrow$ Test $\rightarrow$ Checkpoint bằng mã định danh. Mã objective theo Bảng~\ref{tab:objectives}, mã yêu cầu theo Bảng~\ref{tab:moscow}, mã sản phẩm S theo PBS (mục~\ref{sec:2-1}), activity theo mạng hoạt động (mục~\ref{sec:2-4}), rủi ro theo Bảng~\ref{tab:risk-high} và~\ref{tab:risk-activity}, checkpoint theo Bảng~\ref{tab:checkpoints}. Ma trận lấy từ tab Traceability của Sheet master (bản export 22/10); cột người duyệt là thành viên xác nhận dòng đó.
 
 Bốn dòng (O4 và S42) do TV1 duyệt ngày 23/11 (ghi trong cột người duyệt của Sheet, tab chưa có cột ngày duyệt riêng). Cột Resource đã đối chiếu với owner ở tab Activity ngày 20/10. Ba dòng điểm danh (REQ-10 QR, REQ-11 nhập mã và thủ công, REQ-10 giao diện) ghi CP5 theo Q21, khớp tab Traceability của Sheet (kiểm 23/11).
 
-Mã test trong ma trận trùng với bộ 35 test case TV2 chốt ngày 19/11 (\texttt{docs/\allowbreak quality/\allowbreak test-cases.md}), nên mỗi dòng đều có test mang mã hiện hành. Trạng thái chạy đến 23/11 (mục~\ref{sec:3-5}): toàn bộ ca đã chạy đạt, trừ T-AUTH-04 (dòng REQ-04) và T-WL-03 (dòng REQ-07 đến 09) không đạt, và T-AUTH-01 (dòng REQ-01, REQ-02) chưa chạy; T-UI-01, T-DEP-01 và phần giao diện của T-INT-01 đến 03 mới chạy trên nhánh PR \#6 của frontend, chưa chạy trên \texttt{main}.
+Mã test trong ma trận trùng với bộ 35 test case TV2 chốt ngày 19/11 (\texttt{docs/\allowbreak quality/\allowbreak test-cases.md}), nên mỗi dòng đều có test mang mã hiện hành. Trạng thái chạy đến 27/11 (mục~\ref{sec:3-5}): toàn bộ ca đã chạy đều đạt sau lượt kiểm thử lại trên \texttt{main}; T-AUTH-01 (dòng REQ-01, REQ-02) chưa chạy vì chưa có Google Client ID; T-UI-01 (quét QR thật) mới đo trên một điện thoại ngày 19/11, chưa đo lại trên \texttt{main}. Ma trận không có dòng cho REQ-16 đến REQ-20 (Should, Could) vì các yêu cầu này không có activity riêng và test case trong baseline V1.0.
 
 \begin{landscape}
 \begingroup\tblsetup\tblzebra

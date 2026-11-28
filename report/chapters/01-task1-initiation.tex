@@ -4,7 +4,7 @@
 \section{Tham vấn client và Client Interaction Log}
 \label{sec:1-1}
 
-Thầy Nguyễn Minh Tâm đóng vai client của dự án (P01). Các vòng trao đổi đến thời điểm hiện tại:
+Thầy Nguyễn Minh Tâm đóng vai client của dự án (P01). Các vòng trao đổi đến thời điểm hiện tại được tóm tắt ở Bảng~\ref{tab:client-rounds}; toàn văn câu hỏi và trả lời nằm ở Phụ lục~\ref{app:client-log} (Bảng~\ref{tab:client-log}).
 
 \begingroup\tblsetup\tblzebra
 \begin{longtable}{L{1.6cm}L{3.2cm}L{3.2cm}L{6.0cm}}
@@ -110,8 +110,8 @@ ASM-01 & Quy trình hiện tại dùng form/bảng tính, có một số bước
 ASM-02 & Không có số liệu sử dụng thực tế (Q06). Nhóm giả định để thiết kế và kiểm thử: khoảng 20 sự kiện mỗi tháng trên toàn hệ thống; trung bình 100 và tối đa 500 người đăng ký mỗi sự kiện; tối đa 50 lượt check-in đồng thời; tối đa 100 lượt đăng ký đồng thời khi mở đăng ký. & Q06 & Giả định của nhóm; client cho phép \\
 ASM-03 & Hạn chót hủy đăng ký: mốc cố định 24 giờ trước giờ bắt đầu sự kiện, áp dụng toàn hệ thống; sau mốc này sinh viên liên hệ Organizer. & Q04, Q13 & Client đồng ý (08/10) \\
 ASM-04 & Admin hệ thống thực hiện việc duyệt, không tách role riêng; Organizer không tự duyệt sự kiện của mình. Mô hình: Student / Organizer / Admin. & Q01, Q12 & Client đồng ý nguyên tắc (08/10) \\
-ASM-05 & Nếu cần hosting, nhóm dùng gói miễn phí hoặc môi trường tương đương vì client không đặt ràng buộc hosting. & Q09 & Giả định của nhóm; client không ràng buộc \\
-ASM-06 & Tài khoản trường được mô phỏng bằng tài khoản mẫu có email trường (dạng \texttt{mã@hcmut.edu.vn}) và mật khẩu cục bộ, đủ ba vai trò Student, Organizer, Admin; không kết nối hệ thống của trường. & Q02 & Giả định của nhóm; client cho phép \\
+ASM-05 & Nếu cần hosting, nhóm dùng gói miễn phí hoặc môi trường tương đương vì client không đặt ràng buộc hosting. & Q09 & Giả định của nhóm; client không ràng buộc. Ngày 16/11 đổi sang chạy local bằng Docker (D3, mục~\ref{sec:3-7}); chi phí vận hành bằng tiền vẫn là 0 VND \\
+ASM-06 & Tài khoản trường được mô phỏng bằng tài khoản mẫu có email trường (dạng \texttt{mã@hcmut.edu.vn}) và mật khẩu cục bộ, đủ ba vai trò Student, Organizer, Admin; không kết nối hệ thống của trường. Theo CR-03 (16/11) repo code còn có đăng nhập Google OIDC kiểm tra domain \texttt{hcmut.edu.vn}; tài khoản mẫu dùng cho local và demo (mục~\ref{sec:3-7}). & Q02 & Giả định của nhóm; client cho phép \\
 ASM-07 & Mốc hiện trạng để so sánh MoE: điểm danh thủ công khoảng 15 giây mỗi người; tổng hợp sau sự kiện khoảng 20 phút mỗi sự kiện (O2, O3). Đây là số do nhóm đặt, không phải số đo thực. & Q07 & Giả định của nhóm; client cho phép \\
 ASM-08 & Mô hình điểm danh: mỗi đăng ký có một mã QR riêng, sinh viên mở trên trang \enquote{Đăng ký của tôi} và xuất trình; Organizer quét bằng thiết bị của mình. Sinh viên không tự điểm danh; nhập mã hoặc xác nhận thủ công cũng do Organizer thực hiện. & Q03 & Giả định của nhóm (TV1 chốt 01/11); Q03 không quy định bên nào sinh mã \\
 \end{longtable}
@@ -271,6 +271,8 @@ Q01 quyết định luồng duyệt sự kiện; Q02 giới hạn scope xác th�
 
 \subsection*{Trách nhiệm ra quyết định}
 
+Bảng~\ref{tab:decision-rights} tóm tắt ai quyết định từng loại việc trong dự án.
+
 \begingroup\tblsetup\tblzebra
 \begin{longtable}{L{6.0cm}L{4.0cm}L{4.0cm}}
 \caption{Trách nhiệm ra quyết định}\label{tab:decision-rights}\\
@@ -337,6 +339,8 @@ Tài liệu nguồn của phân tích này (A09) chưa ghi nhận thay đổi n�
 
 Nhóm phân vai lại tại họp ngày 18/10: TV1 phụ trách toàn bộ sản phẩm quản trị và báo cáo; TV2 kiểm thử; TV3 và TV5 backend; TV4 frontend. Các sản phẩm quản trị làm trước 18/10 vẫn ghi đúng người đã thực hiện theo phân công cũ.
 
+Vai trò và trách nhiệm của từng thành viên ở Bảng~\ref{tab:roles}.
+
 \begingroup\tblsetup\tblzebra
 \begin{longtable}{L{1.2cm}L{4.0cm}L{8.8cm}}
 \caption{Vai trò và trách nhiệm}\label{tab:roles}\\
@@ -381,7 +385,7 @@ Chat và thư mục tài liệu & Báo tiến độ, vướng mắc; thư mục 
 \endgroup
 Ban đầu nhóm dùng GitLab tự host (Merge Request) và Jenkins. Ngày 22/10 phát sinh I03 (mục~\ref{sec:3-4}): GitLab chạy trên máy cá nhân nên các thành viên khác chưa truy cập được. Ngày 30/10 nhóm chuyển sang GitHub (tổ chức \texttt{qldapm-hcmut}) và I03 chấm dứt; đưa vào \texttt{main} qua Pull Request có người review; nguyên tắc review và lưu bằng chứng giữ nguyên. Trước khi đưa repo tài liệu lên công khai (30/10) nhóm đã quét secret. nhóm không dựng Jenkins hay CI nào, kể cả cho repo tài liệu (TV1 chốt bỏ hạng mục CI ngày 28/11); quyết định ``CI dùng Jenkins'' (21/10) không còn áp dụng.
 
-Link board, Sheet và thư mục tài liệu ở Phụ lục~\ref{app:repository}. Hiện trạng đã kiểm tra đến 23/11: hai repo code và \texttt{pm-docs} đều công khai; \texttt{pm-docs} có 11 Pull Request, 10 đã merge và 1 đóng; \texttt{main} chưa bật bảo vệ nhánh (nhóm quyết định không bật, TV1 chốt 26/11; TV3 là chủ hai repo code) và chưa thấy phê duyệt của thành viên khác trên các PR backend gần nhất (mục~\ref{sec:3-5}, R24).
+Link board, Sheet và thư mục tài liệu ở Phụ lục~\ref{app:repository}. Hiện trạng đã kiểm tra đến 28/11: hai repo code và \texttt{pm-docs} đều công khai; \texttt{pm-docs} có 18 Pull Request, 17 đã merge và 1 đóng; \texttt{main} chưa bật bảo vệ nhánh (nhóm quyết định không bật, TV1 chốt 26/11; TV3 là chủ hai repo code) và chưa thấy phê duyệt của thành viên khác trên các PR backend gần nhất (mục~\ref{sec:3-5}, R24).
 
 \subsection*{Kiến trúc kỹ thuật}
 Stack được nhóm chốt tại CP2 ngày 18/10: frontend React (web responsive, không làm ứng dụng di động riêng theo Q09, Q10), backend Go, cơ sở dữ liệu PostgreSQL. Hình~\ref{fig:architecture} ánh xạ từng khối tới activity tạo ra nó; thiết kế bảng và hợp đồng API là sản phẩm của A25 (PD-02). Hình vẽ theo hiện trạng ngày 23/11: chạy bằng Docker Compose trên máy (hosting là Could, quyết định D3), đăng nhập Google OIDC kèm tài khoản mẫu cho demo (CR-03); phần chưa có hoặc chưa làm (email thông báo, khối CI đã bỏ ngày 28/11) vẽ nét đứt.
@@ -433,6 +437,8 @@ Dự án được quản lý theo sản phẩm (product-based): nhóm có thể 
 \end{itemize}
 
 \subsection*{Lựa chọn vòng đời}
+Bảng~\ref{tab:lifecycle} so sánh các cách tiếp cận vòng đời nhóm đã cân nhắc.
+
 \begingroup\tblsetup\tblzebra
 \begin{longtable}{L{3.0cm}L{11.0cm}}
 \caption{So sánh các cách tiếp cận vòng đời}\label{tab:lifecycle}\\
