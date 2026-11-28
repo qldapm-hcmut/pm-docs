@@ -256,10 +256,10 @@ Tích hợp & T-INT-01 đến 03 & 3 đạt (API 18/11, UI 19/11 trên nhánh PR
 
 \textbf{Đối chiếu tiêu chí đo.} T-RP-03 với bộ 500 đăng ký (250 đã check-in): summary và hai file CSV khớp dữ liệu nguồn, tổng thời gian 0,040 giây (tiêu chí O3: không quá 30 giây). T-CI-03 trên Android 10, Chrome qua Wi-Fi LAN, 5 Student, 5 lượt quét liên tiếp đều thành công; khoảng cách giữa hai lượt thành công gồm cả thao tác chuyển mã có trung vị 2,31 giây, lớn nhất 2,55 giây (tiêu chí O2: trung vị không quá 5 giây; PD-03: dưới 10 giây mỗi lượt). Mẫu chỉ có một thiết bị nên chưa đủ theo kế hoạch ba thiết bị.
 
-\textbf{Defect mở.}
+\textbf{Defect (trạng thái đến 27/11).}
 \begin{itemize}
-  \item \textbf{D01 (mức cao, T-WL-03):} khi lưu thông báo \texttt{PROMOTED} thất bại, API hủy đăng ký trả 500 và hoàn tác cả hủy lẫn chuyển người đầu hàng chờ. Q14 quy định lỗi thông báo vẫn tính là đã đăng ký. Test tích hợp có sẵn của backend xác nhận đúng hành vi hoàn tác nên vẫn đạt; defect nằm ở việc kỳ vọng đó khác Q14. PR \#35 (TV3, 23/11) sửa theo hướng giữ việc chuyển người chờ khi lưu thông báo lỗi (ghi trong savepoint, chỉ bỏ thông báo và ghi cảnh báo), kèm test tích hợp; PR chưa có review của thành viên khác, T-WL-03 chưa được chạy lại và \texttt{defects.md} vẫn ghi mở.
-  \item \textbf{D02 (mức thấp, T-AUTH-04):} người tạo sự kiện kiêm Admin bị chặn tự duyệt đúng quy tắc nhưng nhận mã \texttt{FORBIDDEN} thay cho \texttt{SELF\_APPROVAL\_NOT\_ALLOWED}. PR \#34 (22/11) sửa mã lỗi này; chưa chạy lại và \texttt{defects.md} vẫn ghi mở.
+  \item \textbf{D01 (mức cao, T-WL-03):} khi lưu thông báo \texttt{PROMOTED} thất bại, API hủy đăng ký trả 500 và hoàn tác cả hủy lẫn chuyển người đầu hàng chờ. Q14 quy định lỗi thông báo vẫn tính là đã đăng ký. Test tích hợp có sẵn của backend xác nhận đúng hành vi hoàn tác nên vẫn đạt; defect nằm ở việc kỳ vọng đó khác Q14. PR \#35 (TV3, 23/11) sửa theo hướng giữ việc chuyển người chờ khi lưu thông báo lỗi (ghi trong savepoint, chỉ bỏ thông báo và ghi cảnh báo), kèm test tích hợp; PR chưa có review của thành viên khác. TV2 kiểm lại ngày 27/11 trên \texttt{main}: T-WL-03 đạt, D01 đóng.
+  \item \textbf{D02 (mức thấp, T-AUTH-04):} người tạo sự kiện kiêm Admin bị chặn tự duyệt đúng quy tắc nhưng nhận mã \texttt{FORBIDDEN} thay cho \texttt{SELF\_APPROVAL\_NOT\_ALLOWED}. PR \#34 (22/11) sửa mã lỗi này. TV2 kiểm lại ngày 27/11 trên \texttt{main}: T-AUTH-04 đạt, D02 đóng.
 \end{itemize}
 
 \textbf{Quan sát ngoài bộ test case} (không tính là không đạt): frontend chưa gọi \texttt{GET /me/notifications} nên chưa có màn hình thông báo trong ứng dụng trong khi Q22 coi đây là Must của MVP; banner check-in trùng hiển thị UUID thay vì tên; form sửa chưa hiện lý do từ chối; backend bỏ qua \texttt{comment} khi duyệt.
@@ -270,7 +270,7 @@ Tích hợp & T-INT-01 đến 03 & 3 đạt (API 18/11, UI 19/11 trên nhánh PR
 
 \textbf{Đối chiếu tiêu chí chất lượng.} Quality plan đặt tiêu chí increment đạt là 100\% ca Must trong phạm vi đã chạy đều đạt và không còn defect nghiêm trọng mở. Sau lượt 27/11 không còn ca nào không đạt và không còn defect mở, nhưng T-AUTH-01 vẫn chưa chạy, nên chưa ghi increment đạt theo tiêu chí này; phân loại ca nào là Must do TV2 và TV1 chốt.
 
-\todo{Điền khi có: kết quả T-AUTH-01 nếu có Google Client ID; đo T-CI-03 thêm thiết bị.}
+Hai hạng mục chưa kiểm hết đến thời điểm nộp: T-AUTH-01 chưa chạy vì nhóm chưa có \texttt{GOOGLE\_CLIENT\_ID} (bản demo dùng \texttt{AUTH\_MODE=local} theo CR-03); T-CI-03 mới đo trên một điện thoại ngày 19/11, lượt 27/11 chỉ dùng Chrome không camera và camera giả, không đo thiết bị thật.
 
 \section{Phản hồi change event}
 \label{sec:3-6}
