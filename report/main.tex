@@ -68,31 +68,6 @@
 \renewcommand{\footrulewidth}{0.3pt}
 \fancypagestyle{plain}{}
 
-% Ghi chú việc cần điền: khung nền vàng nhạt, chữ nghiêng (khối trong đoạn, nội dòng trong ô bảng).
-\definecolor{todobg}{RGB}{255,248,196}
-\newcommand{\todo}[1]{%
-  \ifvmode
-    \par\noindent\colorbox{todobg}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\itshape\small Cần điền: #1}}\par
-  \else
-    \colorbox{todobg}{\itshape\small #1}%
-  \fi}
-
-% Ghi chú rà soát bản nháp: cam = cần kiểm tra lại (đã có nội dung nhưng chưa chắc/nháp AI); đỏ hồng = cần nhóm chốt.
-\definecolor{checkbg}{RGB}{255,213,153}
-\definecolor{decidebg}{RGB}{255,189,196}
-\newcommand{\kiemtra}[1]{%
-  \ifvmode
-    \par\noindent\colorbox{checkbg}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\small\textbf{Cần kiểm tra lại:} #1}}\par
-  \else
-    \colorbox{checkbg}{\small #1}%
-  \fi}
-\newcommand{\chot}[1]{%
-  \ifvmode
-    \par\noindent\colorbox{decidebg}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\small\textbf{Cần chốt:} #1}}\par
-  \else
-    \colorbox{decidebg}{\small\textbf{#1}}%
-  \fi}
-
 % Đánh số tới subsubsection, mục lục tới section.
 \setcounter{secnumdepth}{3}
 \setcounter{tocdepth}{1}
@@ -145,18 +120,18 @@ Giảng viên: Nguyễn Minh Tâm
 \hline
 1 & Nguyễn Đức Nghĩa & 2312266 & Project Manager \\
 \hline
-2 & Ngô Thanh Hùng & 2311289 & BA / QA \\
+2 & Ngô Thanh Hùng & 2311289 & Tester \\
 \hline
 3 & Phan Huy Quang Minh & 2312105 & Tech Lead, Backend \\
 \hline
 4 & Nguyễn Đắc Nghĩa & 2312265 & Frontend \\
 \hline
-5 & Hà Cao Đức Minh & 2312059 & Fullstack, DevOps \\
+5 & Hà Cao Đức Minh & 2312059 & Backend, DevOps \\
 \hline
 \end{tabular}
 
 \vfill
-Thành phố Hồ Chí Minh, tháng 12 năm 2026
+Thành phố Hồ Chí Minh, tháng 11 năm 2026
 \end{center}
 \end{titlepage}
 
@@ -169,11 +144,6 @@ Thành phố Hồ Chí Minh, tháng 12 năm 2026
 \cleardoublepage\phantomsection
 \addcontentsline{toc}{chapter}{Danh mục bảng}
 \listoftables
-\clearpage
-\noindent\textbf{Chú giải ghi chú trong bản nháp} (xóa trang này và mọi ghi chú màu trước khi nộp):\par\medskip
-\noindent\colorbox{todobg}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\itshape \small Vàng -- Cần điền: chưa có dữ liệu, phải bổ sung.}}\par\smallskip
-\noindent\colorbox{checkbg}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\small Cam -- Cần kiểm tra lại: đã có nội dung nhưng là bản nháp AI, số chưa khớp hoặc cần người phụ trách xác nhận.}}\par\smallskip
-\noindent\colorbox{decidebg}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\small Đỏ hồng -- Cần chốt: nhóm phải ra quyết định trước khi hoàn thiện mục này.}}\par\smallskip
 \clearpage
 
 % ===================== NỘI DUNG CHÍNH =====================
