@@ -37,11 +37,17 @@ Xóa nháp, Organizer hủy thay, hợp đồng phản hồi đăng ký, refresh
 \end{longtable}
 \endgroup
 
-\textbf{Frontend.} Nhánh \texttt{main} của \texttt{ticket-system-uni-fe} chỉ có phần khung (PR \#1, 02/11). Các màn hình đăng nhập, sự kiện, đăng ký và check-in (PR \#2--\#5, 02/11) được merge vào nhánh xếp chồng nên không nằm trên \texttt{main}; PR \#6 (12/11) tích hợp luồng, thêm Dockerfile và cấu hình nginx, đang mở, mục tiêu merge trước 19/11.
+\textbf{Frontend.} Đến 02/11, \texttt{main} của \texttt{ticket-system-uni-fe} chỉ có phần khung (PR \#1); các màn hình đăng nhập, sự kiện, đăng ký và check-in (PR \#2--\#5) nằm ở nhánh xếp chồng. PR \#6 (TV5, mở 12/11) tích hợp luồng, thêm Dockerfile và cấu hình nginx, merge ngày 26/11, trễ 7 ngày so với hạn 19/11. TV4 mở 5 PR giao diện ngày 25/11; PR \#7 và \#11 merge ngày 26/11, các commit của \#8 đến \#10 vào \texttt{main} qua nhánh xếp chồng của \#11 và ba PR này đóng. FE PR \#12 (TV2, merge 27/11) sửa D03, lỗi trang check-in trắng khi camera không chạy (mục~\ref{sec:3-5}).\textbf{Chưa có hoặc chưa hoàn tất.} Email thông báo chưa nằm trên \texttt{main} (Q22: email là Should); PR \#31 (import sinh viên, admin CLI, email) được hoãn theo quyết định TV1 ngày 16/11 và vẫn mở; PR \#28 (đăng nhập demo, kiểm tra lịch sự kiện) đã merge ngày 15/11. Chưa có workflow CI ở cả hai repo; kết quả kiểm thử nằm ở mục~\ref{sec:3-5}.
 
-\textbf{Chưa có hoặc chưa hoàn tất.} Email thông báo chưa nằm trên \texttt{main} (Q22: email là Should); PR \#31 (import sinh viên, admin CLI, email) được hoãn theo quyết định TV1 ngày 16/11 và vẫn mở; PR \#28 (đăng nhập demo, kiểm tra lịch sự kiện) đã merge ngày 15/11. Chưa có workflow CI ở cả hai repo; kết quả kiểm thử nằm ở mục~\ref{sec:3-5}.
+Hình~\ref{fig:demo-screens} là ảnh chụp từ lượt kiểm thử E2E của TV2 trên bản \texttt{main} ngày 27/11 (dữ liệu demo). Repo code ban đầu có tên \texttt{ticket-system-uni} trong các tài liệu cũ; hiện là hai repo \texttt{ticket-system-uni-be} và \texttt{ticket-system-uni-fe}, PR đầu tiên của repo frontend là ngày 02/11 và tên cũ không còn trong tổ chức (kiểm ngày 16/11); ngày tách repo chưa có xác nhận.
 
-\todo{Ảnh chụp màn hình bản demo và kết quả chạy kịch bản end-to-end khi TV3, TV2 xác nhận; ghi lại lịch sử đổi tên repo từ \texttt{ticket-system-uni} sang hai repo hiện tại.}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.46\linewidth]{image/e2e-ve-cua-toi.png}\hfill
+\includegraphics[width=0.46\linewidth]{image/e2e-checkin-nhap-ma.png}
+\caption{Ảnh chụp từ E2E trên \texttt{main} (27/11): ``Vé của tôi'' của sinh viên (trái) và màn nhập mã check-in của Organizer sau khi sửa D03 (phải)}
+\label{fig:demo-screens}
+\end{figure}
 
 \section{Nhật ký hằng tuần}
 \label{sec:3-2}
@@ -60,13 +66,13 @@ Cột effort thực tế trong weekly log còn trống cho đến khi thu xong g
 
 \section{So sánh kế hoạch và thực tế}
 \label{sec:3-3}
-Cột \enquote{Thực tế} lấy từ ngày merge trên GitHub, kết quả kiểm thử của TV2 và trạng thái Jira (cập nhật 26/11); ngày merge không chứng minh chức năng đã được kiểm thử. Effort thực tế chỉ tính từ worklog Jira (từ 21/10); giờ hồi tưởng trước đó nhóm thống nhất để trống vì không ai nhớ (I02), nên effort chưa so sánh được đầy đủ.
+Cột \enquote{Thực tế} lấy từ ngày merge trên GitHub, kết quả kiểm thử của TV2 và trạng thái Jira (cập nhật 28/11); ngày merge không chứng minh chức năng đã được kiểm thử. Effort thực tế chỉ tính từ worklog Jira (từ 21/10); giờ hồi tưởng trước đó nhóm thống nhất để trống vì không ai nhớ (I02), nên effort chưa so sánh được đầy đủ.
 
-Bảng~\ref{tab:plan-actual} so sánh lịch Baseline V1.0 (lịch A21 chạy lại 21/10) với thực tế đến 26/11.
+Bảng~\ref{tab:plan-actual} so sánh lịch Baseline V1.0 (lịch A21 chạy lại 21/10) với thực tế đến 28/11.
 
 \begingroup\tblsetup\tblzebra
 \begin{longtable}{L{2.2cm}L{2.6cm}L{4.4cm}L{4.0cm}}
-\caption{Lịch kế hoạch và thực tế đến 26/11}\label{tab:plan-actual}\\
+\caption{Lịch kế hoạch và thực tế đến 28/11}\label{tab:plan-actual}\\
 \toprule
 \rowcolor{tblheadbg}\textbf{Activity} & \textbf{Kế hoạch V1.0} & \textbf{Thực tế} & \textbf{Nhận xét} \\
 \midrule
@@ -77,28 +83,28 @@ Bảng~\ref{tab:plan-actual} so sánh lịch Baseline V1.0 (lịch A21 chạy l�
 \endhead
 \bottomrule
 \endlastfoot
-A26 Đăng nhập, phân quyền & 29--30/10 & Backend merge 28--29/10 (PR \#4--\#8) & Sớm 1 ngày; giao diện chưa trên \texttt{main} \\
+A26 Đăng nhập, phân quyền & 29--30/10 & Backend merge 28--29/10 (PR \#4--\#8) & Sớm 1 ngày (backend); giao diện vào \texttt{main} ngày 26/11 \\
 A27 Quản lý sự kiện & 31/10--04/11 & Backend merge 29/10--05/11 (PR \#9, \#10, \#12, \#16, \#20, \#22) & Trong kế hoạch \\
 A29 Đăng ký, hủy & 05--07/11 & Backend merge 30/10 (PR \#11) & Sớm khoảng 6 ngày (backend) \\
 A62 Danh sách chờ, tự chuyển & 08--10/11 & Backend merge 30/10 (PR \#11), worker 04/11 (PR \#21) & Sớm (backend) \\
 A33 QR check-in & 15--19/11 & Backend merge 31/10--02/11 (PR \#13--\#15); quét QR thật trên một điện thoại Android ngày 19/11 (T-CI-03, T-UI-01) & Sớm ở backend; kiểm chứng trên thiết bị muộn hơn merge 17 ngày, mới một thiết bị \\
 A34 Báo cáo, CSV & 19--24/11 & Backend merge 03/11 (PR \#17); T-RP-01 đến 03 đạt ngày 18/11 (bộ 500 đăng ký) & Sớm; đã kiểm chứng dữ liệu \\
-A28, A35 Frontend & 21--26/10; 15--22/11 & Khung vào \texttt{main} 02/11 (PR \#1); màn hình ở PR \#6 mở từ 12/11 và PR \#7--\#11 mở 25/11, đến 26/11 chưa merge & Trễ; chưa chạy từ \texttt{main}; lịch rút gọn đặt hạn merge 19/11 \\
-A24 CI, deploy & 21--28/10 & Chưa có workflow CI; PR \#28 (backend) merge 15/11, Docker frontend ở PR \#6 chưa merge; Jira: In Review & Trễ \\
+A28, A35 Frontend & 21--26/10; 15--22/11 & Khung vào \texttt{main} 02/11 (PR \#1); màn hình ở PR \#6 (mở 12/11) và \#7, \#11 (mở 25/11) merge ngày 26/11 & Trễ 7 ngày so với hạn merge 19/11 của lịch rút gọn; chạy từ \texttt{main} từ 26/11 \\
+A24 CI, deploy & 21--28/10 & Chưa có workflow CI; PR \#28 (backend) merge 15/11, Docker frontend vào \texttt{main} ở PR \#6 (26/11); Jira: In Review & Trễ \\
 A20 Spike QR & 22--24/10 & Số đo quét QR ngày 19/11 nằm ở T-CI-03 (1 thiết bị, trung vị 2,31 giây); chưa ghi là kết quả spike & Trễ; Jira: In Review \\
 A22, A31 Quality plan, test case & 20--22/10; 23--28/10 & Quality plan v1.0 chốt 19/11; 35 test case trong \texttt{docs/\allowbreak quality/\allowbreak test-cases.md} (TV2) & Trễ khoảng 3--4 tuần so với hạn A22, A31 \\
-A30 CP3 & 11--16/11 & Kiểm thử API 18/11, chạy giao diện 19/11 trên nhánh PR \#6, hồi quy A39 20/11 (mục~\ref{sec:3-5}); Jira: Done (cập nhật 24/11) & Trễ 2--4 ngày; đúng hạn 20/11 của lịch rút gọn; chưa chạy trên \texttt{main} \\
+A30 CP3 & 11--16/11 & Kiểm thử API 18/11, chạy giao diện 19/11 trên nhánh PR \#6, hồi quy A39 20/11 (mục~\ref{sec:3-5}); Jira: Done (cập nhật 24/11) & Trễ 2--4 ngày; đúng hạn 20/11 của lịch rút gọn; kiểm thử lại trên \texttt{main} ngày 27/11 \\
 A51 Progress Check & 09/11 & Đã diễn ra; nhóm không được gọi, không có nhận xét & Không có phản hồi để ghi \\
 \end{longtable}
 \endgroup
 
 Nguyên nhân chính của độ lệch: phần backend do một người đảm nhận tiến nhanh hơn kế hoạch, trong khi frontend, hạ tầng và kiểm thử trễ và nằm trên chuỗi găng của lịch V1.0 (R15, R23, R26). Giờ thực tế chỉ có từ worklog Jira và chưa đủ để phân tích độ lệch effort (R02).
 
-\textbf{Effort thực tế (worklog Jira).} Nhóm thống nhất chỉ ghi effort thực tế kể từ worklog đầu tiên trên Jira (ngày bắt đầu 21/10, A21 và A50 của TV1); giờ hồi tưởng trước đó và giờ trong tab Time Tracking của Sheet master để trống, không điền thay. Đến 26/11, Jira có 118,5 giờ: TV1 9,0 giờ (A21, A50, A58); TV3 57,5 giờ ghi cùng lúc sáng 23/11 trên sáu issue, mỗi mục gắn ngày bắt đầu lùi; TV2 28,0 giờ ghi ngày 24/11 cho các việc ngày 18--24/11; TV5 24,0 giờ ghi ngày 25/11 (ba mục ``1d'' cho A20, A24, A33, Jira quy đổi mỗi mục 8 giờ). TV4 chưa có worklog. Phần lớn giờ được ghi sau khi làm việc, nên đây là giờ ghi nhận sau, không phải đo trong lúc làm; worklog của TV3 giữ nguyên theo quyết định của nhóm. Bảng~\ref{tab:jira-worklog} đặt giờ đã ghi cạnh effort baseline $E$ theo activity; vì nhiều activity do nhiều người làm mà chỉ một người ghi giờ, và giờ ghi chưa chắc đủ, bảng không dùng để kết luận độ lệch effort hay tỷ lệ hoàn thành.
+\textbf{Effort thực tế (worklog Jira).} Nhóm thống nhất chỉ ghi effort thực tế kể từ worklog đầu tiên trên Jira (ngày bắt đầu 21/10, A21 và A50 của TV1); giờ hồi tưởng trước đó và giờ trong tab Time Tracking của Sheet master để trống, không điền thay. Đến 28/11, Jira có 128,5 giờ: TV1 9,0 giờ (A21, A50, A58); TV3 57,5 giờ ghi cùng lúc sáng 23/11 trên sáu issue, mỗi mục gắn ngày bắt đầu lùi; TV2 38,0 giờ ghi ngày 24/11 (các việc ngày 18--24/11) và 28/11 (A41, A43 ngày 27/11); TV5 24,0 giờ ghi ngày 25/11 (ba mục ``1d'' cho A20, A24, A33, Jira quy đổi mỗi mục 8 giờ). TV4 chưa có worklog. Phần lớn giờ được ghi sau khi làm việc, nên đây là giờ ghi nhận sau, không phải đo trong lúc làm; worklog của TV3 giữ nguyên theo quyết định của nhóm. Bảng~\ref{tab:jira-worklog} đặt giờ đã ghi cạnh effort baseline $E$ theo activity; vì nhiều activity do nhiều người làm mà chỉ một người ghi giờ, và giờ ghi chưa chắc đủ, bảng không dùng để kết luận độ lệch effort hay tỷ lệ hoàn thành.
 
 \begingroup\tblsetup\tblzebra
 \begin{longtable}{L{4.6cm}L{2.2cm}L{2.6cm}L{3.4cm}}
-\caption{Effort baseline và giờ ghi trên Jira theo activity (đến 25/11)}\label{tab:jira-worklog}\\
+\caption{Effort baseline và giờ ghi trên Jira theo activity (đến 28/11)}\label{tab:jira-worklog}\\
 \toprule
 \rowcolor{tblheadbg}\textbf{Activity} & \textbf{Baseline $E$ (h)} & \textbf{Giờ ghi (h)} & \textbf{Người ghi} \\
 \midrule
@@ -125,18 +131,18 @@ A31 Test case Increment 1 & 10,5 & 6,0 & TV2 \\
 A40 Test case Increment 2 & 8,4 & 5,0 & TV2 \\
 A30 Test và demo Increment 1 & 10,5 & 4,0 & TV2 \\
 A39 Test Increment 2, hồi quy & 10,5 & 4,0 & TV2 \\
-A41 UAT & 6,3 & 2,0 & TV2 \\
-A43 Kế hoạch đóng, bàn giao & 5,2 & 5,0 & TV2 \\
+A41 UAT & 6,3 & 7,0 & TV2 \\
+A43 Kế hoạch đóng, bàn giao & 5,2 & 10,0 & TV2 \\
 A53 Sửa lỗi, deploy & 12,6 & 3,0 & TV3 \\
 \midrule
-\textbf{Tổng} & & \textbf{118,5} & \\
+\textbf{Tổng} & & \textbf{128,5} & \\
 \end{longtable}
 \endgroup
 
 \section{Cập nhật rủi ro và vấn đề}
 \label{sec:3-4}
 \subsection*{Issue}
-Issue là sự việc đã xảy ra, khác với rủi ro là sự việc có thể xảy ra. Bảng~\ref{tab:issues} lấy từ issue log của nhóm; TV1 ghi issue log, người xử lý từng issue nêu ở cột Hành động. I04 đến I07 được bổ sung ngày 26/11 từ bằng chứng ở mục~\ref{sec:3-5} và \ref{sec:3-6} (AI hỗ trợ tổng hợp, khai báo ở Phụ lục~\ref{app:ai-declaration}). I03 chấm dứt ngày 30/10 khi nhóm chuyển sang GitHub; I02 được xử lý ngày 26/11 theo thống nhất của nhóm (TV1 báo): không thu bù giờ hồi tưởng, effort thực tế chỉ tính từ worklog Jira đầu tiên (21/10).
+Issue là sự việc đã xảy ra, khác với rủi ro là sự việc có thể xảy ra. Bảng~\ref{tab:issues} lấy từ issue log của nhóm; TV1 ghi issue log, người xử lý từng issue nêu ở cột Hành động. I04 đến I08 được bổ sung ngày 26/11 và 28/11 từ bằng chứng ở mục~\ref{sec:3-5} và \ref{sec:3-6} (AI hỗ trợ tổng hợp, khai báo ở Phụ lục~\ref{app:ai-declaration}). I03 chấm dứt ngày 30/10 khi nhóm chuyển sang GitHub; I02 được xử lý ngày 26/11 theo thống nhất của nhóm (TV1 báo): không thu bù giờ hồi tưởng, effort thực tế chỉ tính từ worklog Jira đầu tiên (21/10).
 
 \begingroup\tblsetup\tblzebra
 \begin{longtable}{L{0.7cm}L{2.0cm}L{3.2cm}L{2.5cm}L{4.4cm}L{1.0cm}}
@@ -155,9 +161,10 @@ I01 & 02/10/2026 & Milestone 1 là buổi trình bày trên lớp thứ Hai 05/1
 I02 & 20/10/2026 & Chưa thành viên nào log work trên Jira từ đầu dự án; tab Time Tracking trống, không có actual effort cho các activity đã làm (A01--A23) & Mục~\ref{sec:3-2}, \ref{sec:3-3}; báo cáo actual effort tại Progress Check 09/11 & Thu giờ hồi tưởng bằng mẫu Time Tracking, mỗi dòng ghi \enquote{ước tính hồi tưởng}, hạn 23/10; từ W9 log work trên Jira khi làm, rà ở họp 15h Chủ nhật; kết quả 26/11: không thu bù giờ hồi tưởng (không ai nhớ), effort thực tế chỉ tính từ worklog Jira đầu tiên (21/10) & R02, R07 \\
 I03 & 22/10/2026 & GitLab của nhóm chạy trên máy cá nhân, các thành viên khác không truy cập được; chưa có repo chung để dựng codebase, review Merge Request, chạy CI và deploy & A24 (găng), A28, A20; stage \texttt{Baseline frozen} & Tạm đến họp 25/10: tài liệu là file \texttt{.md} trên thư mục Drive \texttt{Sprint 6-7}, code dùng git trên máy từng người; CI, deploy, Merge Request dời sang 26--28/10. Họp A23 ngày 25/10 chọn nơi chứa repo và CI; quá 25/10 thì A24 trễ, kéo theo A26 và demo & R11, R15 \\
 I04 & 16/11/2026 & Thầy thông báo trên lớp các nhóm demo và viva trong hai tuần cuối; ngày của nhóm 9 chưa biết & Mốc nộp và demo đến sớm hơn khoảng một tuần so với 07/12; lịch V1.0 không còn ngày dự trữ & TV1 chốt lịch rút gọn P-A, mốc sẵn sàng 29/11 (D1), lập Baseline V2.0; không gửi email hỏi thêm (mục~\ref{sec:3-6}, \ref{sec:3-7}) & R25, R05, R15 \\
-I05 & 19/11/2026 & Giao diện web không vào \texttt{main} đúng hạn: PR \#6 mở từ 12/11, đến 26/11 chưa merge; \texttt{main} của frontend chỉ có khung & A37, A39, A41, A53 chưa chạy được trên bản \texttt{main}; kiểm thử giao diện chạy trên bản ghép ở máy TV2 & TV4 mở 5 PR giao diện (\#7--\#11) ngày 25/11, chưa merge (mục~\ref{sec:3-3}) & R23, R15 \\
-I06 & 20/11/2026 & D01: lưu thông báo \texttt{PROMOTED} thất bại làm hủy đăng ký trả 500 và hoàn tác việc chuyển người chờ, trái Q14 & Luồng hủy và tự chuyển người chờ sai khi thông báo lỗi; T-WL-03 không đạt & TV3 sửa bằng PR \#35 (23/11); chưa chạy lại T-WL-03 (mục~\ref{sec:3-5}) & R17 \\
+I05 & 19/11/2026 & Giao diện web không vào \texttt{main} đúng hạn: PR \#6 mở từ 12/11 và chỉ merge ngày 26/11, trễ 7 ngày so với hạn 19/11; trước đó \texttt{main} của frontend chỉ có khung & A37, A39, A41, A53 chưa chạy được trên bản \texttt{main}; kiểm thử giao diện chạy trên bản ghép ở máy TV2 & TV4 mở 5 PR giao diện (\#7--\#11) ngày 25/11; PR \#6 và \#11 merge ngày 26/11, đóng issue (mục~\ref{sec:3-3}) & R23, R15 \\
+I06 & 20/11/2026 & D01: lưu thông báo \texttt{PROMOTED} thất bại làm hủy đăng ký trả 500 và hoàn tác việc chuyển người chờ, trái Q14 & Luồng hủy và tự chuyển người chờ sai khi thông báo lỗi; T-WL-03 không đạt & TV3 sửa bằng PR \#35 (23/11); TV2 kiểm lại T-WL-03 đạt ngày 27/11 trên \texttt{main}, đóng issue (mục~\ref{sec:3-5}) & R17 \\
 I07 & 23/11/2026 & Các PR backend gần nhất (\#28, \#30, \#32--\#35) vào \texttt{main} khi chưa có phê duyệt của thành viên khác, trái quy định review & Bằng chứng chất lượng yếu; backend phụ thuộc một người & TV1 chấp nhận không bật bảo vệ nhánh \texttt{main} (26/11); ghi giới hạn ở mục~\ref{sec:3-5} & R24 \\
+I08 & 27/11/2026 & D03: màn check-in mở sẵn tab Quét QR; khi camera không chạy, chuyển tab làm trắng trang và Organizer mất cả nhập mã lẫn xác nhận thủ công & Check-in bằng mã và thủ công không dùng được khi camera lỗi; CP3 bước 9, C2 và U2 trượt ở lượt mặc định & TV2 tìm ra và sửa ở FE PR \#12 (merge 27/11); kiểm lại đạt 13/13 ca chính, đóng issue (mục~\ref{sec:3-5}) & R04, R21 \\
 \end{longtable}
 \endgroup
 
@@ -199,14 +206,14 @@ R19 & TV1 quá tải vì phần quản trị và báo cáo & 4 & 3 & 12 & TV1 & 
 R20 & Lộ thông tin xác thực khi mirror repo công khai & 2 & 5 & 10 & TV5 & Open \\
 R21 & Giao diện quét QR hoặc form vỡ layout trên điện thoại nhỏ & 3 & 4 & 12 & TV4 & Open \\
 R22 & Review tài liệu chéo chậm do thành viên bận & 4 & 3 & 12 & TV4 & Open \\
-R23 & Giao diện web chưa có trên main nên Progress Check chỉ demo API & 5 & 4 & 20 & TV4 & Open \\
+R23 & Giao diện web chưa có trên main nên Progress Check chỉ demo API & 5 & 4 & 20 & TV4 & Đã đóng 26/11 \\
 R24 & Backend do một người làm, chưa review chéo, main chưa bảo vệ & 3 & 5 & 15 & TV2 & Open \\
 R25 & Demo và viva có thể sớm hơn mốc 07/12 & 5 & 4 & 20 & TV1 & Open \\
 R26 & Chưa có bằng chứng kiểm thử & 4 & 4 & 16 & TV2 & Đã đóng 23/11 \\
 \end{longtable}
 \endgroup
 
-Tình trạng rủi ro đến 16/11: R11 đã đóng; R15 chấm lại P5, I4 (exposure 20); thêm R23 (owner TV4), R24 (owner TV2), R25 (owner TV1), R26 (owner TV2); R20 giữ P, I và TV1 chấp nhận rủi ro về quyền truy cập Sheet master (đang cho bất kỳ ai có link quyền chỉnh sửa). P, I của các rủi ro còn lại không chấm lại theo actual effort vì nhóm không có giờ thực tế đầy đủ (mục~\ref{sec:3-3}). Đến 23/11, thêm R01, R03, R16 và R26 đã đóng; R20 vẫn mở, TV1 (chủ Sheet master) sẽ chuyển Sheet về chỉ đọc sau. Ngày 26/11 lịch sử R02 ghi thêm quy tắc effort nêu ở mục~\ref{sec:3-3}; R02 vẫn mở, P, I chưa đổi. Cùng ngày TV1 chấp nhận không bật bảo vệ nhánh \texttt{main} (biện pháp giảm thiểu của R24 không thực hiện, TV3 là chủ hai repo code); R24 vẫn mở, P, I chưa đổi.
+Tình trạng rủi ro đến 16/11: R11 đã đóng; R15 chấm lại P5, I4 (exposure 20); thêm R23 (owner TV4), R24 (owner TV2), R25 (owner TV1), R26 (owner TV2); R20 giữ P, I và TV1 chấp nhận rủi ro về quyền truy cập Sheet master (đang cho bất kỳ ai có link quyền chỉnh sửa). P, I của các rủi ro còn lại không chấm lại theo actual effort vì nhóm không có giờ thực tế đầy đủ (mục~\ref{sec:3-3}). Đến 23/11, thêm R01, R03, R16 và R26 đã đóng; R20 vẫn mở, TV1 (chủ Sheet master) sẽ chuyển Sheet về chỉ đọc sau. Ngày 26/11 lịch sử R02 ghi thêm quy tắc effort nêu ở mục~\ref{sec:3-3}; R02 vẫn mở, P, I chưa đổi. Cùng ngày TV1 chấp nhận không bật bảo vệ nhánh \texttt{main} (biện pháp giảm thiểu của R24 không thực hiện, TV3 là chủ hai repo code); R24 vẫn mở, P, I chưa đổi. Ngày 26/11 R23 đóng vì giao diện vào \texttt{main} (PR \#6, \#11).
 
 \section{Bằng chứng chất lượng}
 \label{sec:3-5}

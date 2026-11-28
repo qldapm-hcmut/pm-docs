@@ -9,7 +9,7 @@ Chương này tổng hợp từ bằng chứng đến 26/11 (kết quả kiểm 
 \subsection*{Sản phẩm bàn giao}
 \begingroup\tblsetup\tblzebra
 \begin{longtable}{L{4.2cm}L{4.4cm}L{4.4cm}}
-\caption{Sản phẩm bàn giao và trạng thái đến 23/11}\label{tab:deliverables}\\
+\caption{Sản phẩm bàn giao và trạng thái đến 28/11}\label{tab:deliverables}\\
 \toprule
 \rowcolor{tblheadbg}\textbf{Sản phẩm} & \textbf{Nơi lưu} & \textbf{Trạng thái} \\
 \midrule
@@ -21,13 +21,13 @@ Chương này tổng hợp từ bằng chứng đến 26/11 (kết quả kiểm 
 \bottomrule
 \endlastfoot
 Backend (Go, PostgreSQL) & \texttt{ticket-system-uni-be}, nhánh \texttt{main} & Có trên \texttt{main}; PR \#31 (import, admin CLI, email) hoãn, chưa merge \\
-Frontend (React) & \texttt{ticket-system-uni-fe} & \texttt{main} chỉ có khung; màn hình ở PR \#6, chưa merge \\
-Hướng dẫn chạy, tài khoản mẫu & Phụ lục~\ref{app:repository}; README hai repo & Có; chưa có xác nhận chạy từ máy sạch \\
-Kết quả kiểm thử, test case, defect & \texttt{pm-docs/\allowbreak docs/\allowbreak quality/} & Có kết quả CP3 và hồi quy 18--20/11; UAT chưa chạy \\
+Frontend (React) & \texttt{ticket-system-uni-fe} & Có trên \texttt{main}: PR \#6 và \#11 merge 26/11, PR \#12 (sửa D03) merge 27/11 \\
+Hướng dẫn chạy, tài khoản mẫu & Phụ lục~\ref{app:repository}; README hai repo & Có; TV2 dựng và chạy trên máy của TV2; chưa có người ngoài nhóm dựng từ máy sạch (PD-05) \\
+Kết quả kiểm thử, test case, defect & \texttt{pm-docs/\allowbreak docs/\allowbreak quality/} & Có kết quả CP3 và hồi quy 18--20/11, kiểm thử lại trên \texttt{main} 27/11; UAT nội bộ 24/11 và 27/11 \\
 Hồ sơ quản lý (PBS, PD, ước lượng, rủi ro, change request, log) & \texttt{pm-docs}, Sheet master, Jira & Có; Sheet và báo cáo còn vài chỗ lệch cần đồng bộ \\
 Baseline V1.0 & \texttt{pm-docs/\allowbreak docs/\allowbreak baseline/v1.0.pdf} & Có; dựng từ báo cáo 22/10 và biên bản A23, không phải bản chụp ngày 25/10 (Phụ lục~\ref{app:baselines}) \\
 Baseline V2.0 & Phụ lục~\ref{app:baselines}; mục~\ref{sec:3-7} & TV1 chốt nội dung 23/11; \texttt{v2.0.pdf} và tag \texttt{baseline-v2.0} đã vào \texttt{pm-docs} (PR \#12) \\
-Báo cáo cuối (PDF) và khai báo AI & Phụ lục~\ref{app:ai-declaration} & Đang hoàn thiện \\
+Báo cáo cuối (PDF) và khai báo AI & Phụ lục~\ref{app:ai-declaration} & TV1 nộp Chủ nhật 29/11 \\
 Video demo dự phòng & --- & Chưa có (quyết định TV1 16/11) \\
 \end{longtable}
 \endgroup
@@ -37,7 +37,7 @@ Bảng~\ref{tab:scope-status} đối chiếu từng yêu cầu của Bảng~\ref
 
 \begingroup\tblsetup\tblzebra
 \begin{longtable}{L{1.6cm}L{2.4cm}L{9.0cm}}
-\caption{Phân loại yêu cầu theo bằng chứng đến 23/11 (tạm thời)}\label{tab:scope-status}\\
+\caption{Phân loại yêu cầu theo bằng chứng đến 27/11}\label{tab:scope-status}\\
 \toprule
 \rowcolor{tblheadbg}\textbf{Yêu cầu} & \textbf{Phân loại tạm} & \textbf{Bằng chứng và ghi chú} \\
 \midrule
@@ -51,14 +51,14 @@ Bảng~\ref{tab:scope-status} đối chiếu từng yêu cầu của Bảng~\ref
 REQ-01 & Hoàn thành một phần & Đăng nhập demo đạt (T-AUTH-02, 03). Đăng nhập Google chưa kiểm chứng (T-AUTH-01 chưa chạy; CR-03) \\
 REQ-02 & Hoàn thành & T-AUTH-03, 05, 06 đạt \\
 REQ-03 & Hoàn thành & T-EV-01, 02, 05 đạt \\
-REQ-04 & Hoàn thành một phần & Duyệt và từ chối đạt (T-EV-03, 04); tự duyệt bị chặn đúng quy tắc nhưng sai mã lỗi so với hợp đồng (T-AUTH-04, D02; PR \#34 sửa, chưa kiểm lại) \\
+REQ-04 & Hoàn thành & Duyệt và từ chối đạt (T-EV-03, 04); tự duyệt bị chặn đúng quy tắc và trả \texttt{SELF\_APPROVAL\_NOT\_ALLOWED} (T-AUTH-04 đạt khi kiểm lại 27/11 sau PR \#34, D02 đã sửa) \\
 REQ-05, REQ-06 & Hoàn thành & T-REG-01 đến 05 đạt \\
 REQ-07, REQ-08 & Hoàn thành & T-WL-01, 02, 04 đạt \\
-REQ-09 & Hoàn thành một phần & Thông báo \texttt{PROMOTED} được tạo (T-WL-02); lỗi lưu thông báo làm hủy đăng ký thất bại, trái Q14 (T-WL-03, D01); giao diện chưa có màn hình xem thông báo \\
-REQ-10 & Hoàn thành một phần & T-CI-01 đến 03 đạt qua API; quét thật trên một điện thoại (T-CI-03, T-UI-01) ở nhánh PR \#6, chưa trên \texttt{main}; chưa đủ ba thiết bị \\
+REQ-09 & Hoàn thành một phần & Thông báo \texttt{PROMOTED} được tạo (T-WL-02); D01 đã sửa ở PR \#35 và T-WL-03 đạt khi kiểm lại 27/11; frontend chưa có màn hình xem thông báo trong ứng dụng (Q22 coi là Must) \\
+REQ-10 & Hoàn thành một phần & T-CI-01 đến 03 đạt qua API; quét thật trên một điện thoại (T-CI-03, T-UI-01, 19/11) ở nhánh PR \#6 trước khi merge, chưa quét lại trên \texttt{main}; chưa đủ ba thiết bị; nhập mã và thủ công đạt trên \texttt{main} sau PR \#12 (UAT-08 đến 10) \\
 REQ-11 & Hoàn thành & T-CI-04, 05 đạt \\
 REQ-12, REQ-13 & Hoàn thành & T-RP-01, 02 đạt \\
-REQ-14 & Hoàn thành một phần & T-RP-03 đạt qua API (500 đăng ký); giao diện tải được CSV đăng ký, CSV tham dự chưa xuất qua giao diện (T-INT-03) \\
+REQ-14 & Hoàn thành một phần & T-RP-03 đạt qua API (500 đăng ký); E2E 27/11 tải được CSV đăng ký 3 dòng qua giao diện và thống kê khớp DB; CSV tham dự qua giao diện chưa có bằng chứng riêng (T-INT-03) \\
 REQ-15 & Hoàn thành một phần & Kiểm soát quyền xem dữ liệu đạt (T-AUTH-05, 06); chưa có kiểm thử riêng cho các biện pháp bảo vệ dữ liệu cá nhân khác \\
 REQ-16, REQ-17, REQ-18 & Chưa có bằng chứng & Should; email chưa lên \texttt{main} (PR \#31 hoãn); không có test case \\
 REQ-19, REQ-20 & Chưa có bằng chứng & Could; theo quy tắc cắt, bỏ Could trước \\
@@ -68,27 +68,27 @@ REQ-21 & Hoàn thành & T-EV-06, 07 đạt (thông báo khi đổi thời gian, 
 
 \textbf{Ngoài baseline.} Quản lý đơn vị và người dùng ở backend (PR \#23) và đăng nhập Google (CR-03) là phạm vi do nhóm tự quyết, không phải yêu cầu đã thống nhất với client; giao diện quản trị đơn vị và người dùng bị bỏ theo quyết định D2 (16/11). PR \#31 hoãn. Hạng mục \textbf{bị loại hoặc đổi} so với V1.0: hosting free-tier thay bằng Docker local kèm video dự phòng (D3).
 
-\todo{FE PR \#6 đã merge ngày 26/11. Cập nhật bảng sau khi TV1 xác nhận UAT (A41): chuyển các dòng ``hoàn thành một phần'' khi có bằng chứng; ghi lý do cho từng hạng mục chưa làm.}
+Bảng được cập nhật theo kết quả kiểm thử lại ngày 27/11 (mục~\ref{sec:3-5}); TV1 xác nhận kết luận UAT ngày 28/11 (mục~\ref{sec:4-2}).
 
 \section{So sánh kế hoạch và thực tế}
 \label{sec:4-2}
 
 \begingroup\tblsetup\tblzebra
 \begin{longtable}{L{2.2cm}L{4.4cm}L{6.4cm}}
-\caption{Baseline và thực tế đến 23/11}\label{tab:baseline-vs-actual}\\
+\caption{Baseline và thực tế đến 28/11}\label{tab:baseline-vs-actual}\\
 \toprule
-\rowcolor{tblheadbg}\textbf{Khía cạnh} & \textbf{Baseline V1.0 / V2.0 (nội dung chốt 23/11)} & \textbf{Thực tế đến 23/11} \\
+\rowcolor{tblheadbg}\textbf{Khía cạnh} & \textbf{Baseline V1.0 / V2.0 (nội dung chốt 23/11)} & \textbf{Thực tế đến 28/11} \\
 \midrule
 \endfirsthead
 \toprule
-\rowcolor{tblheadbg}\textbf{Khía cạnh} & \textbf{Baseline V1.0 / V2.0 (nội dung chốt 23/11)} & \textbf{Thực tế đến 23/11} \\
+\rowcolor{tblheadbg}\textbf{Khía cạnh} & \textbf{Baseline V1.0 / V2.0 (nội dung chốt 23/11)} & \textbf{Thực tế đến 28/11} \\
 \midrule
 \endhead
 \bottomrule
 \endlastfoot
-Phạm vi & V1.0 cam kết toàn bộ yêu cầu Must; Should và Could làm khi còn thời gian & Bảng~\ref{tab:scope-status}: các yêu cầu Must đã có phần lớn bằng chứng; sáu yêu cầu Must hoàn thành một phần; ba yêu cầu Should và hai Could chưa có bằng chứng \\
-Lịch & V1.0: UAT 01--05/12, nộp 06--07/12, 0 ngày dự trữ. V2.0: mốc sẵn sàng 29/11, A41 26--27/11 & CP3 chạy 18--20/11 (kế hoạch 11--16/11); PR \#6 chưa merge (hạn rút gọn 19/11); chi tiết ở Bảng~\ref{tab:plan-actual}. Ngày nộp: Chủ nhật 29/11 (mốc sẵn sàng); ngày demo do thầy xếp, nhóm chưa biết \\
-Effort & 394,2 person-hours (364,2 cộng quỹ A38 30 giờ; đã dùng cho change event 16/11, chưa có số giờ) & Chỉ có giờ ghi trên Jira từ 21/10 (118,5 giờ đến 26/11, Bảng~\ref{tab:jira-worklog}); giờ trước đó để trống theo thống nhất của nhóm. Không đủ để so với 394,2 và không kết luận độ lệch (mục~\ref{sec:3-3}, I02) \\
+Phạm vi & V1.0 cam kết toàn bộ yêu cầu Must; Should và Could làm khi còn thời gian & Bảng~\ref{tab:scope-status}: các yêu cầu Must đã có phần lớn bằng chứng; năm yêu cầu Must hoàn thành một phần; ba yêu cầu Should và hai Could chưa có bằng chứng \\
+Lịch & V1.0: UAT 01--05/12, nộp 06--07/12, 0 ngày dự trữ. V2.0: mốc sẵn sàng 29/11, A41 26--27/11 & CP3 chạy 18--20/11 (kế hoạch 11--16/11); PR \#6 và \#11 merge 26/11 (hạn rút gọn 19/11); UAT nội bộ 24/11 (tay) và 27/11 (tự động); chi tiết ở Bảng~\ref{tab:plan-actual}. Ngày nộp: Chủ nhật 29/11 (mốc sẵn sàng); ngày demo do thầy xếp, nhóm chưa biết \\
+Effort & 394,2 person-hours (364,2 cộng quỹ A38 30 giờ; đã dùng cho change event 16/11, chưa có số giờ) & Chỉ có giờ ghi trên Jira từ 21/10 (128,5 giờ đến 28/11, Bảng~\ref{tab:jira-worklog}); giờ trước đó để trống theo thống nhất của nhóm. Không đủ để so với 394,2 và không kết luận độ lệch (mục~\ref{sec:3-3}, I02) \\
 Chi phí & Tính bằng person-hours, không quy ra tiền (E04) & Như dòng effort \\
 \end{longtable}
 \endgroup
@@ -97,7 +97,7 @@ Ba điểm rút ra từ dữ liệu hiện có: backend, do một người đả
 
 UAT nội bộ (A41) gồm lượt TV2 tự đi tay toàn bộ luồng ngày 24/11 và lượt E2E tự động trên \texttt{main} ngày 27/11; kịch bản và biên bản ở \texttt{docs/\allowbreak quality/\allowbreak uat/}.
 
-\todo{TV1 xác nhận kết luận UAT; cập nhật số giờ Jira nếu có thêm worklog.}
+TV1 xác nhận ngày 28/11: UAT nội bộ \textbf{đạt có giới hạn}. TV2 chạy UAT, TV1 xác nhận qua review biên bản. Đạt: 13/13 ca chính E2E trên \texttt{main} sau FE PR \#12 và lượt TV2 tự đi tay ngày 24/11. Giới hạn: lượt ngày 24/11 không có ảnh, bản ghi từng ca hay người thứ hai xác nhận; U3 (form sự kiện) đạt một phần vì lỗi chỉ hiện ở toast, không ở từng trường; T-AUTH-01 chưa kiểm vì chưa có Google Client ID; T-CI-03 mới có một thiết bị; chưa có người ngoài nhóm dựng hệ thống từ máy sạch (PD-05).
 
 \section{Đánh giá mục tiêu và MoE}
 \label{sec:4-3}
@@ -106,7 +106,7 @@ Mục này tách hai câu hỏi: \emph{sản phẩm đã xong} (mục~\ref{sec:4
 
 \begingroup\tblsetup\tblzebra
 \begin{longtable}{L{1.0cm}L{4.4cm}L{5.0cm}L{2.6cm}}
-\caption{Đánh giá mục tiêu theo MoE, cập nhật 27/11 (tạm thời)}\label{tab:moe-eval}\\
+\caption{Đánh giá mục tiêu theo MoE, cập nhật 28/11}\label{tab:moe-eval}\\
 \toprule
 \rowcolor{tblheadbg}\textbf{Mã} & \textbf{Tiêu chí MoE (Bảng~\ref{tab:objectives})} & \textbf{Bằng chứng} & \textbf{Kết luận tạm} \\
 \midrule
@@ -117,7 +117,7 @@ Mục này tách hai câu hỏi: \emph{sản phẩm đã xong} (mục~\ref{sec:4
 \endhead
 \bottomrule
 \endlastfoot
-O1 & 100\% acceptance test đạt; không đăng ký trùng, không vượt số chỗ; waitlist đúng FIFO & Chặn trùng, tranh chỗ và FIFO đạt (T-REG-02, 03, T-WL-02, 100 lượt đồng thời ở mức dịch vụ); T-WL-03 đạt khi kiểm lại 27/11 sau PR \#35 (D01 đã sửa); E2E 13 ca trên \texttt{main} đạt sau FE PR \#12 & Đạt trong môi trường kiểm thử; kết luận UAT chờ TV1 xác nhận \\
+O1 & 100\% acceptance test đạt; không đăng ký trùng, không vượt số chỗ; waitlist đúng FIFO & Chặn trùng, tranh chỗ và FIFO đạt (T-REG-02, 03, T-WL-02, 100 lượt đồng thời ở mức dịch vụ); T-WL-03 đạt khi kiểm lại 27/11 sau PR \#35 (D01 đã sửa); E2E 13 ca trên \texttt{main} đạt sau FE PR \#12 & Đạt trong môi trường kiểm thử; UAT nội bộ đạt có giới hạn (TV1 xác nhận 28/11) \\
 O2 & Trung vị điểm danh không quá 5 giây; chặn điểm danh trùng; dự phòng cập nhật như QR & Trung vị 2,31 giây, lớn nhất 2,55 giây (5 lượt, một thiết bị, đo khoảng cách giữa hai lượt thành công kể cả thao tác chuyển mã); chặn trùng đạt (T-CI-02); nhập mã và thủ công đạt (T-CI-04, 05) & Đạt ở mẫu nhỏ, chưa đủ ba thiết bị \\
 O3 & Bộ 500 đăng ký: tổng hợp và xuất CSV trong 30 giây, khớp dữ liệu nguồn & 0,040 giây, khớp 500 và 250 dòng (T-RP-03, qua API) & Đạt ở mức API; chưa đo qua giao diện \\
 O4 & 100\% authorization test đạt; không publish khi chưa duyệt; không còn lỗi nghiêm trọng về quyền tại UAT & Chặn publish khi chưa duyệt đạt (T-EV-03, 04); T-AUTH-04 đạt khi kiểm lại 27/11 sau PR \#34 (D02 đã sửa); T-AUTH-01 chưa chạy vì chưa có Google Client ID & Chưa đủ: còn một ca chưa chạy \\
@@ -125,8 +125,6 @@ O4 & 100\% authorization test đạt; không publish khi chưa duyệt; không c
 \endgroup
 
 Sau lượt kiểm lại 27/11, O1 và O3 có bằng chứng đạt trong môi trường kiểm thử, O2 đạt ở mẫu một thiết bị, còn O4 thiếu T-AUTH-01. Mức cải thiện so với hiện trạng chưa đo được vì không có số đo thật (P03, ASM-07).
-
-\todo{TV1 xác nhận kết luận UAT (A41) trước khi chốt bảng.}
 
 \section{Kế hoạch đóng dự án}
 \label{sec:4-4}
@@ -190,10 +188,10 @@ Phần đóng góp dưới đây do AI tổng hợp từ bằng chứng có sẵ
 
 \begin{itemize}
   \item \textbf{TV1, quản lý dự án (Nguyễn Đức Nghĩa).} Quản trị và báo cáo: Client Log, lịch, Baseline V1.0 và V2.0, sổ rủi ro, báo cáo; 32 commit và 10 PR đã merge trên \texttt{pm-docs}; 9,0 giờ trên Jira.
-  \item \textbf{TV2, kiểm thử (Ngô Thanh Hùng).} Quality plan, 35 test case, kiểm thử và hồi quy 18--20/11, kiểm thử lại trên \texttt{main} 27/11, ghi defect D01 đến D03 và sửa D03 (FE PR \#12), UAT nội bộ (A41), bản nháp kế hoạch bàn giao (A43); 28,0 giờ trên Jira.
+  \item \textbf{TV2, kiểm thử (Ngô Thanh Hùng).} Quality plan, 35 test case, kiểm thử và hồi quy 18--20/11, kiểm thử lại trên \texttt{main} 27/11, ghi defect D01 đến D03 và sửa D03 (FE PR \#12), UAT nội bộ (A41), bản nháp kế hoạch bàn giao (A43); 38,0 giờ trên Jira.
   \item \textbf{TV3, Tech Lead, backend (Phan Huy Quang Minh).} Thiết kế cơ sở dữ liệu và hợp đồng API, backend Go (96 commit, 34 PR, 32 đã merge); 57,5 giờ trên Jira.
-  \item \textbf{TV4, frontend (Nguyễn Đắc Nghĩa).} Giao diện web: 10 PR trên \texttt{ticket-system-uni-fe}, trong đó 5 PR vào nhánh xếp chồng ngày 02/11 và 5 PR mở ngày 25/11 chưa merge; chưa có worklog Jira.
-  \item \textbf{TV5, backend và DevOps (Hà Cao Đức Minh).} PR \#28 (đăng nhập demo, kiểm tra lịch sự kiện, đã merge 15/11), PR \#6 (tích hợp luồng, Docker, mở từ 12/11, chưa merge); A20, A24, A33; 24,0 giờ trên Jira.
+  \item \textbf{TV4, frontend (Nguyễn Đắc Nghĩa).} Giao diện web: 10 PR trên \texttt{ticket-system-uni-fe}, trong đó 7 PR đã merge (PR \#1 đến \#5 ngày 02/11, \#7 và \#11 ngày 26/11) và 3 PR đóng vì đã vào \texttt{main} qua \#11; chưa có worklog Jira.
+  \item \textbf{TV5, backend và DevOps (Hà Cao Đức Minh).} PR \#28 (đăng nhập demo, kiểm tra lịch sự kiện, đã merge 15/11), PR \#6 (tích hợp luồng, Docker, mở 12/11, merge 26/11); A20, A24, A33; 24,0 giờ trên Jira.
 \end{itemize}
 
 \subsection*{Reflection của TV1 (Nguyễn Đức Nghĩa)}
@@ -217,7 +215,7 @@ Phần reflection của TV1 do AI soạn từ nhật ký dự án theo yêu cầ
   \item Không bắt buộc log work từ tuần đầu (I02), nên không có effort thực tế trước 21/10 và không so sánh được effort kế hoạch với thực tế.
   \item Theo dõi tiến độ dựa vào trạng thái Jira vốn lệch thực tế, nên biết muộn việc frontend chưa vào \texttt{main} (I05).
   \item Quy định review chéo và change request trước khi code không được giữ (I07, CR-02, CR-03 ghi sau khi code làm xong).
-  \item Phần lớn tài liệu và báo cáo có AI hỗ trợ (56 lần ghi ở Phụ lục~\ref{app:ai-declaration}); tôi phải duyệt từng phần, và vẫn chưa có vòng ước lượng chéo độc lập cho effort.
+  \item Phần lớn tài liệu và báo cáo có AI hỗ trợ (57 lần ghi ở Phụ lục~\ref{app:ai-declaration}); tôi phải duyệt từng phần, và vẫn chưa có vòng ước lượng chéo độc lập cho effort.
 \end{itemize}
 
 \textbf{Điều sẽ làm khác.}
