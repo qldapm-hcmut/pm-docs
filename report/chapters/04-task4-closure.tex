@@ -1,7 +1,7 @@
 \chapter{Bàn giao và đánh giá (Task 4)}
 \label{chap:task4}
 
-Chương này tổng hợp từ bằng chứng đến 28/11 (kết quả kiểm thử của TV2, GitHub, Jira, Sheet). Khung chương do AI dựng ngày 23/11; TV2 cập nhật các phần về kiểm thử lại trên \texttt{main}, UAT (A41) và kế hoạch bàn giao (A43) ngày 28/11; phần đóng góp ở mục 4.6 và Phụ lục~\ref{app:contributions} do AI tổng hợp theo yêu cầu của TV1 (26/11); các lần dùng AI khai báo ở Phụ lục~\ref{app:ai-declaration}.
+Chương này tổng hợp từ bằng chứng đến 28/11 (kết quả kiểm thử của TV2, GitHub, Jira, Sheet). Khung chương dựng ngày 23/11; TV2 cập nhật các phần về kiểm thử lại trên \texttt{main}, UAT (A41) và kế hoạch bàn giao (A43) ngày 28/11; phần đóng góp ở mục 4.6 và Phụ lục~\ref{app:contributions} tổng hợp từ bằng chứng có sẵn theo yêu cầu của TV1 (26/11); các lần dùng AI khai báo ở Phụ lục~\ref{app:ai-declaration}.
 
 \section{Bàn giao và phân loại phạm vi}
 \label{sec:4-1}
@@ -71,6 +71,7 @@ REQ-21 & Hoàn thành & T-EV-06, 07 đạt (thông báo khi đổi thời gian, 
 
 Bảng được cập nhật theo kết quả kiểm thử lại ngày 27/11 (mục~\ref{sec:3-5}); TV1 xác nhận kết luận UAT ngày 28/11 (mục~\ref{sec:4-2}).
 
+\clearpage
 \section{So sánh kế hoạch và thực tế}
 \label{sec:4-2}
 
@@ -187,7 +188,7 @@ Nhóm không có đề xuất bài học về ước lượng và giao tiếp tr
 
 \section{Đóng góp và reflection cá nhân}
 \label{sec:4-6}
-Phần đóng góp dưới đây do AI tổng hợp từ bằng chứng có sẵn (Jira, GitHub, tab Activity) theo yêu cầu của TV1 ngày 26/11, khai báo ở Phụ lục~\ref{app:ai-declaration}; các thành viên làm theo đúng task được giao. Đóng góp được chứng minh bằng commit, Pull Request, task Jira, worklog và tài liệu đã viết; bảng chi tiết ở Phụ lục~\ref{app:contributions}.
+Phần đóng góp dưới đây tổng hợp từ bằng chứng có sẵn (Jira, GitHub, tab Activity) theo yêu cầu của TV1 ngày 26/11; các thành viên làm theo đúng task được giao. Đóng góp được chứng minh bằng commit, Pull Request, task Jira, worklog và tài liệu đã viết; bảng chi tiết ở Phụ lục~\ref{app:contributions}.
 
 \begin{itemize}
   \item \textbf{TV1, quản lý dự án (Nguyễn Đức Nghĩa).} Quản trị và báo cáo: Client Log, lịch, Baseline V1.0 và V2.0, sổ rủi ro, báo cáo; 34 commit và 16 PR đã merge trên \texttt{pm-docs}; 81,5 giờ trên Jira.
@@ -197,7 +198,7 @@ Phần đóng góp dưới đây do AI tổng hợp từ bằng chứng có sẵ
   \item \textbf{TV5, backend và DevOps (Hà Cao Đức Minh).} PR \#28 (đăng nhập demo, kiểm tra lịch sự kiện, đã merge 15/11), PR \#6 (tích hợp luồng, Docker, mở 12/11, merge 26/11); A20, A24, A33; 24,0 giờ trên Jira.
 \end{itemize}
 
-Các reflection dưới đây dùng chung một khung (việc đã làm, làm được, chưa làm được, điều sẽ làm khác) và viết ở ngôi thứ ba. Đến lúc nộp, reflection của TV5 chưa có.
+Các reflection dưới đây dùng chung một khung (việc đã làm, làm được, chưa làm được, điều sẽ làm khác) và viết ở ngôi thứ ba.
 
 \subsection*{Reflection của TV1 (Nguyễn Đức Nghĩa)}
 
@@ -304,3 +305,31 @@ Các reflection dưới đây dùng chung một khung (việc đã làm, làm đ
   \item Đẩy code lên repo chung từ ngày đầu, mỗi màn hình một PR nhỏ vào thẳng \texttt{main}, và kiểm tra nhánh đích sau mỗi lần merge.
   \item Chạy lại luồng check-in sau khi merge để tự phát hiện lỗi; merge nhỏ và thường xuyên thì xung đột ít và dễ thấy hơn.
 \end{itemize}
+
+\subsection*{Reflection của TV5 (Hà Cao Đức Minh)}
+
+\textbf{Việc đã làm.} TV5 cùng TV2 soạn bộ câu hỏi vòng 2 (A11, Q10 đến Q20) để TV1 gửi thầy, cùng TV3 dựng prototype quét QR trên điện thoại (A20) để kiểm rủi ro R04 trước khi làm check-in, rồi phụ trách phần tích hợp và môi trường chạy demo: đăng nhập demo và Docker cho backend cùng kiểm tra lịch sự kiện và hạn đăng ký ở backend (A24, BE PR \#28), tích hợp các luồng frontend, xuất CSV, Docker và Nginx cho frontend (A33, FE PR \#6). Ngày 29/11, TV5 chạy thử Docker từ bản clone mới của \texttt{main} theo README. Phần check-in ở backend (BE PR \#14, \#15) do TV3 làm; giao diện check-in sau đợt làm lại do TV4 làm (FE PR \#11).
+
+\textbf{Làm được.}
+\begin{itemize}
+  \item Mỗi câu hỏi vòng 2 nêu sẵn đề xuất của nhóm để thầy chỉ cần đồng ý hoặc sửa, và gom vào một email theo P02; thầy trả lời trong cùng ngày 08/10.
+  \item Ở A20, phục vụ trang check-in qua HTTPS để quét được QR thật trên điện thoại, và giữ nhập mã, xác nhận thủ công làm phương án dự phòng theo Q03.
+  \item Làm đăng nhập demo bằng \texttt{AUTH\_MODE=local} và token dán trực tiếp, nên demo và kiểm thử không phụ thuộc tài khoản Google của trường; chặn sai lịch sự kiện ở backend để API test gặp cùng quy tắc với form.
+  \item Gộp các luồng frontend vào một nhánh để chạy demo đầu-cuối sớm; TV2 dùng nhánh này chạy CP3 và hồi quy trước khi merge.
+  \item Chạy thử Docker ngày 29/11 từ bản clone mới: stack lên đủ, \texttt{/me} trả 200 cho ba vai trò và 401 khi không có token. TV5 ghi rõ bước \texttt{make dev-token} lỗi trên Windows và hạn chế (máy đã có sẵn image) thay vì báo đạt toàn bộ.
+\end{itemize}
+
+\textbf{Chưa làm được.}
+\begin{itemize}
+  \item PR lớn mở lâu là rủi ro tiến độ: FE PR \#6 có 48 file, mở 12/11 đến 26/11 mới merge, trễ hạn 19/11 của lịch rút gọn. Trong thời gian đó TV4 làm tiếp chuỗi giao diện, nên nhóm phải cân nhắc giữ, rebase hay đóng PR \#6, và TV4 phải gộp \texttt{main} vào nhánh của mình.
+  \item \enquote{Chạy được trên máy mình} chưa phải là xong: script chạy demo một lệnh của TV5 nằm ngoài repo, và README vẫn yêu cầu Go và Make cho bước tạo token, nên người clone mới không chạy trọn được nếu không hỏi lại.
+  \item CI tối thiểu thuộc A24 (hạn 22/11) chưa làm; ngày 28/11 TV1 bỏ hạng mục này qua CR-04.
+\end{itemize}
+
+\begin{minipage}{\linewidth}
+\textbf{Điều sẽ làm khác.}
+\begin{itemize}
+  \item Chia PR \#6 thành các PR nhỏ theo từng luồng (Docker và Nginx, đăng nhập demo, check-in, xuất CSV) và merge sớm, để TV4 làm trên nền đã merge, review nhanh hơn và không trùng việc.
+  \item Làm CI tối thiểu ngay khi dựng Docker. Thiếu CI nên lỗi D03 chỉ lộ ra khi TV2 chạy kiểm thử tay ngày 27/11, sau khi PR \#11 đã merge.
+\end{itemize}
+\end{minipage}

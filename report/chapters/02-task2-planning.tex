@@ -215,7 +215,7 @@ Khi lập lịch ở A21 và san tải ở A50 (20/10), PM chọn thêm bốn th
   \item \textbf{L11:} A32 (lập kế hoạch Increment 2) sau A62, làm song song A30, vì A32 nằm trên đường găng.
 \end{itemize}
 
-Hình~\ref{fig:net-a}--\ref{fig:net-c} do AI hỗ trợ vẽ ngày 21/10 bằng script trong \texttt{tools/diagrams/} từ tab Activity và lịch A21; nhóm xác nhận L8--L11 và lịch tại A23 (25/10). Các hình PBS, PFD, mạng activity và Gantt được vẽ lại ngày 23/11 bằng HTML/SVG và chụp bằng Playwright, cùng dữ liệu: nút và cạnh PBS, PFD khớp bản TikZ trước, văn bản Gantt khớp bản 21/10. Hình mạng activity được vẽ lại với đường nối vuông góc và thêm ES, EF, LS, LF; số nút và số cạnh giữ nguyên (21, 22, 16 nút; 27, 28, 21 cạnh), và 30 activity chưa xong có ES, EF, LS, LF, float khớp tab Activity. Mục chú giải \enquote{cạnh sửa ở L8--L11} được bỏ vì trong bản export Sheet ngày 27/10 các cạnh đó đã nằm trong cột phụ thuộc của tab Activity.
+Hình~\ref{fig:net-a}--\ref{fig:net-c} được vẽ ngày 21/10 bằng script trong \texttt{tools/diagrams/} từ tab Activity và lịch A21; nhóm xác nhận L8--L11 và lịch tại A23 (25/10). Các hình PBS, PFD, mạng activity và Gantt được vẽ lại ngày 23/11 bằng HTML/SVG và chụp bằng Playwright, cùng dữ liệu: nút và cạnh PBS, PFD khớp bản TikZ trước, văn bản Gantt khớp bản 21/10. Hình mạng activity được vẽ lại với đường nối vuông góc và thêm ES, EF, LS, LF; số nút và số cạnh giữ nguyên (21, 22, 16 nút; 27, 28, 21 cạnh), và 30 activity chưa xong có ES, EF, LS, LF, float khớp tab Activity. Mục chú giải \enquote{cạnh sửa ở L8--L11} được bỏ vì trong bản export Sheet ngày 27/10 các cạnh đó đã nằm trong cột phụ thuộc của tab Activity.
 
 Phạm vi Baseline V1.0 gồm toàn bộ yêu cầu Must; yêu cầu Should và Could (REQ-16 đến REQ-21) chỉ làm khi còn thời gian, dùng contingency A38 và không nằm trong cam kết. Nếu lịch vẫn vượt mốc, thu hẹp phạm vi theo thứ tự Could rồi Should, không bỏ core workflow (PM chốt 13/10, nhóm duyệt tại CP2 ngày 18/10).
 
@@ -257,7 +257,7 @@ Theo phản hồi của thầy ngày 08/10 (Q16), môn học không có Mileston
 
 Ngày CP3 và CP5 trong bảng là ngày dự kiến của lịch đã san tải (mục~\ref{sec:2-11}); chỉ Progress Check 09/11 và demo 07/12 là mốc của môn học. CP3 trễ 15 ngày và CP5 trễ 11 ngày so với kế hoạch ban đầu do effort Increment 1 khoảng 102 giờ người trong khi mỗi người làm khoảng 2 giờ/ngày; UAT kết thúc 05/12 nên không còn ngày dự trữ trước demo.
 
-Ngày CP3, CP5 theo lịch A21 (AI hỗ trợ tính, TV1 chọn phương án), nhóm xác nhận tại A23 ngày 25/10. Tiêu chí CP4 sửa theo trả lời Q21 ngày 25/10.
+Ngày CP3, CP5 theo lịch A21 (TV1 chọn phương án), nhóm xác nhận tại A23 ngày 25/10. Tiêu chí CP4 sửa theo trả lời Q21 ngày 25/10.
 
 \section{Ước lượng bottom-up}
 \label{sec:2-6}
@@ -322,7 +322,7 @@ A34 & Implement attendance reports \& export & 10 & 14 & 22,5 & 14,8 & TV3 \\
 \end{longtable}
 \endgroup
 
-Thời lượng (ngày) theo lịch A21 (AI hỗ trợ tính 20/10, chạy lại 21/10 khi TV1 chốt A23 ngày 25/10; TV1 chọn phương án), nhóm xác nhận tại A23 ngày 25/10; A16--A19 đã làm xong nên giữ số cũ; A38 là quỹ dự phòng ngoài chuỗi. Cột phụ trách ghi người được giao ước lượng; như nêu ở trên, số ban đầu do AI đề xuất và chưa có vòng ước lượng chéo độc lập.
+Thời lượng (ngày) theo lịch A21 (tính ngày 20/10, chạy lại 21/10 khi TV1 chốt A23 ngày 25/10; TV1 chọn phương án), nhóm xác nhận tại A23 ngày 25/10; A16--A19 đã làm xong nên giữ số cũ; A38 là quỹ dự phòng ngoài chuỗi. Cột phụ trách ghi người được giao ước lượng; như nêu ở trên, số ban đầu do AI đề xuất và chưa có vòng ước lượng chéo độc lập.
 
 \section{Hoạt động kiểm soát được}
 \label{sec:2-7}
@@ -486,7 +486,7 @@ TV5 & 8,3 & 7,5 & 10,6 & 7,6 & 14,0 & 8,1 & 2,3 & 1,0 & \textbf{59,5} \\
 
 TV1 vượt mức bình thường ở W14--W15 (15,0 và 15,9 giờ, dưới ngưỡng cao điểm 16 giờ) do các cuộc họp A44, A46 và UAT A41 rơi cùng tuần; TV1 quyết không san tải thêm (21/10). Không ai vượt cao điểm. Tổng giờ dư của TV2--TV5 đến 06/12 khoảng 140 giờ, đủ chứa quỹ A38 (30 giờ), nhưng đường găng không còn ngày dự trữ (mục~\ref{sec:2-11}).
 
-Năng lực 14 giờ/tuần và các thao tác san tải do AI hỗ trợ tính ngày 20--21/10, TV1 chọn phương án; nhóm xác nhận tại A23 (25/10). Bản chi tiết: \texttt{docs/task2/2.10-resource-plan.md}.
+Năng lực 14 giờ/tuần và các thao tác san tải tính ngày 20--21/10, TV1 chọn phương án; nhóm xác nhận tại A23 (25/10). Bản chi tiết: \texttt{docs/task2/2.10-resource-plan.md}.
 
 \section{Lịch, Gantt, đường găng và cost baseline}
 \label{sec:2-11}
@@ -560,7 +560,7 @@ Quỹ dự phòng A38 (change event, tách riêng) & A38 & 30,0 \\
 
 Quỹ A38 nằm trong giờ dư của TV2--TV5 (mục~\ref{sec:2-10}), nhưng lịch không còn ngày dự trữ: nếu change event rơi vào chuỗi găng thì nhóm cắt Could rồi Should hoặc lập Baseline V2.0. Rủi ro trễ lịch được theo dõi ở R15 (TV1 cập nhật R15 và Risk History ngày 21/10).
 
-Lịch, Gantt và cost baseline do AI hỗ trợ tính ngày 20/10, chạy lại 21/10 khi TV1 chốt A23 ngày 25/10 (\texttt{tools/schedule/baseline-v1-a23-25-10.json}); TV1 chọn phương án, nhóm xác nhận tại A23 ngày 25/10 (chọn V0). Bản chi tiết: \texttt{docs/task2/2.11-schedule.md}.
+Lịch, Gantt và cost baseline tính ngày 20/10, chạy lại 21/10 khi TV1 chốt A23 ngày 25/10 (\texttt{tools/schedule/baseline-v1-a23-25-10.json}); TV1 chọn phương án, nhóm xác nhận tại A23 ngày 25/10 (chọn V0). Bản chi tiết: \texttt{docs/task2/2.11-schedule.md}.
 
 \section{Baseline V1.0}
 \label{sec:2-12}
