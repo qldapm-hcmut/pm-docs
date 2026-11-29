@@ -67,3 +67,4 @@ Ngày,ID,Thay đổi,Lý do,Người cập nhật
 2026-11-29,R19,"Đóng: đã xảy ra (TV1 viết gần hết báo cáo), báo cáo hoàn thành đến 28/11",Quyết định D11 16/11,TV1 (ghi lại 29/11)
 2026-11-29,R21,Đóng: T-UI-01 đạt 19/11 trên một điện thoại Android; chưa kiểm nhiều kích thước màn hình,Kết quả kiểm thử 19/11,TV1 (ghi lại 29/11)
 2026-11-29,R22,"Đóng: đã xảy ra 18/11, TV1 tự duyệt danh sách V2.0 theo dự phòng",Báo cáo mục 3.7,TV1 (ghi lại 29/11)
+2026-11-29,R02,"Cập nhật: TV4 ghi 32,0 giờ và TV1 ghi 72,5 giờ cho 8 activity trên Jira ngày 29/11. Tổng 233,0 giờ cho 30 activity có estimate: 24 ít hơn PERT, 5 nhiều hơn, 1 bằng","Worklog Jira và tab Time Tracking; số cũ (128,5 giờ, 19 activity) không còn đúng",TV1 (ghi lại 29/11)

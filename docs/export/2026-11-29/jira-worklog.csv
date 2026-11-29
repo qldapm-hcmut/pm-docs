@@ -2,34 +2,65 @@ Issue,Activity,Người ghi,Ngày bắt đầu,Ngày ghi,Giờ,Ghi chú
 SCRUM-83,A21,nghiahk2005,2026-10-21,2026-10-22,3.5,
 SCRUM-85,A50,nghiahk2005,2026-10-21,2026-10-22,4.0,
 SCRUM-84,A20,Minh Đức,2026-10-25,2026-11-25,8.0,
+SCRUM-89,A36,nghiahk2005,2026-10-25,2026-11-29,4.0,
+SCRUM-92,A28,nghiatucayfai75,2026-10-26,2026-11-29,6.0,"Dựng khung frontend (PR #1): Scaffold Vite + React + TailwindCSS, cấu trúc thư mục features / pages / components / lib. Axios instance: gắn Bearer token, tự refresh khi 401 (gom request song song vào một lần refresh). Chuẩn hoá lỗi `ApiError`, map thông báo theo `error.code` (không hiển thị `error.message` từ API). AppLayout, điều hướng theo role, ProtectedRoute / RoleRoute, component UI dùng chung (Button, Badge, Field, Modal, Skeleton, Pagination, Toaster)."
 SCRUM-86,A58,nghiahk2005,2026-10-27,2026-10-27,1.5,
+SCRUM-87,A23,nghiahk2005,2026-10-28,2026-11-29,4.5,
 SCRUM-91,A26,Minh Phan,2026-10-28,2026-11-23,5.0,"PR #4, #5, #6, #7: auth persistence, login/refresh/logout, JWT, Google OIDC"
+SCRUM-91,A26,nghiatucayfai75,2026-10-28,2026-11-29,3.0,"Frontend (TV4) — đăng nhập (PR #2): Nút Google Identity Services, đổi `idToken` lấy JWT qua `POST /auth/google`; panel dán access token cho môi trường dev. AuthContext: lưu token, bootstrap phiên, lấy role từ `GET /me` (không decode JWT), logout."
 SCRUM-91,A26,Minh Phan,2026-10-29,2026-11-23,1.75,"PR #8: HTTP endpoints, middleware phân quyền"
 SCRUM-94,A27,Minh Phan,2026-10-29,2026-11-23,3.5,PR #9: quản lý bản nháp sự kiện
 SCRUM-72,A62,Minh Phan,2026-10-30,2026-11-23,5.0,"PR #11 (phần waitlist): FIFO waitlist, tự chuyển, notification"
 SCRUM-94,A27,Minh Phan,2026-10-30,2026-11-23,4.0,"PR #10, #12: duyệt sự kiện, sửa sự kiện đã công bố"
+SCRUM-94,A27,nghiatucayfai75,2026-10-30,2026-11-29,6.0,"Frontend (TV4) — quản lý sự kiện (PR #3): Danh sách và chi tiết sự kiện cho sinh viên, phân trang, lọc. Organizer: form tạo / sửa sự kiện (validate theo field), gửi duyệt, PATCH kèm header `If-Match` (optimistic locking, xử lý `VERSION_CONFLICT`). Admin: danh sách chờ duyệt, duyệt / từ chối (bắt buộc lý do), lịch sử duyệt; xử lý `SELF_APPROVAL_NOT_ALLOWED`."
 SCRUM-95,A29,Minh Phan,2026-10-30,2026-11-23,1.75,"PR #11 (phần đăng ký): đăng ký, chống trùng, chống vượt chỗ"
+SCRUM-89,A36,nghiahk2005,2026-11-01,2026-11-29,4.0,
+SCRUM-95,A29,nghiatucayfai75,2026-11-01,2026-11-29,3.0,"Frontend (TV4) — đăng ký và hủy (PR #4): Đăng ký / hủy từ trang chi tiết, hiển thị vị trí waitlist. Trang ""Đăng ký của tôi"" và chi tiết đăng ký; chặn hủy sau hạn (`CANCEL_DEADLINE_PASSED`), xử lý `ALREADY_REGISTERED`, `EVENT_FULL`."
+SCRUM-100,A35,nghiatucayfai75,2026-11-02,2026-11-29,8.0,"Màn check-in và báo cáo (PR #5): QR vé sinh viên render từ `qrToken` bằng `qrcode.react` (ASM-08). Service + hooks check-in C1–C3: QR (camera `html5-qrcode`, code-split `React.lazy`, debounce 2.5s, khoá UI khi chờ API), nhập mã 8 ký tự, MANUAL bắt buộc nhập note; hoàn tác check-in. RBAC route check-in chỉ ORGANIZER, STUDENT / ADMIN chuyển `/403` (CR-01). Thống kê B1 (`/reports/summary`), nút export danh sách đăng ký."
 SCRUM-94,A27,Minh Phan,2026-11-02,2026-11-23,2.0,"PR #16: nối luồng duyệt, danh mục sự kiện"
 SCRUM-99,A34,Minh Phan,2026-11-02,2026-11-23,5.0,PR #17 (phần 1): báo cáo tổng hợp theo phạm vi đơn vị
 SCRUM-99,A34,Minh Phan,2026-11-03,2026-11-23,5.5,PR #17 (phần 2): export CSV có audit
 SCRUM-72,A62,Minh Phan,2026-11-04,2026-11-23,4.5,"PR #21: worker hết hạn waitlist, hoàn tất sự kiện"
 SCRUM-94,A27,Minh Phan,2026-11-04,2026-11-23,5.5,"PR #20, #22: hủy sự kiện, danh sách quản lý"
+SCRUM-89,A36,nghiahk2005,2026-11-08,2026-11-29,4.0,
 SCRUM-94,A27,Minh Phan,2026-11-10,2026-11-23,2.0,PR #24: xóa bản nháp theo phạm vi đơn vị
 SCRUM-95,A29,Minh Phan,2026-11-10,2026-11-23,2.5,PR #25: Organizer hủy hộ có audit
 SCRUM-95,A29,Minh Phan,2026-11-11,2026-11-23,3.5,PR #26: response đăng ký đúng API contract
 SCRUM-91,A26,Minh Phan,2026-11-12,2026-11-23,0.75,PR #27: refresh token trả profile user
 SCRUM-95,A29,Minh Phan,2026-11-12,2026-11-23,1.25,PR #29: retry mã check-in trùng
+SCRUM-97,A32,nghiahk2005,2026-11-14,2026-11-29,3.0,
+SCRUM-108,A42,nghiahk2005,2026-11-15,2026-11-29,3.0,
+SCRUM-111,A45,nghiahk2005,2026-11-15,2026-11-29,5.5,
+SCRUM-112,A46,nghiahk2005,2026-11-15,2026-11-29,1.0,
 SCRUM-88,A24,Minh Đức,2026-11-15,2026-11-25,8.0,
+SCRUM-89,A36,nghiahk2005,2026-11-15,2026-11-29,4.0,
+SCRUM-90,A57,nghiahk2005,2026-11-15,2026-11-29,3.0,
 SCRUM-94,A27,Minh Phan,2026-11-16,2026-11-23,1.0,PR #33: response duyệt đúng API contract
-SCRUM-93,A31,hung.ngothanhhung11,2026-11-18,2026-11-24,3.0,
-SCRUM-96,A30,hung.ngothanhhung11,2026-11-18,2026-11-24,4.0,
 SCRUM-101,A40,hung.ngothanhhung11,2026-11-18,2026-11-24,5.0,
 SCRUM-105,A39,hung.ngothanhhung11,2026-11-18,2026-11-24,4.0,
-SCRUM-98,A33,Minh Đức,2026-11-20,2026-11-25,8.0,
+SCRUM-93,A31,hung.ngothanhhung11,2026-11-18,2026-11-24,3.0,
+SCRUM-96,A30,hung.ngothanhhung11,2026-11-18,2026-11-24,4.0,
 SCRUM-93,A31,hung.ngothanhhung11,2026-11-20,2026-11-24,3.0,
+SCRUM-98,A33,Minh Đức,2026-11-20,2026-11-25,8.0,
+SCRUM-108,A42,nghiahk2005,2026-11-22,2026-11-29,3.0,
+SCRUM-111,A45,nghiahk2005,2026-11-22,2026-11-29,5.5,
+SCRUM-112,A46,nghiahk2005,2026-11-22,2026-11-29,1.0,
+SCRUM-89,A36,nghiahk2005,2026-11-22,2026-11-29,5.0,
+SCRUM-90,A57,nghiahk2005,2026-11-22,2026-11-29,3.0,
 SCRUM-106,A53,Minh Phan,2026-11-23,2026-11-23,3.0,Sửa defect D02 (PR #34) và D01 (PR #35)
-SCRUM-81,A22,hung.ngothanhhung11,2026-11-24,2026-11-24,2.0,
 SCRUM-107,A41,hung.ngothanhhung11,2026-11-24,2026-11-24,2.0,
 SCRUM-109,A43,hung.ngothanhhung11,2026-11-24,2026-11-24,5.0,
+SCRUM-81,A22,hung.ngothanhhung11,2026-11-24,2026-11-24,2.0,
+SCRUM-92,A28,nghiatucayfai75,2026-11-25,2026-11-29,2.0,"Thiết kế lại giao diện theo nhận diện ĐH Bách khoa và dựng nền tảng UI dùng chung: Design token: bảng màu brand theo logo BK (#032B91, #1488DB), font Be Vietnam Pro, radius, shadow. Thêm `BrandLogo`, favicon, apple-touch-icon, theme-color; bỏ `vite.svg`. Restyle component dùng chung: Button, Badge, Field, Skeleton, Modal, states (giữ nguyên props). Layout responsive: header desktop, app bar + bottom nav mobile theo role (`GET /me`), trang Tài khoản (chỉ đọc `/me`), màn Đăng nhập. Nhán…"
+SCRUM-100,A35,nghiatucayfai75,2026-11-26,2026-11-29,0.5,"Restyle màn check-in Organizer và sửa export: Thống kê B1 (đã check-in / đã đăng ký / tỉ lệ), tab QR / Nhập mã / Danh sách, khung camera, banner kết quả + Hoàn tác (C3). Giữ debounce 2.5s, lazy-load `html5-qrcode`, modal note cho MANUAL. Fix export: chỉ gửi `format=csv` theo contract (xlsx trả 400), thêm export `attendance`, đọc `error.code` từ body lỗi dạng Blob trong `reports.api.js`. Nhánh `feat/A35-ui-checkin` — Draft PR #11."
+SCRUM-102,A37,nghiatucayfai75,2026-11-26,2026-11-29,1.5,"Tích hợp FE với backend thật (phần TV4): Dựng backend local trên WSL Ubuntu: Go toolchain 1.27 (GOTOOLCHAIN=auto), golang-migrate, PostgreSQL 16 qua Docker Compose, `AUTH_MODE=local`, token demo 3 vai trò. Kiểm thử luồng API mà UI phụ thuộc: vòng đời sự kiện, đăng ký / đăng ký lại (409 ALREADY_REGISTERED) / hủy, check-in CODE / QR / MANUAL + hoàn tác + 409 ALREADY_CHECKED_IN, ADMIN check-in → 403, export CSV registrations / attendance (BOM UTF-8), xlsx → 400. 29/29 đạt. Xác nhận FE (Windo…"
+SCRUM-102,A37,nghiatucayfai75,2026-11-26,2026-11-29,0.5,Merge `main` (gồm PR #6) vào chuỗi nhánh UI của TV4 và kiểm tra build lại các nhánh trước khi đưa PR #11 vào `main`.
+SCRUM-92,A28,nghiatucayfai75,2026-11-26,2026-11-29,1.5,"Áp dụng giao diện mới cho các màn sự kiện và vé, sửa lỗi phát hiện khi rà soát: EventCard (cover, ô ngày, thanh sức chứa theo ngưỡng còn chỗ / gần đầy / waitlist); danh sách sự kiện mobile + grid desktop; tìm kiếm `q`, chip lọc map `availableOnly`, `from/to`, `unitId`; chi tiết sự kiện với CTA cố định. ""Đăng ký của tôi"" dạng vé, tab Sắp tới / Tất cả / Đã hủy, QR từ `qrToken` ở trang chi tiết vé. Fix: ẩn bottom nav ở route có CTA cố định; tính khoảng ""Tuần này"" theo Asia/Ho_Chi_Minh, không…"
 SCRUM-107,A41,hung.ngothanhhung11,2026-11-27,2026-11-28,5.0,
 SCRUM-109,A43,hung.ngothanhhung11,2026-11-27,2026-11-28,5.0,
+SCRUM-108,A42,nghiahk2005,2026-11-29,2026-11-29,3.0,
+SCRUM-111,A45,nghiahk2005,2026-11-29,2026-11-29,6.0,
+SCRUM-112,A46,nghiahk2005,2026-11-29,2026-11-29,1.0,
+SCRUM-113,A47,nghiahk2005,2026-11-29,2026-11-29,1.0,
+SCRUM-89,A36,nghiahk2005,2026-11-29,2026-11-29,5.0,
+SCRUM-90,A57,nghiahk2005,2026-11-29,2026-11-29,3.0,

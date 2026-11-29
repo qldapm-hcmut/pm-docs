@@ -7,7 +7,7 @@ Vai trò: Kiểm thử (Tester)
 
 ## Thẻ bằng chứng
 
-Tổng giờ trên Jira: 28,0 giờ (giờ từng việc xem worklog Jira).
+Tổng giờ trên Jira: 38,0 giờ (giờ từng việc xem worklog Jira).
 
 | Activity | Việc đã làm | Effort TT (h) | Sản phẩm tạo ra | Quyết định của tôi và lý do | Bằng chứng (commit / MR / tài liệu) |
 |---|---|---|---|---|---|

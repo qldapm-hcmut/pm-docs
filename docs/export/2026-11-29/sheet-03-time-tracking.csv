@@ -56,24 +56,39 @@ Ngày (dd/mm),Thành viên,Activity ID,Activity,Giờ,Link commit / tài liệu,
 21/10,Đức Nghĩa (TV1),A21,Draft schedule & Gantt,"3,5",,W9 19/10–25/10,Jira SCRUM-83; ghi trên Jira ngày 22/10
 21/10,Đức Nghĩa (TV1),A50,Allocate resources & level schedule,4,,W9 19/10–25/10,Jira SCRUM-85; ghi trên Jira ngày 22/10
 25/10,Đức Minh (TV5),A20,Prototype QR check-in (spike),8,,W9 19/10–25/10,Jira SCRUM-84; ghi trên Jira ngày 25/11
+25/10,Đức Nghĩa (TV1),A36,Monitor progress & update logs,4,,W9 19/10–25/10,"Jira SCRUM-89; ghi trên Jira ngày 29/11; việc hằng tuần, 26 giờ chia theo Chủ nhật (4, 4, 4, 4, 5, 5)"
+26/10,Đắc Nghĩa (TV4),A28,Build UI layout & shared components,6,,W10 26/10–01/11,"Jira SCRUM-92; ghi trên Jira ngày 29/11; PR #1: dựng khung frontend (Vite, React, Tailwind, axios, layout, route theo role)"
 27/10,Đức Nghĩa (TV1),A58,Confirm scope-affecting points with client,"1,5",,W10 26/10–01/11,Jira SCRUM-86; ghi trên Jira ngày 27/10
 28/10,Quang Minh (TV3),A26,Implement authentication & roles,5,,W10 26/10–01/11,"Jira SCRUM-91; ghi trên Jira ngày 23/11; PR #4, #5, #6, #7: auth persistence, login/refresh/logout, JWT, Google OIDC"
+28/10,Đắc Nghĩa (TV4),A26,Implement authentication & roles,3,,W10 26/10–01/11,"Jira SCRUM-91; ghi trên Jira ngày 29/11; PR #2: đăng nhập Google và token dev, AuthContext"
+28/10,Đức Nghĩa (TV1),A23,Approve Project Baseline V1.0 (team),"4,5",,W10 26/10–01/11,Jira SCRUM-87; ghi trên Jira ngày 29/11
 29/10,Quang Minh (TV3),A26,Implement authentication & roles,"1,75",,W10 26/10–01/11,"Jira SCRUM-91; ghi trên Jira ngày 23/11; PR #8: HTTP endpoints, middleware phân quyền"
 29/10,Quang Minh (TV3),A27,Implement event management,"3,5",,W10 26/10–01/11,Jira SCRUM-94; ghi trên Jira ngày 23/11; PR #9: quản lý bản nháp sự kiện
 30/10,Quang Minh (TV3),A62,Implement waitlist & auto-promotion,5,,W10 26/10–01/11,"Jira SCRUM-72; ghi trên Jira ngày 23/11; PR #11 (phần waitlist): FIFO waitlist, tự chuyển, notification"
 30/10,Quang Minh (TV3),A27,Implement event management,4,,W10 26/10–01/11,"Jira SCRUM-94; ghi trên Jira ngày 23/11; PR #10, #12: duyệt sự kiện, sửa sự kiện đã công bố"
 30/10,Quang Minh (TV3),A29,Implement event registration & cancellation,"1,75",,W10 26/10–01/11,"Jira SCRUM-95; ghi trên Jira ngày 23/11; PR #11 (phần đăng ký): đăng ký, chống trùng, chống vượt chỗ"
+30/10,Đắc Nghĩa (TV4),A27,Implement event management,6,,W10 26/10–01/11,"Jira SCRUM-94; ghi trên Jira ngày 29/11; PR #3: danh sách, chi tiết, tạo và sửa, duyệt sự kiện"
+01/11,Đắc Nghĩa (TV4),A29,Implement event registration & cancellation,3,,W10 26/10–01/11,"Jira SCRUM-95; ghi trên Jira ngày 29/11; PR #4: đăng ký, hủy, Đăng ký của tôi"
+01/11,Đức Nghĩa (TV1),A36,Monitor progress & update logs,4,,W10 26/10–01/11,Jira SCRUM-89; ghi trên Jira ngày 29/11
 02/11,Quang Minh (TV3),A27,Implement event management,2,,W11 02/11–08/11,"Jira SCRUM-94; ghi trên Jira ngày 23/11; PR #16: nối luồng duyệt, danh mục sự kiện"
 02/11,Quang Minh (TV3),A34,Implement attendance reports & export,5,,W11 02/11–08/11,Jira SCRUM-99; ghi trên Jira ngày 23/11; PR #17 (phần 1): báo cáo tổng hợp theo phạm vi đơn vị
+02/11,Đắc Nghĩa (TV4),A35,Build check-in & report UI,8,,W11 02/11–08/11,"Jira SCRUM-100; ghi trên Jira ngày 29/11; PR #5: check-in QR, mã, thủ công, vé QR, thống kê, xuất danh sách"
 03/11,Quang Minh (TV3),A34,Implement attendance reports & export,"5,5",,W11 02/11–08/11,Jira SCRUM-99; ghi trên Jira ngày 23/11; PR #17 (phần 2): export CSV có audit
 04/11,Quang Minh (TV3),A62,Implement waitlist & auto-promotion,"4,5",,W11 02/11–08/11,"Jira SCRUM-72; ghi trên Jira ngày 23/11; PR #21: worker hết hạn waitlist, hoàn tất sự kiện"
 04/11,Quang Minh (TV3),A27,Implement event management,"5,5",,W11 02/11–08/11,"Jira SCRUM-94; ghi trên Jira ngày 23/11; PR #20, #22: hủy sự kiện, danh sách quản lý"
+08/11,Đức Nghĩa (TV1),A36,Monitor progress & update logs,4,,W11 02/11–08/11,Jira SCRUM-89; ghi trên Jira ngày 29/11
 10/11,Quang Minh (TV3),A27,Implement event management,2,,W12 09/11–15/11,Jira SCRUM-94; ghi trên Jira ngày 23/11; PR #24: xóa bản nháp theo phạm vi đơn vị
 10/11,Quang Minh (TV3),A29,Implement event registration & cancellation,"2,5",,W12 09/11–15/11,Jira SCRUM-95; ghi trên Jira ngày 23/11; PR #25: Organizer hủy hộ có audit
 11/11,Quang Minh (TV3),A29,Implement event registration & cancellation,"3,5",,W12 09/11–15/11,Jira SCRUM-95; ghi trên Jira ngày 23/11; PR #26: response đăng ký đúng API contract
 12/11,Quang Minh (TV3),A26,Implement authentication & roles,"0,75",,W12 09/11–15/11,Jira SCRUM-91; ghi trên Jira ngày 23/11; PR #27: refresh token trả profile user
 12/11,Quang Minh (TV3),A29,Implement event registration & cancellation,"1,25",,W12 09/11–15/11,Jira SCRUM-95; ghi trên Jira ngày 23/11; PR #29: retry mã check-in trùng
+14/11,Đức Nghĩa (TV1),A32,Plan increment 2 in detail,3,,W12 09/11–15/11,Jira SCRUM-97; ghi trên Jira ngày 29/11
 15/11,Đức Minh (TV5),A24,Set up codebase & deployment (bỏ hạng mục CI),8,,W12 09/11–15/11,Jira SCRUM-88; ghi trên Jira ngày 25/11
+15/11,Đức Nghĩa (TV1),A36,Monitor progress & update logs,4,,W12 09/11–15/11,Jira SCRUM-89; ghi trên Jira ngày 29/11
+15/11,Đức Nghĩa (TV1),A42,Analyse planned vs actual performance,3,,W12 09/11–15/11,"Jira SCRUM-108; ghi trên Jira ngày 29/11; san tải, chia đều W12 đến W14"
+15/11,Đức Nghĩa (TV1),A45,Compile final report,"5,5",,W12 09/11–15/11,"Jira SCRUM-111; ghi trên Jira ngày 29/11; san tải, chia đều W12 đến W14"
+15/11,Đức Nghĩa (TV1),A46,Rehearse demo & viva,1,,W12 09/11–15/11,"Jira SCRUM-112; ghi trên Jira ngày 29/11; san tải, chia đều W12 đến W14"
+15/11,Đức Nghĩa (TV1),A57,Chair traceability & consistency reviews,3,,W12 09/11–15/11,"Jira SCRUM-90; ghi trên Jira ngày 29/11; san tải, chia đều W12 đến W14"
 16/11,Quang Minh (TV3),A27,Implement event management,1,,W13 16/11–22/11,Jira SCRUM-94; ghi trên Jira ngày 23/11; PR #33: response duyệt đúng API contract
 18/11,Thanh Hùng (TV2),A40,Write test cases for increment 2,5,,W13 16/11–22/11,Jira SCRUM-101; ghi trên Jira ngày 24/11
 18/11,Thanh Hùng (TV2),A39,Test increment 2 & regression,4,,W13 16/11–22/11,Jira SCRUM-105; ghi trên Jira ngày 24/11
@@ -81,9 +96,25 @@ Ngày (dd/mm),Thành viên,Activity ID,Activity,Giờ,Link commit / tài liệu,
 18/11,Thanh Hùng (TV2),A30,Test & demo increment 1,4,,W13 16/11–22/11,Jira SCRUM-96; ghi trên Jira ngày 24/11
 20/11,Đức Minh (TV5),A33,Implement QR check-in & attendance,8,,W13 16/11–22/11,Jira SCRUM-98; ghi trên Jira ngày 25/11
 20/11,Thanh Hùng (TV2),A31,Write test cases for increment 1,3,,W13 16/11–22/11,Jira SCRUM-93; ghi trên Jira ngày 24/11
+22/11,Đức Nghĩa (TV1),A36,Monitor progress & update logs,5,,W13 16/11–22/11,Jira SCRUM-89; ghi trên Jira ngày 29/11
+22/11,Đức Nghĩa (TV1),A42,Analyse planned vs actual performance,3,,W13 16/11–22/11,Jira SCRUM-108; ghi trên Jira ngày 29/11
+22/11,Đức Nghĩa (TV1),A45,Compile final report,"5,5",,W13 16/11–22/11,Jira SCRUM-111; ghi trên Jira ngày 29/11
+22/11,Đức Nghĩa (TV1),A46,Rehearse demo & viva,1,,W13 16/11–22/11,Jira SCRUM-112; ghi trên Jira ngày 29/11
+22/11,Đức Nghĩa (TV1),A57,Chair traceability & consistency reviews,3,,W13 16/11–22/11,Jira SCRUM-90; ghi trên Jira ngày 29/11
 23/11,Quang Minh (TV3),A53,Fix defects & deploy release,3,,W14 23/11–29/11,Jira SCRUM-106; ghi trên Jira ngày 23/11; Sửa defect D02 (PR #34) và D01 (PR #35)
 24/11,Thanh Hùng (TV2),A41,Conduct user acceptance test,2,,W14 23/11–29/11,Jira SCRUM-107; ghi trên Jira ngày 24/11
 24/11,Thanh Hùng (TV2),A43,Prepare closure & handover plan,5,,W14 23/11–29/11,Jira SCRUM-109; ghi trên Jira ngày 24/11
 24/11,Thanh Hùng (TV2),A22,Write quality plan & test strategy,2,,W14 23/11–29/11,Jira SCRUM-81; ghi trên Jira ngày 24/11
+25/11,Đắc Nghĩa (TV4),A28,Build UI layout & shared components,2,,W14 23/11–29/11,"Jira SCRUM-92; ghi trên Jira ngày 29/11; Draft PR #7, #8: giao diện theo nhận diện Bách khoa, layout responsive"
+26/11,Đắc Nghĩa (TV4),A28,Build UI layout & shared components,"1,5",,W14 23/11–29/11,"Jira SCRUM-92; ghi trên Jira ngày 29/11; Draft PR #9, #10: màn sự kiện và vé"
+26/11,Đắc Nghĩa (TV4),A35,Build check-in & report UI,"0,5",,W14 23/11–29/11,"Jira SCRUM-100; ghi trên Jira ngày 29/11; Draft PR #11: restyle check-in, sửa xuất danh sách"
+26/11,Đắc Nghĩa (TV4),A37,Integrate core workflow,"1,5",,W14 23/11–29/11,"Jira SCRUM-102; ghi trên Jira ngày 29/11; dựng backend local, kiểm thử 29/29 luồng API mà giao diện phụ thuộc"
+26/11,Đắc Nghĩa (TV4),A37,Integrate core workflow,"0,5",,W14 23/11–29/11,"Jira SCRUM-102; ghi trên Jira ngày 29/11; merge main (gồm PR #6) vào chuỗi nhánh UI, kiểm tra build"
 27/11,Thanh Hùng (TV2),A41,Conduct user acceptance test,5,,W14 23/11–29/11,Jira SCRUM-107; ghi trên Jira ngày 28/11
 27/11,Thanh Hùng (TV2),A43,Prepare closure & handover plan,5,,W14 23/11–29/11,Jira SCRUM-109; ghi trên Jira ngày 28/11
+29/11,Đức Nghĩa (TV1),A47,Submit final deliverables,1,,W14 23/11–29/11,Jira SCRUM-113; ghi trên Jira ngày 29/11
+29/11,Đức Nghĩa (TV1),A42,Analyse planned vs actual performance,3,,W14 23/11–29/11,Jira SCRUM-108; ghi trên Jira ngày 29/11
+29/11,Đức Nghĩa (TV1),A45,Compile final report,6,,W14 23/11–29/11,Jira SCRUM-111; ghi trên Jira ngày 29/11
+29/11,Đức Nghĩa (TV1),A46,Rehearse demo & viva,1,,W14 23/11–29/11,Jira SCRUM-112; ghi trên Jira ngày 29/11
+29/11,Đức Nghĩa (TV1),A57,Chair traceability & consistency reviews,3,,W14 23/11–29/11,Jira SCRUM-90; ghi trên Jira ngày 29/11
+29/11,Đức Nghĩa (TV1),A36,Monitor progress & update logs,5,,W14 23/11–29/11,Jira SCRUM-89; ghi trên Jira ngày 29/11
