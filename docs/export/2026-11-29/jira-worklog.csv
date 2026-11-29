@@ -1,0 +1,35 @@
+Issue,Activity,Người ghi,Ngày bắt đầu,Ngày ghi,Giờ,Ghi chú
+SCRUM-83,A21,nghiahk2005,2026-10-21,2026-10-22,3.5,
+SCRUM-85,A50,nghiahk2005,2026-10-21,2026-10-22,4.0,
+SCRUM-84,A20,Minh Đức,2026-10-25,2026-11-25,8.0,
+SCRUM-86,A58,nghiahk2005,2026-10-27,2026-10-27,1.5,
+SCRUM-91,A26,Minh Phan,2026-10-28,2026-11-23,5.0,"PR #4, #5, #6, #7: auth persistence, login/refresh/logout, JWT, Google OIDC"
+SCRUM-91,A26,Minh Phan,2026-10-29,2026-11-23,1.75,"PR #8: HTTP endpoints, middleware phân quyền"
+SCRUM-94,A27,Minh Phan,2026-10-29,2026-11-23,3.5,PR #9: quản lý bản nháp sự kiện
+SCRUM-72,A62,Minh Phan,2026-10-30,2026-11-23,5.0,"PR #11 (phần waitlist): FIFO waitlist, tự chuyển, notification"
+SCRUM-94,A27,Minh Phan,2026-10-30,2026-11-23,4.0,"PR #10, #12: duyệt sự kiện, sửa sự kiện đã công bố"
+SCRUM-95,A29,Minh Phan,2026-10-30,2026-11-23,1.75,"PR #11 (phần đăng ký): đăng ký, chống trùng, chống vượt chỗ"
+SCRUM-94,A27,Minh Phan,2026-11-02,2026-11-23,2.0,"PR #16: nối luồng duyệt, danh mục sự kiện"
+SCRUM-99,A34,Minh Phan,2026-11-02,2026-11-23,5.0,PR #17 (phần 1): báo cáo tổng hợp theo phạm vi đơn vị
+SCRUM-99,A34,Minh Phan,2026-11-03,2026-11-23,5.5,PR #17 (phần 2): export CSV có audit
+SCRUM-72,A62,Minh Phan,2026-11-04,2026-11-23,4.5,"PR #21: worker hết hạn waitlist, hoàn tất sự kiện"
+SCRUM-94,A27,Minh Phan,2026-11-04,2026-11-23,5.5,"PR #20, #22: hủy sự kiện, danh sách quản lý"
+SCRUM-94,A27,Minh Phan,2026-11-10,2026-11-23,2.0,PR #24: xóa bản nháp theo phạm vi đơn vị
+SCRUM-95,A29,Minh Phan,2026-11-10,2026-11-23,2.5,PR #25: Organizer hủy hộ có audit
+SCRUM-95,A29,Minh Phan,2026-11-11,2026-11-23,3.5,PR #26: response đăng ký đúng API contract
+SCRUM-91,A26,Minh Phan,2026-11-12,2026-11-23,0.75,PR #27: refresh token trả profile user
+SCRUM-95,A29,Minh Phan,2026-11-12,2026-11-23,1.25,PR #29: retry mã check-in trùng
+SCRUM-88,A24,Minh Đức,2026-11-15,2026-11-25,8.0,
+SCRUM-94,A27,Minh Phan,2026-11-16,2026-11-23,1.0,PR #33: response duyệt đúng API contract
+SCRUM-93,A31,hung.ngothanhhung11,2026-11-18,2026-11-24,3.0,
+SCRUM-96,A30,hung.ngothanhhung11,2026-11-18,2026-11-24,4.0,
+SCRUM-101,A40,hung.ngothanhhung11,2026-11-18,2026-11-24,5.0,
+SCRUM-105,A39,hung.ngothanhhung11,2026-11-18,2026-11-24,4.0,
+SCRUM-98,A33,Minh Đức,2026-11-20,2026-11-25,8.0,
+SCRUM-93,A31,hung.ngothanhhung11,2026-11-20,2026-11-24,3.0,
+SCRUM-106,A53,Minh Phan,2026-11-23,2026-11-23,3.0,Sửa defect D02 (PR #34) và D01 (PR #35)
+SCRUM-81,A22,hung.ngothanhhung11,2026-11-24,2026-11-24,2.0,
+SCRUM-107,A41,hung.ngothanhhung11,2026-11-24,2026-11-24,2.0,
+SCRUM-109,A43,hung.ngothanhhung11,2026-11-24,2026-11-24,5.0,
+SCRUM-107,A41,hung.ngothanhhung11,2026-11-27,2026-11-28,5.0,
+SCRUM-109,A43,hung.ngothanhhung11,2026-11-27,2026-11-28,5.0,

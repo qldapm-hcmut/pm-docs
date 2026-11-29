@@ -1,0 +1,42 @@
+CP,Ngày thực tế,Tiêu chí kiểm tra,Kết quả,Người duyệt,Hành động tiếp theo
+CP1,04/10/2026 (kế hoạch),"Scope, exclusions, objectives và MoE đầy đủ, nhất quán với Client Log; có go/no-go","Chưa có đủ biên bản CP1 (review chéo 04/10). Client đồng ý scope và MoE ngày 08/10 (Q10, Q11) là phản hồi riêng, không thay cho biên bản.",Cả nhóm; TV1 chịu trách nhiệm,Dùng làm đầu vào Baseline V1.0
+M1,05/10/2026,"Trình bày 6 mục Initiation & Definition theo bảng milestone của đề: client consultation, evaluation, objectives, stakeholders, infrastructure, lifecycle; số liệu slide khớp tài liệu","Nhóm không trình bày: buổi 05/10 thầy chỉ gọi một số nhóm báo cáo, nhóm 9 không được gọi; không có nhận xét của client. Scope và MoE được client đồng ý qua email 08/10 (Q10, Q11).",Giảng viên (client),"Không có nhận xét M1 để ghi; vòng 2 gửi 08/10 16:39, thầy trả lời 19:58"
+CP2,18/10/2026 (họp nhóm 15h),"Baseline V1.0: truy vết nhất quán, ước lượng có giả định, rủi ro có owner, lịch khả thi về tài nguyên; đã xử lý các điểm ảnh hưởng scope (A58); mốc nội bộ, không phải milestone của môn","Đạt có điều kiện. Nhóm đồng ý: cam kết toàn bộ Must, cắt Could rồi Should; stack React, Go, PostgreSQL; phân vai mới (TV1 quản trị và báo cáo; TV2 kiểm thử; TV3, TV5 backend; TV4 frontend); L1–L7; phần lớn estimate và PD. Estimate implement/testing còn ý kiến trái chiều, PM chốt giữ số hiện tại 20/10 (riêng A20 P = 6 theo TV3). Còn mở: lịch A21 và san tải A50 (ngày trong tab 10 chưa khớp CP3 01/11, Progress Check 09/11); TV3 xác nhận phần bổ sung PD-02.",Cả nhóm xác nhận; TV1 ký,"Cập nhật 21/10: A21, A50 đã xong (TV1 báo); họp A23 ngày 25/10.
+
+SỬA 08/11: ô Kết quả còn câu 'Còn mở: lịch A21 và san tải A50'; hai việc này đã xong 21/10 như dòng trên."
+CP3,"Chưa diễn ra (dự kiến 11–16/11/2026 theo lịch A21)
+
+SỬA 23/11: kiểm thử API 18/11, giao diện 19/11 (nhánh PR #6), hồi quy 20/11 (TV2).
+
+SỬA 28/11: kiểm thử lại trên main ngày 27/11 (TV2), sau khi FE PR #6 và #11 vào main ngày 26/11.","Increment 1 chạy end-to-end: đăng nhập, tạo sự kiện, đăng ký, hủy, danh sách chờ; test case đạt","Chưa đánh giá
+
+SỬA 23/11: chưa đạt hoàn toàn tiêu chí ""test case đạt"". 35 ca: 32 đạt, 2 không đạt (T-AUTH-04 mã lỗi tự duyệt, D02; T-WL-03 lỗi lưu thông báo PROMOTED làm hủy đăng ký thất bại, D01), 1 chưa chạy (T-AUTH-01, chưa có Google Client ID). Luồng đăng nhập demo, tạo, duyệt, đăng ký, hủy, danh sách chờ, check-in QR, báo cáo chạy xuyên suốt trên bản ghép backend main và frontend PR #6 (E2E 12/13 ca đạt); chưa chạy trên main của frontend. Chi tiết: pm-docs docs/quality/results/cp3-2026-11-20.md và regression-2026-11-20.md.
+
+SỬA 28/11: kiểm thử lại trên main ngày 27/11: API 30/30, Go integration 606/606, frontend 5/5, E2E 13/13 (sau FE PR #12 sửa D03); D01, D02 đã đóng. Còn T-AUTH-01 chưa chạy (chưa có Google Client ID) và T-CI-03 mới đo trên một thiết bị: tiêu chí test case đạt ở mức có giới hạn.",TV2 (QA),"Ghi deviation nếu có; cắt phần Could khỏi Increment 2 (thứ tự cắt: Could rồi Should)
+
+SỬA 23/11: sửa D01 (TV3), chạy lại bộ API và E2E khi PR #6 vào main; UAT 26–27/11 (A41).
+
+SỬA 28/11: đã chạy lại bộ API và E2E trên main (27/11); UAT nội bộ do TV2 làm, TV1 xác nhận 28/11 (xem CP5)."
+CP4 (Progress Check),"Chưa diễn ra (kế hoạch 09/11/2026)
+
+SỬA 16/11: 09/11/2026 (buổi Progress Check đã diễn ra).","Core workflow đến check-in; A34 (báo cáo) không chặn CP4 theo phương án nội bộ TV1, chưa được client xác nhận riêng (Q16 chỉ xác nhận cách tổ chức mốc); actual effort và lịch so với V1.0; sổ rủi ro cập nhật
+
+SỬA 27/10: thầy đã xác nhận phạm vi ở Q21 (trả lời 25/10 07:32). Chưa bắt buộc hoàn thiện toàn bộ workflow, gồm QR check-in và báo cáo/Excel/CSV. Chức năng đã hoàn thành phải demo chạy được, không chỉ giao diện hoặc mô tả thiết kế; chức năng đang làm (waitlist A62 xong 10/11, QR A33) trình bày tiến độ và kế hoạch hoàn thành; actual effort và lịch so với V1.0; sổ rủi ro cập nhật","Chưa đánh giá
+
+SỬA 16/11: Nhóm 9 không được gọi, không trình bày, không có nhận xét của client (TV1 báo 16/11). Q21 vẫn là cơ sở phạm vi; không có xác nhận nào của thầy về phần demo. Tình trạng thực tế lúc đó: backend đã có code trên main, frontend và CI chưa lên main (xem Weekly Log W12).","Client (giảng viên)
+
+SỬA 16/11: Không có nhận xét; TV1 ghi nhận.",Demo phần đã xong; trình bày deviation và dùng contingency A38 nếu cần
+CP5,"Chưa diễn ra (dự kiến 01–05/12/2026 theo lịch A21)
+
+SỬA 28/11: UAT nội bộ chạy 24–27/11 theo Baseline V2.0 (TV2 thực hiện, TV1 xác nhận 28/11).","Client nghiệm thu theo tiêu chí acceptance đã thống nhất
+
+SỬA 28/11: thực tế là UAT nội bộ do TV2 và TV1 làm, không qua nghiệm thu riêng của thầy; demo trực tiếp với thầy theo lịch thầy xếp.","Chưa đánh giá
+
+SỬA 28/11: UAT nội bộ đạt có giới hạn (TV1 xác nhận 28/11). Đạt: 13/13 ca chính E2E trên main sau FE PR #12. Giới hạn: U3 (form sự kiện) đạt một phần; T-AUTH-01 chưa kiểm; T-CI-03 mới một thiết bị; PD-05 đã được TV2 kiểm (TV1 báo 29/11); frontend chưa có màn hình thông báo (Q22).","Client
+
+SỬA 28/11: TV2, TV1 (UAT nội bộ)",Lỗi nghiêm trọng sửa ngay trong 01–05/12; mục chưa đạt ghi vào outstanding issues của closure plan
+"CP2 (bổ sung, A23)",25/10/2026 (họp 15h Chủ nhật),"Baseline V1.0: truy vết nhất quán, ước lượng có giả định, rủi ro có owner, lịch khả thi về tài nguyên; mốc nội bộ","Cả 18 mục checklist A23 được nhóm đồng ý (TV1 báo 27/10). Cost baseline 394,2 person-hours (364,2 + quỹ A38 30). Mục 17: chọn V0, giữ lịch, 0 ngày dự trữ trước demo 07/12. Mục 18: giữ GitLab (repo) và Jenkins (CI), do Quang Minh (TV3) giữ",Cả nhóm xác nhận; TV1 ký,"Xuất v1.0.pdf, MR riêng, gắn tag baseline-v1.0 khi repo chung sẵn sàng; sửa trạng thái 2.4, 2.5, 2.6, 2.10, 2.11, báo cáo 2.12; ghi Weekly Log W9
+
+SỬA 08/11: mục 18 (giữ GitLab và Jenkins) không còn áp dụng từ 30/10 (nhóm đã chuyển GitHub, CI do người dựng repo thiết lập); v1.0.pdf chưa xuất, hạn chưa có ngày.
+
+SỬA 28/11: v1.0.pdf lập ngày 16/11 và vào repo pm-docs qua PR #8; tag baseline-v1.0 gắn ngày 23/11 (Phụ lục C báo cáo)."

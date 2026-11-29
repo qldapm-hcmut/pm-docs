@@ -1,0 +1,69 @@
+Ngày,ID,Thay đổi,Lý do,Người cập nhật
+2026-10-02,R10,"Rủi ro xảy ra: M1 là buổi trình bày 05/10, không phải hạn nộp 11/10. Chuyển thành issue I01, kích hoạt phương án dự phòng",Nhóm đối chiếu lại thông báo trên lớp,TV1
+2026-10-08,R13,"Đóng: thầy xác nhận không có Milestone 2 và 3, chỉ một Progress Check",Phản hồi Q16 ngày 08/10 (19:58),TV1
+2026-10-08,R01,"P 3→2, exposure 12→8",Vòng 2 gửi 16:39 được trả lời trong cùng ngày 19:58,TV1
+2026-10-08,R05,Cập nhật giảm thiểu: contingency chung thay cho activity riêng,"Q17: change event không báo trước nội dung, không tạo activity riêng",TV1
+2026-10-13,R11,"P 3→2, exposure 12→8; thêm mirror công khai",PM chốt mirror công khai ngày 13/10,TV1
+2026-10-13,R14,Thêm mới: yêu cầu mới từ Q19 làm tăng effort,Phản hồi 08/10 thêm sửa/hủy sự kiện và thông báo,TV1
+2026-10-13,R15,Thêm mới: lịch vượt Progress Check và demo theo năng lực E01,Phân tích tải và đề xuất thời lượng (nháp AI) ngày 12/10,TV1
+2026-10-13,R16,Thêm mới: báo cáo tích hợp muộn ở A39,A34 không còn chặn A37 để giữ Progress Check,TV1
+2026-10-13,R17,Thêm mới: tranh chấp khi waitlist tự chuyển,"Q14, Q15: quy tắc waitlist và đăng ký lại",TV1
+2026-10-13,R18,Thêm mới: thông báo thất bại hoặc thiếu kênh email,Q14: thông báo lỗi không hoàn tác việc chuyển,TV1
+2026-10-13,R19,Thêm mới: TV1 quá tải,Tải theo tuần vượt 7h khi tính theo effort đã chốt,TV1
+2026-10-13,R20,Thêm mới: lộ thông tin xác thực khi mirror công khai,Quyết định mirror công khai; file ghi mật khẩu trong thư mục dự án,TV1
+2026-10-14,R02,Sửa giảm thiểu (tính cả AI review/test/sửa lỗi; báo PM khi vượt) và dự phòng (cân bằng tài nguyên/reserve hoặc đổi scope),TV3 rà estimate và rủi ro (checklist 14/10),TV1 (ghi lại 20/10)
+2026-10-14,R14,"Sửa giảm thiểu: tính sửa/hủy sự kiện và thông báo trong A27, tránh tính trùng A29; dự phòng: PM/BA xác nhận REQ-21 trước khi cắt","TV3 rà estimate A27, A29 (checklist 14/10)",TV1 (ghi lại 20/10)
+2026-10-14,R17,"Sửa giảm thiểu (test FIFO, không chuyển trùng, đồng thời 100 lượt) và dự phòng (fallback thủ công có quyền riêng)",TV3 rà thiết kế waitlist (checklist 14/10),TV1 (ghi lại 20/10)
+2026-10-14,R21,"Thêm mới: giao diện quét QR hoặc form vỡ layout trên điện thoại nhỏ (P3, I4)","Owner TV4 bổ sung, xác nhận 14/10",TV1 (ghi lại 20/10)
+2026-10-14,R22,"Thêm mới: chậm review tài liệu chéo do thành viên bận (P4, I3)","Owner TV4 bổ sung, xác nhận 14/10",TV1 (ghi lại 20/10)
+2026-10-20,R02,Bổ sung: ý kiến trái chiều về estimate implement/testing tại CP2 18/10; PM giữ số 20/10,Kết quả CP2 18/10,TV1 (ghi lại 20/10)
+2026-10-20,R19,"Cập nhật giảm thiểu: TV1 nhận toàn bộ phần quản trị và báo cáo từ 18/10; chờ chấm lại P, I",Phân vai lại tại họp 18/10,TV1 (ghi lại 20/10)
+2026-10-22,R15,"Sửa mô tả: năng lực 14h/tuần (E01) thay 12h/tuần; thêm kết quả lịch A21: chỉ vừa kịp 07/12, không còn ngày dự trữ, Progress Check 09/11 chưa có QR check-in",E01 chốt 14h/tuần (20/10); lịch A21 chạy lại 21/10,TV1 (ghi lại 22/10)
+2026-10-22,R05,"Sửa giảm thiểu: A38 là quỹ dự phòng 30h ngoài chuỗi (L6 = B), bỏ ""8 ngày sau Progress Check""","L6 = B, nhóm duyệt tại CP2 18/10",TV1 (ghi lại 22/10)
+2026-10-22,R19,"Sửa mô tả: năng lực khoảng 14h/tuần (E01) thay 7h/tuần, khớp báo cáo","Năng lực TV1 chốt 14h/tuần (A50, 20/10)",TV1 (ghi lại 22/10)
+2026-10-22,R11,"Đính chính: tab 4 ghi ""Đã đóng 18/10"" nhưng I03 xảy ra 22/10 (GitLab chạy trên máy cá nhân, các thành viên khác không truy cập được) nên rủi ro thực tế vẫn mở. Xử lý tại A23 25/10: giữ GitLab và Jenkins, do TV3 giữ. Chưa chốt cách các thành viên truy cập repo, mirror công khai gửi thầy, TV5 kiểm stage Baseline frozen. Trạng thái: Open; owner đổi từ TV5 sang TV3","I03 (22/10) trái với dòng ""Đã đóng 18/10""; quyết định A23 25/10",TV1 (ghi lại 27/10)
+2026-10-25,R15,"Rủi ro được nhóm chấp nhận: A23 chọn phương án V0 (giữ lịch, 0 ngày dự trữ trước demo 07/12), không tạo config V1/V2. Cost baseline 394,2h. Các giảm thiểu hiện có giữ nguyên (Baseline chỉ Must, cắt Could rồi Should)","Họp A23 ngày 25/10: nhóm đồng ý toàn bộ 18 mục checklist, mục 17 chọn V0",TV1 (ghi lại 27/10)
+2026-11-01,R04,"Giảm thiểu chưa thực hiện: spike A20 chưa làm, quá hạn 24/10. Giữ nguyên P 3, I 4, chờ owner TV5 chấm lại sau spike",TV1 báo 01/11; TV3 chuẩn bị bổ sung QR vào PR #14 nên cần kết quả spike trước khi chốt,TV1
+2026-11-08,R11,Đề xuất đóng: nhóm đã chuyển sang GitHub (org qldapm-hcmut) ngày 30/10; GitLab tự host không còn dùng; I03 chấm dứt. Giảm thiểu và dự phòng cũ không còn áp dụng,TV1 chốt 30/10 đã chuyển khỏi GitLab; CI/CD do người dựng repo code thiết lập (thay quyết định Jenkins 21/10),TV1 (nháp AI 08/11)
+2026-11-08,R15,"Rủi ro đang xảy ra: A24, A28, A31, A20, A22 quá hạn trên Jira (hạn 22–28/10), chưa thấy bằng chứng trên GitHub cho frontend, CI, deploy; tab Activity float -9 đến -12 trên chuỗi A24→A37. Đề xuất P 4→5, exposure 16→20; TV1 quyết (P, I trong tab 4 chưa đổi)","Đối chiếu Jira, GitHub, Sheet ngày 08/11, một ngày trước Progress Check",TV1 (nháp AI 08/11)
+2026-11-08,R20,"Bổ sung: pm-docs public từ 30/10 sau khi quét secret; 08/11 kiểm tra quyền chia sẻ Sheet master vẫn là 'bất kỳ ai có link đều sửa được' trong khi link nằm trong repo public. Đề xuất P 2→4 (exposure 20) đến khi giới hạn quyền; TV1 quyết (P, I trong tab 4 chưa đổi); giảm thiểu thêm: thêm thành viên theo email rồi tắt chia sẻ bằng link",Kiểm tra quyền Drive 08/11 (chỉ đọc); đã ghi nhận từ 01/11,TV1 (nháp AI 08/11)
+2026-11-08,R02,"Bổ sung: chưa kiểm chứng được vì thiếu actual (Time Tracking 52,5h, dừng 22/10; Jira worklog 9h của TV1). Giữ P, I",Thiếu dữ liệu actual; đang thu giờ 22/10–08/11,TV1 (nháp AI 08/11)
+2026-11-08,R23,Thêm mới (đề xuất): giao diện web chưa có trên main; Progress Check chỉ demo được API,Nhánh fix/frontend-api-integration rỗng; A28 Backlog quá hạn 08/11,TV1 (nháp AI 08/11)
+2026-11-08,R24,Thêm mới (đề xuất): toàn bộ PR và commit backend do một người; chưa có bằng chứng review chéo; main chưa bảo vệ,GitHub 08/11: 22 PR và 57 commit từ 25/10 đều của một tác giả; truy cập API trả 'Branch not protected',TV1 (nháp AI 08/11)
+2026-11-16,R11,"Đóng: TV1 duyệt đề xuất đóng 08/11; GitHub thay GitLab, I03 chấm dứt",TV1 duyệt 16/11,TV1
+2026-11-16,R15,"Chấm lại P 4→5, exposure 16→20 (TV1 chốt). A30 (hạn 16/11) chưa chạy, A24 và A28 vẫn quá hạn; Progress Check 09/11 không có nhận xét; thầy thông báo hai tuần cuối demo và viva; mốc sẵn sàng 29/11, lịch rút gọn P-A","Đối chiếu Jira, GitHub, Sheet ngày 16/11; quyết định D1, D2",TV1
+2026-11-16,R20,"Bổ sung: Sheet master vẫn 'bất kỳ ai có link là người chỉnh sửa', chỉ TV1 trong danh sách theo email. TV1 quyết giữ nguyên, chấp nhận rủi ro, sẽ báo nhóm; P, I giữ nguyên (P 2, I 5), đề xuất P 4 ngày 08/11 không áp dụng",Quyết định D10 ngày 16/11,TV1
+2026-11-16,R23,"Duyệt đề xuất 08/11: owner TV4, P5, I4 giữ nguyên. Cập nhật: frontend main chỉ có scaffold; PR #6 đang mở, mục tiêu merge trước 19/11",TV1 chọn owner 16/11; kiểm tra GitHub 16/11,TV1
+2026-11-16,R24,"Duyệt đề xuất 08/11: owner TV2, P3, I5 giữ nguyên. Cập nhật: PR #28 của tài khoản khác đang mở; chưa có branch protection; yêu cầu review chéo trước khi merge",TV1 chọn owner 16/11; kiểm tra GitHub 16/11,TV1
+2026-11-16,R25,"Thêm mới: demo và viva có thể sớm hơn mốc 07/12; P5, I4, owner TV1",Thầy thông báo hai tuần cuối các nhóm demo và viva (TV1 báo 16/11); quyết định D1,TV1
+2026-11-16,R26,"Thêm mới: chưa có bằng chứng kiểm thử; P4, I4, owner TV2",Không thấy kết quả test trong docs/quality/results/ lúc 16/11,TV1
+2026-11-16,R19,"Bổ sung: TV1 viết gần hết báo cáo (D11); tải tăng, P, I chờ TV1 chấm lại",Quyết định D11 ngày 16/11,TV1
+2026-11-16,R09,"Bổ sung: TV1 chốt Docker local kèm video dự phòng (D3), hosting là Could; rủi ro hosting giảm, P, I chờ owner TV5 chấm lại",Quyết định D3 ngày 16/11,TV1
+2026-11-23,R01,Đóng: không còn câu hỏi nào chờ thầy; scope đã chốt ở Baseline V2.0,"Client Log đến Q22 (25/10) đã có trả lời đủ; thầy không báo thêm yêu cầu về phạm vi; thông báo hai tuần cuối demo và viva (16/11) là change event, xử lý ở R25 và báo cáo mục 3.6; nhóm không gửi email hỏi thêm (TV1 chốt 16/11)",TV1
+2026-11-23,R16,Đóng: báo cáo đã được tích hợp và kiểm với bộ 500 đăng ký (250 đã check-in) ở lượt A39 ngày 20/11; không phát hiện lỗi dữ liệu,"T-RP-01 đến 03 đạt, summary và hai file CSV khớp dữ liệu nguồn; kiểm ở mức API, giao diện báo cáo chưa kiểm riêng",TV1
+2026-11-23,R26,Đóng: đã có bằng chứng kiểm thử,"TV2 chạy 35 test case 18–20/11 và lưu kết quả ở docs/quality/results/: 32 đạt, 2 không đạt, 1 chưa chạy. Giới hạn còn lại (D01, D02, T-AUTH-01, UAT, thiết bị) ghi ở báo cáo 3.5",TV1
+2026-11-23,R03,Đóng: tuần nghỉ giữa kỳ và giai đoạn thi giữa kỳ đã qua,TV1 xác nhận hết rủi ro ngày 23/11,TV1
+2026-11-23,R20,"Bổ sung: TV1 tiếp tục chấp nhận mở Sheet master cho bất kỳ ai có link chỉnh sửa và sẽ chuyển lại thành chỉ đọc sau (chưa nêu thời điểm); P, I giữ nguyên (P 2, I 5), rủi ro còn mở",TV1 xác nhận ngày 23/11,TV1
+2026-11-23,R19,"Giữ P 4, I 3 (exposure 12) sau khi TV1 xem lại tải; đóng mục chờ chấm lại từ 20/10 và 16/11",TV1 quyết ngày 23/11,TV1
+2026-11-23,R09,"Chấm lại P 2→3, I 4, exposure 8→12 (TV1 duyệt đề xuất AI). Đổi mô tả từ 'hosting lỗi' sang Docker demo lỗi trên máy demo hoặc chưa có video dự phòng; giảm thiểu: chạy thử từ máy sạch trước demo, quay video; dự phòng: phát video, demo API. Hạ về P 2 khi TV5 chạy máy sạch và có video","Nhóm bỏ hosting cloud (D3, 16/11); Docker mới chạy trên máy TV2 (18–20/11), chưa chạy từ máy sạch của TV5, video chưa có",TV1
+2026-11-23,R05,"Bổ sung: change event đầu tiên của thầy, thông báo trên lớp thứ Hai 16/11 (demo và viva trong hai tuần cuối, mốc sớm hơn khoảng một tuần so với 07/12); phản hồi theo báo cáo mục 3.6 và Baseline V2.0; quỹ A38 đã dùng, chưa có số giờ; P, I chưa đổi",TV1 xác nhận ngày 23/11,TV1
+2026-11-26,R02,"Bổ sung: TV1 xác nhận nhóm đã thống nhất từ trước chỉ ghi effort thực tế từ worklog Jira đầu tiên (21/10); giờ hồi tưởng trước đó để trống vì không ai nhớ, không thu bù (I02 chấp nhận); worklog của TV3 giữ nguyên. Jira có 118,5 giờ đến 26/11. Rủi ro còn mở: so sánh actual với estimate chỉ ở mức đã ghi, không kết luận độ lệch, P, I chưa đổi","Quyết định TV1 ngày 26/11 (nhắc lại thống nhất cũ của nhóm); báo cáo mục 3.3, 4.2, Phụ lục B",TV1
+2026-11-26,R24,"Bổ sung: TV1 chấp nhận không bật branch protection cho main (TV3 là chủ hai repo code); biện pháp giảm thiểu ""bật branch protection"" không thực hiện; rủi ro còn mở, P, I chưa đổi","Quyết định TV1 ngày 26/11; báo cáo mục 1.7, 3.4, 3.5",TV1
+2026-11-28,R23,Đóng (hiệu lực từ 26/11): giao diện web đã vào main,FE PR #6 (TV5) và PR #11 (TV4) merge ngày 26/11; TV2 chạy E2E trên main ngày 27/11 đạt 13/13 ca chính sau FE PR #12; TV1 đồng ý đóng ngày 28/11,TV1
+2026-11-28,R02,"Sửa ghi chú: bỏ câu 'đang thu giờ 22/10–08/11'; ghi rõ không thu giờ hồi tưởng, chỉ tính giờ ghi trên Jira từ 21/10 (P, I giữ nguyên)",Khớp quyết định đã ghi ngày 26/11,TV1 (ghi lại 28/11)
+2026-11-28,R12,"Sửa mô tả: 'Jira, Jenkins' thành 'Jira, GitHub'","Nhóm đã chuyển sang GitHub từ 30/10, không còn dùng Jenkins",TV1 (ghi lại 28/11)
+2026-11-29,R02,"Đóng: rủi ro xảy ra một phần; Jira 128,5 giờ từ 21/10, implement thấp hơn PERT, A20, A41, A43 cao hơn; activity trước 21/10 không có time log",Dự án kết thúc; so sánh actual với PERT từ tab Estimation,TV1 (ghi lại 29/11)
+2026-11-29,R04,"Đóng: QR quét thật trên điện thoại Android ngày 19/11 (T-CI-03), nhập mã và thủ công đạt (T-CI-04, 05), D03 đã sửa; giới hạn: một thiết bị, chưa đo mạng yếu",Kết quả kiểm thử 19/11 và 27/11,TV1 (ghi lại 29/11)
+2026-11-29,R05,"Đóng: change event đã xảy ra 16/11, xử lý bằng lịch rút gọn và Baseline V2.0; quỹ A38 đã dùng, không có số giờ","Báo cáo mục 3.6, 3.7",TV1 (ghi lại 29/11)
+2026-11-29,R06,"Đóng: FE và BE chạy cùng nhau trên main, E2E 13/13 ca chính; D02 đã sửa ở PR #34",Kiểm thử lại trên main 27/11,TV1 (ghi lại 29/11)
+2026-11-29,R07,Đóng: không xảy ra; mọi thành viên có đóng góp theo phân công,Phụ lục E báo cáo,TV1 (ghi lại 29/11)
+2026-11-29,R08,"Đóng: đã rà soát và đối chiếu Sheet với báo cáo, các lệch đã sửa",Rà soát 28/11 và 29/11 (Phụ lục D),TV1 (ghi lại 29/11)
+2026-11-29,R09,Đóng: Docker đã chạy ổn (TV1 báo 29/11); trước đó chạy trên máy TV2 (T-DEP-01 đạt 19/11),T-DEP-01 19/11; TV1 báo 29/11,TV1 (ghi lại 29/11)
+2026-11-29,R12,Đóng: worklog Jira đã đưa vào Sheet và báo cáo; nhóm không dùng Jenkins,"Tab Time Tracking, báo cáo mục 3.3",TV1 (ghi lại 29/11)
+2026-11-29,R14,"Đóng: Q19 đã làm (PR #12, #20), T-EV-06, 07 đạt; A27 18 giờ, A29 9 giờ trên Jira",Kết quả kiểm thử 20/11,TV1 (ghi lại 29/11)
+2026-11-29,R15,"Đóng: đã xảy ra, xử lý bằng lịch rút gọn P-A và Baseline V2.0; đến 28/11 main có đủ BE và FE, kiểm thử lại và UAT nội bộ","Kiểm thử 27/11, UAT 28/11",TV1 (ghi lại 29/11)
+2026-11-29,R17,"Đóng: T-WL-01 đến 04 đạt, T-REG-03 đạt kể cả ca 100 Student, D01 đã sửa ở PR #35",Kết quả kiểm thử 20/11 và 27/11,TV1 (ghi lại 29/11)
+2026-11-29,R18,"Đóng: thông báo lỗi không hoàn tác việc chuyển (T-WL-03 đạt); đã xảy ra một phần: email không làm, giao diện chưa có màn hình thông báo",Kiểm thử lại 27/11; biên bản UAT,TV1 (ghi lại 29/11)
+2026-11-29,R19,"Đóng: đã xảy ra (TV1 viết gần hết báo cáo), báo cáo hoàn thành đến 28/11",Quyết định D11 16/11,TV1 (ghi lại 29/11)
+2026-11-29,R21,Đóng: T-UI-01 đạt 19/11 trên một điện thoại Android; chưa kiểm nhiều kích thước màn hình,Kết quả kiểm thử 19/11,TV1 (ghi lại 29/11)
+2026-11-29,R22,"Đóng: đã xảy ra 18/11, TV1 tự duyệt danh sách V2.0 theo dự phòng",Báo cáo mục 3.7,TV1 (ghi lại 29/11)
