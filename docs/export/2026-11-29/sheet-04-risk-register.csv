@@ -1,0 +1,127 @@
+ID,Mô tả rủi ro,Nhóm,P,I,Exposure,Owner,Giảm thiểu (reduction),Dự phòng (contingency),Activity liên quan,Trạng thái,Người duyệt,Ngày duyệt
+R01,"Client phản hồi email chậm (không cam kết thời gian, P02) làm việc làm rõ yêu cầu bị trễ. Vòng 2 đã được trả lời trong cùng ngày 08/10 nên xác suất giảm",Requirements,2,4,8,TV2,Gom câu hỏi và gửi sớm; chừa 2 ngày chờ,"Ghi phần chưa rõ thành assumption có mã, làm trước phần Must","A12, A58",Đã đóng 23/11 (TV1 duyệt): không còn câu hỏi chờ thầy; scope đã chốt ở Baseline V2.0,Thanh Hùng,14/10/2026
+R02,Ước lượng thấp hơn thực tế do nhóm thiếu kinh nghiệm,Estimation,4,3,12,TV3,"Tính cả AI review/test/sửa lỗi trong estimate; so sánh actual hằng tuần; báo PM khi vượt; CP2 18/10: ý kiến trái chiều về estimate implement/testing, chưa có số thay thế; PM giữ số 20/10, so actual hằng tuần. 08/11: chưa có actual để so (Time Tracking dừng ở 22/10); đang thu giờ 22/10–08/11 (SỬA 28/11: không thu giờ hồi tưởng, chỉ tính giờ ghi trên Jira từ 21/10)",Cân bằng tài nguyên/reserve hoặc đổi scope theo quy trình,A18,"Đã đóng 29/11 (TV1 duyệt): rủi ro đã xảy ra một phần. Jira có 128,5 giờ từ 21/10; implement thấp hơn PERT (A26 7,5/10,5; A27 18/25,3; A29 9/12,6; A33 8/17,8; A34 10,5/14,8), còn A20 (8/5,7), A41 (7/6,3), A43 (10/5,2) cao hơn. Activity trước 21/10 không có time log nên không so sánh được",Quang Minh,14/10/2026
+R03,Thành viên bận thi giữa kỳ hoặc môn khác; tuần nghỉ chỉ khoảng 6h/người (E02),Resource,4,3,12,TV1,Thu lịch thi sớm (A50); tuần nghỉ chỉ giao việc nhẹ,"Hoán đổi việc, dùng float trước 20/10","A20, A24, A25, A50",Đã đóng 23/11 (TV1 duyệt): tuần nghỉ giữa kỳ và giai đoạn thi giữa kỳ đã qua,Đức Nghĩa,22/10/2026
+R04,Check-in QR chạy kém trên điện thoại hoặc mạng yếu,Technical,3,4,12,TV5,Spike A20 trên nhiều thiết bị; mobile-first,Nhập mã hoặc xác nhận thủ công (REQ-11),"A20, A33","Đã đóng 29/11 (TV1 duyệt): QR quét thật trên điện thoại Android 10 / Chrome 157 qua Wi-Fi LAN ngày 19/11, 5 lượt liên tiếp đạt (T-CI-03, một thiết bị); nhập mã và xác nhận thủ công đạt (T-CI-04, 05); lỗi trang trắng khi rời tab Quét QR (D03) đã sửa ở FE PR #12. Giới hạn: chưa đo nhiều thiết bị và mạng yếu",Đức Minh,22/10/2026
+R05,Change event của giảng viên làm tăng scope đáng kể; nội dung không báo trước (Q17),Scope,5,3,15,TV1,"Contingency A38 (30h) là quỹ ngoài chuỗi (L6 = B), dùng giờ dư của TV2–TV5; template Change Request sẵn",Cắt Should rồi Could; lập Baseline V2.0,A38,"Đã đóng 29/11 (TV1 duyệt): đã xảy ra ngày 16/11 (thầy thông báo hai tuần cuối các nhóm demo và viva); xử lý bằng lịch rút gọn, mốc sẵn sàng 29/11 và Baseline V2.0 (báo cáo mục 3.6, 3.7); quỹ A38 đã dùng, không có số giờ",Đức Nghĩa,22/10/2026
+R06,Frontend và backend lệch API,Technical,3,3,9,TV3,Chốt API contract ở A25; TV4 review,Dành A37 để tích hợp,"A25, A37",Đã đóng 29/11 (TV1 duyệt): FE và BE chạy cùng nhau trên main; E2E 13/13 ca chính (27/11). Lệch mã lỗi tự duyệt với hợp đồng API (D02) đã sửa ở BE PR #34,Quang Minh,14/10/2026
+R07,Thành viên không đóng góp hoặc rời nhóm,Resource,2,5,10,TV1,Owner rõ ràng; theo dõi time tracking và check-in thứ Tư/thứ Năm,"Phân lại việc, báo giảng viên",A36,Đã đóng 29/11 (TV1 duyệt): không xảy ra; mọi thành viên có phần việc và đóng góp theo phân công (Phụ lục E). TV4 chưa ghi worklog trên Jira nhưng có commit và PR frontend,Đức Nghĩa,22/10/2026
+R08,"Các bảng trong báo cáo mâu thuẫn nhau (ID, effort, lịch)",Quality,3,4,12,TV1,Một nguồn sự thật là Sheet master; rà truy vết ở A57 trước mỗi checkpoint,Review chéo và sửa trước khi nộp,"A57, A49, A45","Đã đóng 29/11 (TV1 duyệt): đối chiếu Sheet với báo cáo và rà soát toàn bộ ngày 28/11, các lệch phát hiện đã sửa (Phụ lục D); Sheet master là nguồn dữ liệu chính",Đức Nghĩa,22/10/2026
+R09,Demo bằng Docker local lỗi trên máy demo hoặc chưa có video dự phòng (nhóm bỏ hosting cloud từ 16/11),Technical,3,4,12,TV5,Chạy thử Docker từ máy sạch (TV5) trước demo ít nhất 2 ngày; quay video dự phòng,Phát video dự phòng; demo API,"A24, A46","Open
+
+SỬA 16/11: TV1 chốt Docker local kèm video dự phòng (D3), hosting là Could; rủi ro hosting giảm. P, I chờ owner TV5 chấm lại
+
+SỬA 23/11: đổi mô tả sang Docker demo lỗi hoặc chưa có video dự phòng; chấm lại P 3, I 4 = 12 (TV1 duyệt đề xuất AI); hạ về P 2 khi TV5 chạy máy sạch và có video
+
+SỬA 29/11: Đã đóng (TV1 duyệt): Docker đã chạy ổn (TV1 báo 29/11); trước đó chạy trên máy TV2 (18–27/11, T-DEP-01 đạt 19/11)",Đức Minh,22/10/2026
+R10,"Milestone 1 sớm hơn kế hoạch (05/10 thay vì 11/10). Đã xảy ra 02/10, chuyển thành issue I01",Schedule,5,5,25,TV1,Thu hẹp M1 theo bảng milestone của đề; dời Task 2 sang sau M1,"Trình bày phần đã xong, nêu kế hoạch hoàn thiện","A59, A49",Đã xảy ra 02/10 → I01,Đức Nghĩa,22/10/2026
+R11,GitLab server nội bộ: giảng viên không truy cập được hoặc server sập,Technical,2,4,8,TV3,Không còn áp dụng (đã chuyển GitHub 30/10),Không còn áp dụng,A01,"Đã đóng 16/11 (TV1 duyệt đề xuất đóng 08/11): nhóm chuyển GitHub 30/10, I03 chấm dứt",Đức Minh,18/10/2026
+R12,"Bằng chứng nằm trong Jira, GitHub nên không đưa được vào bài nộp",Quality,3,3,9,TV2,Export định kỳ; lưu ảnh lên Drive,Chụp màn hình trước khi nộp,A57,"Đã đóng 29/11 (TV1 duyệt): worklog Jira (34 dòng, 128,5 giờ) đã đưa vào tab Time Tracking và báo cáo (mục 3.3, Phụ lục B, E); nhóm không dùng Jenkins nên không có log CI",Thanh Hùng,14/10/2026
+R13,"Milestone 3 trước reserve A38. ĐÃ ĐÓNG 08/10: thầy xác nhận không có Milestone 2 và 3, chỉ một Progress Check (Q16)",Schedule,,,,TV1,Không còn áp dụng,Không còn áp dụng,"A38, A51",Đã đóng 08/10 (Q16),Đức Nghĩa,22/10/2026
+R14,"Yêu cầu mới từ Q19 (sửa/hủy sự kiện đã công bố, thông báo người đã đăng ký) làm tăng effort A27, A29 mà số nháp chưa tính",Scope,4,3,12,TV3,"Tính sửa/hủy sự kiện và thông báo trong A27, tránh tính trùng với A29; tách phần Must và Should",PM/BA xác nhận REQ-21 (Should) trước khi cắt yêu cầu client,"A27, A29, A18","Đã đóng 29/11 (TV1 duyệt): Q19 đã làm: sửa và hủy sự kiện đã công bố (PR #12, #20), thông báo EVENT_CHANGED và hủy sự kiện đạt T-EV-06, 07 (20/11); effort A27 18 giờ, A29 9 giờ ghi trên Jira (PERT 25,3 và 12,6)",Quang Minh,14/10/2026
+R15,"Lịch vượt Progress Check 09/11 và demo 07/12 vì năng lực 14h/tuần (E01) và nhiều activity do một người làm. Lịch A21 (21/10) chỉ vừa kịp 07/12, không còn ngày dự trữ; Progress Check 09/11 chưa có QR check-in",Schedule,5,4,20,TV1,"Baseline V1.0 chỉ gồm Must; A34 không chặn A37; thêm owner cho A24, A31, A35; hỏi thầy phạm vi tối thiểu (A58)
+
+SỬA 16/11: lịch rút gọn P-A, mốc sẵn sàng 29/11; cắt Should (email), hosting là Could nếu trễ",Thu hẹp phạm vi theo thứ tự Could rồi Should,"A18, A21, A37","Đang xảy ra (08/11): A24, A28, A31, A20, A22 quá hạn; float -9 đến -12. P, I chờ TV1 quyết
+
+SỬA 16/11: TV1 chấm P5, I4 = 20. A30 (hạn 16/11) chưa chạy, A24 và A28 vẫn quá hạn; Progress Check 09/11 không có nhận xét; thầy thông báo hai tuần cuối các nhóm demo và viva nên mốc sẵn sàng là 29/11 (chừa 1 tuần so với 07/12)
+
+SỬA 29/11: Đã đóng (TV1 duyệt). Đã xảy ra: CP3 trễ so với lịch V1.0 (01/11); xử lý bằng lịch rút gọn P-A và Baseline V2.0. Đến 28/11 main có đủ BE và FE, kiểm thử lại 27/11, UAT nội bộ 28/11; báo cáo nộp 29/11 (A47)",Đức Nghĩa,22/10/2026
+R16,Báo cáo (A34) tích hợp muộn ở A39 nên lỗi dữ liệu phát hiện muộn,Technical,3,3,9,TV3,Chốt schema ở A25; dùng dữ liệu mẫu 500 lượt đăng ký; test hợp đồng dữ liệu sớm,Dành thời gian sửa trong A53,"A34, A39","Đã đóng 23/11 (TV1 duyệt): báo cáo đã kiểm với bộ 500 đăng ký ở A39 (T-RP-01 đến 03 đạt, mức API)",Quang Minh,14/10/2026
+R17,Waitlist tự động chuyển bị lỗi khi nhiều người hủy hoặc đăng ký đồng thời (tranh chấp),Technical,3,4,12,TV3,"Transaction/khóa; test FIFO, không chuyển trùng, đồng thời 100 lượt; thông báo lỗi không rollback",Fallback thủ công phải có quyền riêng và tránh xung đột với tiến trình tự động; không thay thế yêu cầu tự chuyển bắt buộc,A62,"Đã đóng 29/11 (TV1 duyệt): T-WL-01 đến 04 đạt; T-REG-03 đạt kể cả ca 100 Student trên PostgreSQL (không vượt chỗ); lỗi lưu thông báo làm hủy thất bại (D01) đã sửa ở PR #35, kiểm lại đạt 27/11",Quang Minh,14/10/2026
+R18,Gửi thông báo thất bại hoặc chưa có kênh email,Technical,3,2,6,TV5,"Thông báo trong ứng dụng là bắt buộc, email tùy chọn; thất bại không hoàn tác chuyển (Q14)",Hiển thị trạng thái trong ứng dụng,"A62, A27","Đã đóng 29/11 (TV1 duyệt): thông báo lỗi không còn hoàn tác việc chuyển (T-WL-03 đạt 27/11, D01 sửa ở PR #35). Đã xảy ra một phần: email (Should) không làm; giao diện chưa có màn hình thông báo (Q22), thông báo trong ứng dụng chỉ có ở backend (PR #18)",Đức Minh,22/10/2026
+R19,"TV1 quá tải: A36 và A57 kéo dài suốt thực thi trong khi cộng toàn bộ phần quản trị và báo cáo từ 18/10, trên năng lực khoảng 14h/tuần (E01)",Resource,4,3,12,TV1,TV1 nhận toàn bộ phần quản trị và báo cáo từ 18/10 (có AI hỗ trợ); ghi time tracking gọn; TV1 báo năng lực mới để san tải ở A50,Giảm tần suất rà truy vết,"A36, A57","Open
+
+SỬA 16/11: TV1 viết gần hết báo cáo (D11); tải tăng. P, I chờ TV1 chấm lại
+
+SỬA 23/11: TV1 quyết giữ P 4, I 3 (exposure 12)
+
+SỬA 29/11: Đã đóng (TV1 duyệt). Đã xảy ra: TV1 viết gần hết báo cáo (D11); báo cáo hoàn thành đến 28/11, nộp 29/11 (A47)",Đức Nghĩa,22/10/2026
+R20,"Lộ thông tin xác thực khi mirror repo công khai (mật khẩu, khóa, dữ liệu thật)",Security,2,5,10,TV5,Quét secret trước khi mirror; .gitignore; đổi mật khẩu đã từng lưu trong file. 30/10: quét secret trước khi pm-docs public. 08/11: Sheet master vẫn cho bất kỳ ai có link sửa trong khi link nằm trong repo public; thêm thành viên theo email rồi tắt chia sẻ bằng link,"Thu hồi và đổi khóa, gỡ lịch sử commit","A01, A24","Open
+
+SỬA 16/11: kiểm tra Sheet master vẫn là 'bất kỳ ai có link là người chỉnh sửa', chỉ TV1 có trong danh sách theo email. TV1 quyết giữ nguyên và chấp nhận rủi ro, sẽ báo nhóm (chưa hỏi nhóm); P, I giữ nguyên. Drive nhóm chưa kiểm lại
+
+SỬA 23/11: TV1 xác nhận tiếp tục chấp nhận mở cho bất kỳ ai có link chỉnh sửa và sẽ chuyển lại thành chỉ đọc sau (chưa nêu thời điểm); P, I giữ nguyên",Đức Minh,22/10/2026
+R21,Giao diện quét QR hoặc form bị vỡ layout trên điện thoại nhỏ.,Technical,3,4,12,TV4,Dùng Mobile-first design,Chuẩn bị sẵn giao diện fallback HTML rút gọn,"A28, A35",Đã đóng 29/11 (TV1 duyệt): T-UI-01 đạt 19/11 trên một điện thoại Android (check-in quét QR và nhập mã dùng được); chưa kiểm nhiều kích thước màn hình,Đắc Nghĩa,14/10/2026
+R22,Chậm trễ review tài liệu chéo do các thành viên bận việc cá nhân,Resource,4,3,12,TV4,Đặt quy định cross-review tối đa 24h,Quá 24h không phản hồi PM có quyền tự duyệt,A57,Đã đóng 29/11 (TV1 duyệt): đã xảy ra 18/11: nhóm không phản hồi danh sách V2.0 trong 24 giờ nên TV1 tự duyệt theo dự phòng (báo cáo mục 3.7),Đắc Nghĩa,14/10/2026
+R23,Giao diện web chưa có trên main nên Progress Check 09/11 và Increment 1 chỉ demo được API; A28 nằm trên chuỗi găng,Schedule,5,4,20,TV4,Đẩy code frontend lên draft PR hằng ngày; ưu tiên 3 màn hình luồng chính (xem w11/TV4); TV3 hỗ trợ đăng nhập demo,Demo API (Swagger/Postman) kèm video dự phòng; thu hẹp phạm vi UI theo thứ tự Could rồi Should,"A28, A35, A37, A51","Open; TV1 duyệt 16/11 (owner TV4). 16/11: frontend main chỉ có scaffold; PR #6 (tích hợp luồng, Docker) đang mở, merge được; mục tiêu merge trước 19/11
+
+SỬA 28/11: Đã đóng ngày 26/11 (TV1 đồng ý 28/11): FE PR #6 (TV5) và PR #11 (TV4) merge vào main ngày 26/11; E2E trên main ngày 27/11 đạt 13/13 ca chính sau FE PR #12",Đức Nghĩa,16/11/2026
+R24,"Toàn bộ code backend do một người làm, chưa có bằng chứng review chéo, main chưa bật branch protection; nếu người đó vắng thì chặn cả nhóm và bằng chứng chất lượng yếu",Resource,3,5,15,TV2,"Bật branch protection (chủ repo), yêu cầu 1 review trước merge; TV5 review PR backend",Phân lại việc cho TV5; ghi lại giới hạn trong báo cáo chất lượng,"A24, A36, A57","Open; TV1 duyệt 16/11 (owner TV2). 16/11: backend vẫn gần như một tác giả (PR #28 của tài khoản khác đang mở); chưa có branch protection; yêu cầu review chéo trước khi merge (D4)
+
+SỬA 26/11: TV1 chấp nhận không bật branch protection (TV3 là chủ hai repo code, không bật theo quyết định của nhóm); rủi ro còn mở, P, I giữ nguyên; giới hạn ghi ở báo cáo mục 3.5",Đức Nghĩa,16/11/2026
+R25,"Demo và viva của nhóm có thể sớm hơn mốc 07/12 (thầy thông báo hai tuần cuối các nhóm demo và viva, TV1 báo 16/11); lịch V1.0 không còn ngày dự trữ",Schedule,5,4,20,TV1,"Lịch rút gọn P-A, mốc sẵn sàng 29/11 (D1, D2); chia việc theo w13/lich-rut-gon.md; chỉ sửa lỗi trong 30/11–06/12, không thêm tính năng","Cắt Could rồi Should theo quy tắc baseline (email, hosting); không bỏ luồng cốt lõi","A30, A39, A41, A46, A47, A54","Open (TV1 chấm P5, I4 ngày 16/11)",Đức Nghĩa,16/11/2026
+R26,"Chưa có bằng chứng kiểm thử: không thấy kết quả test trong docs/quality/results/; A22, A31, A40 chưa có sản phẩm tính đến 16/11",Quality,4,4,16,TV2,"TV2 chạy test API đã merge từ 16/11, lưu kết quả vào docs/quality/results/ (mã T-…, đạt hay không, bằng gì); CI tối thiểu (test + build) làm bằng chứng",Ghi trung thực giới hạn kiểm thử ở báo cáo 3.5; kiểm thử thủ công theo kịch bản D1 có ảnh và video,"A22, A31, A40, A30, A39","Đã đóng 23/11 (TV1 duyệt): TV2 chạy 35 test case 18–20/11 (32 đạt, 2 không đạt, 1 chưa chạy), kết quả ở docs/quality/results/",Đức Nghĩa,16/11/2026
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,"Dòng 2 là ví dụ cách điền: P, I chỉ minh họa. Nhóm tự xác định và đánh giá rủi ro (Task 1.8, 2.8). Exposure = P × I tự tính.",,,,,,,,,,,
