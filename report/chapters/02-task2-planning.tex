@@ -46,7 +46,7 @@ Phương pháp và người kiểm tra & Review chéo bởi TV1 theo checklist C
 \endgroup
 
 \subsection*{PD-02 -- S21 Database Design}
-\noindent\textit{TV4, TV3 duyệt 14/10; bổ sung bảng units, notifications và stack ngày 20/10, TV3 xác nhận (TV1 báo 23/11).}
+\noindent\textit{TV4, TV3 duyệt 14/10; bổ sung bảng units, notifications và stack ngày 20/10, TV3 đã xác nhận.}
 
 \begingroup\tblsetup\tblzebra
 \begin{longtable}{L{3.4cm}L{11.6cm}}
@@ -127,7 +127,7 @@ Phương pháp và người kiểm tra & Review bởi TV1 và TV4; kết quả c
 \endgroup
 
 \subsection*{PD-05 -- S51 Deployed System}
-\noindent\textit{TV2 duyệt 14/10; TV2 đã kiểm (TV1 báo 29/11).}
+\noindent\textit{TV2 duyệt 14/10 và đã kiểm lại.}
 
 \begingroup\tblsetup\tblzebra
 \begin{longtable}{L{3.4cm}L{11.6cm}}
@@ -170,7 +170,9 @@ Sơ đồ là kết quả A15 (TV3, TV5).
 
 \section{Mạng hoạt động}
 \label{sec:2-4}
-Activity được suy ra từ PFD: mỗi sản phẩm trong PFD có ít nhất một activity tạo ra nó. Tên activity theo dạng động từ cộng danh từ; quan hệ phụ thuộc là finish-to-start; các mốc theo lịch môn học (hỏi client, duyệt baseline, Progress Check, UAT, demo) được đặt ràng buộc không bắt đầu trước ngày cố định. Mạng được chia làm ba hình: lập kế hoạch đến chốt baseline (Hình~\ref{fig:net-a}), Increment 1 và Increment 2 đến Progress Check (Hình~\ref{fig:net-b}), kiểm thử Increment 2 đến demo (Hình~\ref{fig:net-c}). Mỗi nút theo dạng PDM: hàng trên là ES, thời lượng, EF; hàng dưới là LS, float, LF; ở giữa là tên activity, effort, người làm và ngày theo lịch đã san tải (mục~\ref{sec:2-11}). ES, EF, LS, LF tính theo ngày thứ n kể từ 23/09/2026 (ngày 0), khớp các cột cùng tên của tab Activity; chỗ tab Activity chưa có số (A21, A50, A49) để dấu gạch ngang. Nút viền đỏ là đường găng sau san tải; nút nét đứt là activity thuộc hình khác; đường nối chạy vuông góc trong khe giữa các hàng.
+Activity được suy ra từ PFD: mỗi sản phẩm trong PFD có ít nhất một activity tạo ra nó. Tên activity theo dạng động từ cộng danh từ; quan hệ phụ thuộc là finish-to-start; các mốc theo lịch môn học (hỏi client, duyệt baseline, Progress Check, UAT, demo) được đặt ràng buộc không bắt đầu trước ngày cố định. Mạng được chia làm ba hình: lập kế hoạch đến chốt baseline (Hình~\ref{fig:net-a}), Increment 1 và Increment 2 đến Progress Check (Hình~\ref{fig:net-b}), kiểm thử Increment 2 đến demo (Hình~\ref{fig:net-c}).
+
+Mỗi nút theo dạng PDM: hàng trên là ES, thời lượng, EF; hàng dưới là LS, float, LF; ở giữa là tên activity, effort, người làm và ngày theo lịch đã san tải (mục~\ref{sec:2-11}). ES, EF, LS, LF tính theo ngày thứ n kể từ 23/09/2026 (ngày 0), khớp tab Activity; chỗ tab chưa có số (A21, A50, A49) để dấu gạch ngang. Nút viền đỏ là đường găng sau san tải, nút nét đứt thuộc hình khác.
 
 \begin{figure}[p]
 \centering
@@ -288,7 +290,9 @@ E06 & Effort các activity lập trình đã gồm phần lập trình viên t�
 \end{longtable}
 \endgroup
 
-Bảng~\ref{tab:estimates} lấy từ tab Estimation của Sheet master (số PM chốt ngày 20/10). $E$ là giá trị PERT làm tròn một chữ số thập phân; tổng được cộng từ các giá trị đã làm tròn trong bảng và là cost baseline ở mục~\ref{sec:2-11}. Cộng từ giá trị PERT chưa làm tròn ra 363,7 giờ; chênh 0,5 giờ chỉ do làm tròn, PM chốt dùng 364,2 giờ ngày 21/10 để khớp tab Activity, lịch và Jira. Cột thời lượng là elapsed time tính bằng ngày lịch theo CPM ở A21 (khoảng 2 giờ/ngày mỗi người); A16--A19 giữ thời lượng kế hoạch vì đã xong trước khi lập lịch; A25 là phần còn lại; A36, A57 là số ngày chạy nền từ sau A23 (25/10) đến 07/12. Cột nguồn: (a) AI đề xuất, nhóm đồng ý tại CP2 18/10; (b) như (a), TV3 review 14/10; (c) AI đề xuất, ý kiến trái chiều tại CP2 18/10, PM chốt giữ số 20/10; (d) như (c), TV3 review 14/10; (e) AI đề xuất, TV3 review 14/10 chỉnh $P$ từ 12 xuống 6 theo timebox, PM áp dụng 20/10.
+Bảng~\ref{tab:estimates} lấy từ tab Estimation của Sheet master (số PM chốt ngày 20/10). $E$ là giá trị PERT làm tròn một chữ số thập phân; tổng cộng từ các giá trị đã làm tròn và là cost baseline ở mục~\ref{sec:2-11}. Cộng giá trị chưa làm tròn ra 363,7 giờ; chênh 0,5 giờ chỉ do làm tròn, PM chốt dùng 364,2 giờ ngày 21/10 để khớp tab Activity, lịch và Jira. Cột thời lượng là elapsed time tính bằng ngày lịch theo CPM ở A21 (khoảng 2 giờ mỗi ngày mỗi người); A16--A19 giữ thời lượng kế hoạch vì đã xong trước khi lập lịch, A25 là phần còn lại, A36 và A57 là số ngày chạy nền từ 25/10 đến 07/12.
+
+Cột nguồn: (a) AI đề xuất, nhóm đồng ý tại CP2 18/10; (b) như (a), TV3 review 14/10; (c) AI đề xuất, ý kiến trái chiều tại CP2 18/10, PM chốt giữ số 20/10; (d) như (c), TV3 review 14/10; (e) AI đề xuất, TV3 review 14/10 chỉnh $P$ từ 12 xuống 6 theo timebox, PM áp dụng 20/10.
 
 Các activity đã làm trước khi ước lượng (A01, A02, A55, A03, A04, A05, A06, A08, A09, A13, A61, A07, A10, A14, A59, A11, A15, A12) không có số ước lượng, chỉ ghi giờ thực tế; A49 không thực hiện vì nhóm không được gọi trình bày ở buổi Milestone 1.
 
@@ -369,20 +373,20 @@ R19 giữ P4, I3 sau phân vai 18/10 và khi TV1 viết gần hết báo cáo (T
 \bottomrule
 \endlastfoot
 R01 & Client phản hồi email chậm (không cam kết thời gian, P02) làm việc làm rõ yêu cầu bị trễ & A12, A58 & 2 & 4 & 8 & TV2 & Đã đóng 23/11 \\
-R04 & Check-in QR chạy kém trên điện thoại hoặc mạng yếu & A20, A33 & 3 & 4 & 12 & TV5 & Open \\
-R06 & Frontend và backend lệch API & A25, A37 & 3 & 3 & 9 & TV3 & Open \\
-R08 & Các bảng trong báo cáo mâu thuẫn nhau (ID, effort, lịch) & A57, A49, A45 & 3 & 4 & 12 & TV1 & Open \\
-R09 & Demo bằng Docker local lỗi hoặc chưa có video dự phòng & A24, A46 & 3 & 4 & 12 & TV5 & Open \\
-R11 & GitLab server nội bộ: giảng viên không truy cập được hoặc server sập & A01 & 2 & 4 & 8 & TV5 & Open \\
-R12 & Bằng chứng nằm trong Jira, Jenkins nên không đưa được vào bài nộp & A57 & 3 & 3 & 9 & TV2 & Open \\
-R14 & Yêu cầu mới từ Q19 (sửa/hủy sự kiện đã công bố, thông báo người đã đăng ký) làm tăng effort A27, A29 mà số nháp chưa… & A27, A29, A18 & 4 & 3 & 12 & TV3 & Open \\
+R04 & Check-in QR chạy kém trên điện thoại hoặc mạng yếu & A20, A33 & 3 & 4 & 12 & TV5 & Còn mở \\
+R06 & Frontend và backend lệch API & A25, A37 & 3 & 3 & 9 & TV3 & Còn mở \\
+R08 & Các bảng trong báo cáo mâu thuẫn nhau (ID, effort, lịch) & A57, A49, A45 & 3 & 4 & 12 & TV1 & Còn mở \\
+R09 & Demo bằng Docker local lỗi hoặc chưa có video dự phòng & A24, A46 & 3 & 4 & 12 & TV5 & Còn mở \\
+R11 & GitLab server nội bộ: giảng viên không truy cập được hoặc server sập & A01 & 2 & 4 & 8 & TV5 & Còn mở \\
+R12 & Bằng chứng nằm trong Jira, Jenkins nên không đưa được vào bài nộp & A57 & 3 & 3 & 9 & TV2 & Còn mở \\
+R14 & Yêu cầu mới từ Q19 (sửa/hủy sự kiện đã công bố, thông báo người đã đăng ký) làm tăng effort A27, A29 mà số nháp chưa… & A27, A29, A18 & 4 & 3 & 12 & TV3 & Còn mở \\
 R16 & Báo cáo (A34) tích hợp muộn ở A39 nên lỗi dữ liệu phát hiện muộn & A34, A39 & 3 & 3 & 9 & TV3 & Đã đóng 23/11 \\
-R17 & Waitlist tự động chuyển bị lỗi khi nhiều người hủy hoặc đăng ký đồng thời (tranh chấp) & A62 & 3 & 4 & 12 & TV3 & Open \\
-R18 & Gửi thông báo thất bại hoặc chưa có kênh email & A62, A27 & 3 & 2 & 6 & TV5 & Open \\
-R19 & TV1 quá tải: A36 và A57 kéo dài suốt thực thi, cộng toàn bộ phần quản trị và báo cáo từ 18/10, trên năng lực khoảng… & A36, A57 & 4 & 3 & 12 & TV1 & Open \\
-R20 & Lộ thông tin xác thực khi mirror repo công khai (mật khẩu, khóa, dữ liệu thật) & A01, A24 & 2 & 5 & 10 & TV5 & Open \\
-R21 & Giao diện quét QR hoặc form bị vỡ layout trên điện thoại nhỏ & A28, A35 & 3 & 4 & 12 & TV4 & Open \\
-R22 & Chậm trễ review tài liệu chéo do các thành viên bận việc cá nhân & A57 & 4 & 3 & 12 & TV4 & Open \\
+R17 & Waitlist tự động chuyển bị lỗi khi nhiều người hủy hoặc đăng ký đồng thời (tranh chấp) & A62 & 3 & 4 & 12 & TV3 & Còn mở \\
+R18 & Gửi thông báo thất bại hoặc chưa có kênh email & A62, A27 & 3 & 2 & 6 & TV5 & Còn mở \\
+R19 & TV1 quá tải: A36 và A57 kéo dài suốt thực thi, cộng toàn bộ phần quản trị và báo cáo từ 18/10, trên năng lực khoảng… & A36, A57 & 4 & 3 & 12 & TV1 & Còn mở \\
+R20 & Lộ thông tin xác thực khi mirror repo công khai (mật khẩu, khóa, dữ liệu thật) & A01, A24 & 2 & 5 & 10 & TV5 & Còn mở \\
+R21 & Giao diện quét QR hoặc form bị vỡ layout trên điện thoại nhỏ & A28, A35 & 3 & 4 & 12 & TV4 & Còn mở \\
+R22 & Chậm trễ review tài liệu chéo do các thành viên bận việc cá nhân & A57 & 4 & 3 & 12 & TV4 & Còn mở \\
 \end{longtable}
 \endgroup
 
@@ -454,7 +458,7 @@ Bảng tổng hợp từ Risk Register; TV1 duyệt ngày 20/10. Trước 18/10,
 \end{longtable}
 \endgroup
 
-\textbf{Thao tác san tải chính.} Quá tải của TV1 ở tuần 12--17 (khoảng 118 giờ) được xử lý bằng cách chuyển phần thực hiện A22, A43 và phần kiểm thử, chất lượng của A42, A45 sang TV2 (TV2 dư khoảng 55 giờ; TV1 vẫn duyệt). Ở tuần 13--14, TV3 có A33, A34, A37 cùng lúc nên TV5 làm chung A34 (A34 xong 24/11 thay vì 01/12). Ở tuần 15, A39 do một mình TV2 làm 6 ngày trên chuỗi găng nên TV4 làm chung, A39 còn 3 ngày. TV2, TV4, TV5 đã xác nhận phần việc mới (TV1 báo ngày 21/10).
+\textbf{Thao tác san tải chính.} Quá tải của TV1 ở tuần 12--17 (khoảng 118 giờ) được xử lý bằng cách chuyển phần thực hiện A22, A43 và phần kiểm thử, chất lượng của A42, A45 sang TV2 (TV2 dư khoảng 55 giờ; TV1 vẫn duyệt). Ở tuần 13--14, TV3 có A33, A34, A37 cùng lúc nên TV5 làm chung A34 (A34 xong 24/11 thay vì 01/12). Ở tuần 15, A39 do một mình TV2 làm 6 ngày trên chuỗi găng nên TV4 làm chung, A39 còn 3 ngày. TV2, TV4, TV5 đã xác nhận phần việc mới ngày 21/10.
 
 \textbf{Tải theo tuần sau san tải.} Bảng~\ref{tab:load} tính từ 20/10 theo lịch đã chạy lại ngày 21/10 (A23 họp 25/10). Cột TV1 gồm A36, A57, không gồm A21, A50 vì đã xong ngày 20--21/10 (giờ thực tế ghi ở tab Time Tracking).
 
@@ -569,6 +573,6 @@ Baseline V1.0 là mốc nội bộ của nhóm (CP2), không phải milestone c�
   \item \textbf{Rủi ro:} sổ rủi ro cấp activity và activity phản hồi rủi ro (mục~\ref{sec:2-8}, \ref{sec:2-9}); rủi ro lịch chính là R15.
 \end{itemize}
 
-Nhóm xác nhận cả 18 mục của checklist A23 tại họp 15h Chủ nhật 25/10/2026 (TV1 báo ngày 27/10), trong đó chọn phương án chia giờ V0 (giữ lịch, không còn ngày dự trữ trước demo 07/12) và giữ GitLab, Jenkins do TV3 giữ. Khoảng đệm bằng không là rủi ro lịch nhóm chấp nhận; nếu A27 trễ quá một ngày thì TV1 xem xét cắt REQ-21 (Should).
+Nhóm xác nhận cả 18 mục của checklist A23 tại họp 15h Chủ nhật 25/10/2026, trong đó chọn phương án chia giờ V0 (giữ lịch, không còn ngày dự trữ trước demo 07/12) và giữ GitLab, Jenkins do TV3 giữ. Khoảng đệm bằng không là rủi ro lịch nhóm chấp nhận; nếu A27 trễ quá một ngày thì TV1 xem xét cắt REQ-21 (Should).
 
 Biên bản chi tiết ở tab Biên bản CP (dòng CP2 bổ sung). Cách lập \texttt{v1.0.pdf} và nguồn của file được ghi ở Phụ lục~\ref{app:baselines}.
