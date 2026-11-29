@@ -40,7 +40,7 @@ Gợi ý khi trả lời: nói đúng như báo cáo; chưa nhớ thì nói sẽ
 
 - Baseline V1.0: lịch san tải 14 giờ/tuần; theo CPM không giới hạn tài nguyên, chuỗi A25 → A28 → A27 → A29 → A62 → A32 → A35 → A37 → A51 có float −12 ngày (không kịp Progress Check nếu làm tuần tự); chuỗi sau đó có float +5 ngày so với 07/12; 0 ngày dự trữ trước demo (nhóm chấp nhận ở A23, mục 17 chọn V0).
 - Thực tế: backend tiến sớm; frontend và kiểm thử trễ nằm trên đường găng; CP3 kế hoạch 01/11, thực tế kiểm thử 18–20/11; Progress Check 09/11 nhóm 9 không được gọi nên không có nhận xét; frontend vào `main` ngày 26/11.
-- **Change event của thầy** (Q17): thông báo trên lớp 16/11, các nhóm demo và viva trong hai tuần cuối, ngày nhóm 9 chưa biết. Phản hồi: lịch rút gọn P-A, mốc sẵn sàng 29/11, Baseline V2.0 (23/11, V1.0 giữ nguyên); quỹ A38 đã dùng, không có số giờ riêng.
+- **Change event của thầy** (Q17): thông báo trên lớp 16/11, các nhóm demo và viva trong hai tuần cuối, nhóm 9 báo cáo ngày 30/11 (TV1 giả định ngày 29/11; ngày thật do thầy xếp). Phản hồi: lịch rút gọn P-A, mốc sẵn sàng 29/11, Baseline V2.0 (23/11, V1.0 giữ nguyên); quỹ A38 đã dùng, không có số giờ riêng.
 - Có thể bị hỏi: "Tại sao trễ?" Trả lời có số: R15 chấm P5 I4 = 20; nguyên nhân quan sát được là phụ thuộc một người làm backend, frontend lên GitHub muộn (PR frontend đầu tiên ngày 02/11 chỉ có khung; luồng tích hợp vào `main` ngày 26/11), thiếu time log nên không phát hiện sớm. Nêu nguyên nhân theo quy trình, không nêu lỗi cá nhân.
 - Bằng chứng: tab 10 Activity (cột Q–S là lịch V2.0), Phụ lục C, H, mục 3.6, 3.7, 3.8.
 
@@ -114,5 +114,5 @@ Giữ đồng bộ với slide chuyển sang demo trong `docs/slide/slide-bao-ca
 - **TV2:** quality plan, 35 test case, kết quả 18–27/11, UAT, D01 đến D03. Giờ Jira 38,0.
 - **TV3:** thiết kế database và API (A25), backend A26, A27, A29, A62, A34, A53; quyết định kỹ thuật; CR-02, CR-03. Giờ Jira 57,5.
 - **TV4:** frontend A28, A35 và các màn hình đăng nhập, sự kiện, đăng ký; D03. Worklog Jira 32,0 giờ (ghi ngày 29/11, các việc từ 26/10 đến 26/11); nói thêm bằng PR và commit trên GitHub. Reflection của TV4 (mục 4.6): frontend lên `main` muộn vì làm trên máy riêng đến 02/11 rồi merge vào nhánh xếp chồng (PR #2 đến #5), `main` chỉ có khung đến 26/11 (I05, TV4 là owner); D03 do giữ bản `QrScanner.jsx` cũ khi merge `main` vào chuỗi nhánh.
-- **TV5:** codebase và Docker (A24), spike QR (A20), check-in QR (A33), PR frontend tích hợp (FE PR #6). Giờ Jira 24,0.
-- Reflection cá nhân của TV5 chưa có (TV3, TV4 đã có ở mục 4.6); mỗi người nên đọc lại phần của mình ở mục 4.6 sau khi bổ sung.
+- **TV5:** codebase và Docker (A24), spike QR (A20), check-in QR (A33), PR frontend tích hợp (FE PR #6). Giờ Jira 24,0. Reflection TV5 (mục 4.6): FE PR #6 có 48 file, mở 12/11 đến 26/11 mới merge, trễ hạn 19/11; script chạy demo một lệnh nằm ngoài repo và README vẫn cần Go và Make cho bước tạo token; CI tối thiểu (A24) chưa làm rồi bỏ qua CR-04; ngày 29/11 chạy thử Docker từ bản clone mới, bước `make dev-token` lỗi trên Windows.
+- Reflection cá nhân của cả nhóm (TV1 đến TV5) đã có ở mục 4.6; mỗi người nên đọc lại phần của mình ở mục 4.6 sau khi bổ sung.
