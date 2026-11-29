@@ -91,7 +91,7 @@ Số trong Bảng~\ref{tab:baseline-vs-actual} lấy từ Sheet master và Jira 
 \endlastfoot
 Phạm vi & V1.0 cam kết toàn bộ yêu cầu Must; Should và Could làm khi còn thời gian & Bảng~\ref{tab:scope-status}: các yêu cầu Must đã có phần lớn bằng chứng; năm yêu cầu Must hoàn thành một phần; ba yêu cầu Should và hai Could chưa có bằng chứng \\
 Lịch & V1.0: UAT 01--05/12, nộp 06--07/12, 0 ngày dự trữ. V2.0: mốc sẵn sàng 29/11, A41 26--27/11 & CP3 chạy 18--20/11 (kế hoạch 11--16/11); PR \#6 và \#11 merge 26/11 (hạn rút gọn 19/11); UAT nội bộ 24/11 (tay) và 27/11 (tự động); chi tiết ở Bảng~\ref{tab:plan-actual}. Ngày nộp: Chủ nhật 29/11 (mốc sẵn sàng); ngày demo do thầy xếp, nhóm chưa biết \\
-Effort & 394,2 person-hours (364,2 cộng quỹ A38 30 giờ; đã dùng cho change event 16/11, chưa có số giờ) & Chỉ có giờ ghi trên Jira từ 21/10 (128,5 giờ đến 28/11, Bảng~\ref{tab:jira-worklog}); giờ trước đó để trống theo thống nhất của nhóm. Không đủ để so với 394,2 và không kết luận độ lệch (mục~\ref{sec:3-3}, I02) \\
+Effort & 394,2 person-hours (364,2 cộng quỹ A38 30 giờ; đã dùng cho change event 16/11, chưa có số giờ) & Chỉ có giờ ghi trên Jira từ 21/10 (233,0 giờ đến 29/11, trong đó 72,5 giờ TV1 ghi ngày 29/11, Bảng~\ref{tab:jira-worklog}); giờ trước đó để trống theo thống nhất của nhóm. Không đủ để so với 394,2 và không kết luận độ lệch (mục~\ref{sec:3-3}, I02) \\
 Chi phí & Tính bằng person-hours, không quy ra tiền (E04) & Như dòng effort \\
 \end{longtable}
 \endgroup
@@ -190,14 +190,14 @@ Nhóm không có đề xuất bài học về ước lượng và giao tiếp tr
 Phần đóng góp dưới đây do AI tổng hợp từ bằng chứng có sẵn (Jira, GitHub, tab Activity) theo yêu cầu của TV1 ngày 26/11, khai báo ở Phụ lục~\ref{app:ai-declaration}; các thành viên làm theo đúng task được giao. Đóng góp được chứng minh bằng commit, Pull Request, task Jira, worklog và tài liệu đã viết; bảng chi tiết ở Phụ lục~\ref{app:contributions}.
 
 \begin{itemize}
-  \item \textbf{TV1, quản lý dự án (Nguyễn Đức Nghĩa).} Quản trị và báo cáo: Client Log, lịch, Baseline V1.0 và V2.0, sổ rủi ro, báo cáo; 34 commit và 16 PR đã merge trên \texttt{pm-docs}; 9,0 giờ trên Jira.
+  \item \textbf{TV1, quản lý dự án (Nguyễn Đức Nghĩa).} Quản trị và báo cáo: Client Log, lịch, Baseline V1.0 và V2.0, sổ rủi ro, báo cáo; 34 commit và 16 PR đã merge trên \texttt{pm-docs}; 81,5 giờ trên Jira.
   \item \textbf{TV2, kiểm thử (Ngô Thanh Hùng).} Quality plan, 35 test case, kiểm thử và hồi quy 18--20/11, kiểm thử lại trên \texttt{main} 27/11, ghi defect D01 đến D03 và sửa D03 (FE PR \#12), UAT nội bộ (A41), bản nháp kế hoạch bàn giao (A43); 38,0 giờ trên Jira.
   \item \textbf{TV3, Tech Lead, backend (Phan Huy Quang Minh).} Thiết kế cơ sở dữ liệu và hợp đồng API, backend Go (96 commit, 34 PR, 32 đã merge); 57,5 giờ trên Jira.
-  \item \textbf{TV4, frontend (Nguyễn Đắc Nghĩa).} Giao diện web: 10 PR trên \texttt{ticket-system-uni-fe}, trong đó 7 PR đã merge (PR \#1 đến \#5 ngày 02/11, \#7 và \#11 ngày 26/11) và 3 PR đóng vì đã vào \texttt{main} qua \#11; chưa có worklog Jira.
+  \item \textbf{TV4, frontend (Nguyễn Đắc Nghĩa).} Giao diện web: 10 PR trên \texttt{ticket-system-uni-fe}, trong đó 7 PR đã merge (PR \#1 đến \#5 ngày 02/11, \#7 và \#11 ngày 26/11) và 3 PR đóng vì đã vào \texttt{main} qua \#11; 32,0 giờ trên Jira.
   \item \textbf{TV5, backend và DevOps (Hà Cao Đức Minh).} PR \#28 (đăng nhập demo, kiểm tra lịch sự kiện, đã merge 15/11), PR \#6 (tích hợp luồng, Docker, mở 12/11, merge 26/11); A20, A24, A33; 24,0 giờ trên Jira.
 \end{itemize}
 
-Các reflection dưới đây dùng chung một khung (việc đã làm, làm được, chưa làm được, điều sẽ làm khác) và viết ở ngôi thứ ba. Đến lúc nộp, reflection của TV4 và TV5 chưa có.
+Các reflection dưới đây dùng chung một khung (việc đã làm, làm được, chưa làm được, điều sẽ làm khác) và viết ở ngôi thứ ba. Đến lúc nộp, reflection của TV5 chưa có.
 
 \subsection*{Reflection của TV1 (Nguyễn Đức Nghĩa)}
 
@@ -218,7 +218,7 @@ Các reflection dưới đây dùng chung một khung (việc đã làm, làm đ
   \item Không bắt buộc log work từ tuần đầu (I02), nên không có effort thực tế trước 21/10 và không so sánh được effort kế hoạch với thực tế.
   \item Theo dõi tiến độ dựa vào trạng thái Jira vốn lệch thực tế, nên biết muộn việc frontend chưa vào \texttt{main} (I05).
   \item Quy định review chéo và change request trước khi code không được giữ (I07, CR-02, CR-03 ghi sau khi code làm xong).
-  \item Phần lớn tài liệu và báo cáo có AI hỗ trợ (62 lần ghi ở Phụ lục~\ref{app:ai-declaration}); TV1 phải duyệt từng phần, và vẫn chưa có vòng ước lượng chéo độc lập cho effort.
+  \item Phần lớn tài liệu và báo cáo có AI hỗ trợ (63 lần ghi ở Phụ lục~\ref{app:ai-declaration}); TV1 phải duyệt từng phần, và vẫn chưa có vòng ước lượng chéo độc lập cho effort.
 \end{itemize}
 
 \textbf{Điều sẽ làm khác.}
@@ -278,4 +278,29 @@ Các reflection dưới đây dùng chung một khung (việc đã làm, làm đ
 \begin{itemize}
   \item Coi các ca kiểm thử hợp đồng là điều kiện merge ngay từ A25, và cùng TV2 chọn trước các ca như tự duyệt sự kiện, chuyển chỗ khi hủy đăng ký, chuyển chỗ khi ghi thông báo thất bại.
   \item Kiểm cả mã lỗi HTTP lẫn trạng thái cuối trong database, và chạy trên CI khi PR thay đổi luồng liên quan (nhóm không dựng CI theo CR-04, nên đây là việc sẽ làm), để phát hiện lệch hợp đồng sớm hơn và giảm việc phải sửa rồi kiểm thử lại sát demo.
+\end{itemize}
+
+\subsection*{Reflection của TV4 (Nguyễn Đắc Nghĩa)}
+
+\textbf{Việc đã làm.} TV4 chịu trách nhiệm chính về giao diện web: khung frontend (A28), các màn hình đăng nhập, sự kiện, duyệt và đăng ký (phần frontend của A26, A27, A29), màn hình check-in và báo cáo (A35), và đợt làm lại giao diện ngày 25--26/11 (PR \#7 đến \#11). Ở A37, TV4 dựng backend trên máy và kiểm thử 29 ca API mà giao diện dùng. PR \#6 (tích hợp luồng, Docker, nginx) do TV5 làm; D03 trên màn check-in do TV2 tìm ra và sửa ở PR \#12.
+
+\textbf{Làm được.}
+\begin{itemize}
+  \item Map mọi thông báo lỗi theo \texttt{error.code}, không hiển thị \texttt{error.message} từ API, để backend đổi câu chữ không làm vỡ giao diện.
+  \item Lấy vai trò từ \texttt{GET /me} thay vì tự giải mã JWT, và gửi \texttt{If-Match} khi sửa sự kiện để bắt \texttt{VERSION\_CONFLICT}.
+  \item Làm màn check-in theo ASM-08 và CR-01 (sinh viên chỉ xem QR, Admin không vào màn check-in), chống quét trùng trong 2,5 giây và khóa giao diện khi chờ API; chỉ xuất CSV vì hợp đồng API chỉ có \texttt{csv}.
+  \item Khi làm lại giao diện, đối chiếu API trước khi code: bỏ hoặc đổi các chip lọc và tab mà API không hỗ trợ (ghi vào đề xuất CR) thay vì lọc giả phía client.
+  \item Kiểm thử với backend thật (29 ca API) trước khi chuyển PR sang review.
+\end{itemize}
+
+\textbf{Chưa làm được.}
+\begin{itemize}
+  \item Code chỉ được tính là xong khi đã nằm trên \texttt{main}. TV4 làm giao diện trên máy riêng, đến 02/11 mới đẩy lên, và PR \#2 đến \#5 merge vào nhánh xếp chồng chứ không vào \texttt{main}. Đến 26/11 \texttt{main} vẫn chỉ có khung, trễ 7 ngày so với hạn 19/11 (I05, TV4 là owner); A37, A39, A41 không chạy được trên \texttt{main} và TV2 phải ghép bản trên máy riêng để kiểm thử. Việc nằm trên đường găng mà không ai thấy tiến độ thì cả nhóm không lập kế hoạch quanh nó được.
+  \item Khi merge \texttt{main} vào chuỗi nhánh giao diện ngày 26/11, TV4 giữ bản \texttt{QrScanner.jsx} cũ nên mất bước chờ camera khởi động đã có trên \texttt{main}. Lỗi này thành D03 (trang check-in trắng khi không có camera) và TV2 phải sửa ngay trước demo.
+\end{itemize}
+
+\textbf{Điều sẽ làm khác.}
+\begin{itemize}
+  \item Đẩy code lên repo chung từ ngày đầu, mỗi màn hình một PR nhỏ vào thẳng \texttt{main}, và kiểm tra nhánh đích sau mỗi lần merge.
+  \item Chạy lại luồng check-in sau khi merge để tự phát hiện lỗi; merge nhỏ và thường xuyên thì xung đột ít và dễ thấy hơn.
 \end{itemize}

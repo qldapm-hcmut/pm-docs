@@ -37,33 +37,33 @@ SCRUM-83,Task,A21 Draft schedule & Gantt,Done,2026-10-22,nghiahk2005,3.5,SCRUM-6
 SCRUM-84,Task,A20 Prototype QR check-in (spike),Done,2026-11-22,Minh Đức,8.0,SCRUM-65
 SCRUM-85,Task,A50 Allocate resources & level schedule,Done,2026-10-26,nghiahk2005,4.0,SCRUM-65
 SCRUM-86,Task,A58 Confirm scope-affecting points with client,Done,2026-10-23,nghiahk2005,1.5,SCRUM-65
-SCRUM-87,Task,A23 Approve Project Baseline V1.0 (team),Done,2026-10-28,nghiahk2005,0.0,SCRUM-65
+SCRUM-87,Task,A23 Approve Project Baseline V1.0 (team),Done,2026-10-28,nghiahk2005,4.5,SCRUM-65
 SCRUM-88,Task,A24 Set up codebase & deployment (bỏ hạng mục CI),Done,2026-11-22,Minh Đức,8.0,SCRUM-65
-SCRUM-89,Task,A36 Monitor progress & update logs,Done,2026-11-29,nghiahk2005,0.0,SCRUM-66
-SCRUM-90,Task,A57 Chair traceability & consistency reviews,Done,2026-11-29,nghiahk2005,0.0,SCRUM-66
-SCRUM-91,Task,A26 Implement authentication & roles,Done,2026-11-20,Minh Phan,7.5,SCRUM-66
-SCRUM-92,Task,A28 Build UI layout & shared components,Done,2026-11-19,nghiatucayfai75,0.0,SCRUM-66
+SCRUM-89,Task,A36 Monitor progress & update logs,Done,2026-11-29,nghiahk2005,26.0,SCRUM-66
+SCRUM-90,Task,A57 Chair traceability & consistency reviews,Done,2026-11-29,nghiahk2005,9.0,SCRUM-66
+SCRUM-91,Task,A26 Implement authentication & roles,Done,2026-11-20,Minh Phan,10.5,SCRUM-66
+SCRUM-92,Task,A28 Build UI layout & shared components,Done,2026-11-19,nghiatucayfai75,9.5,SCRUM-66
 SCRUM-93,Task,A31 Write test cases for increment 1,Done,2026-11-18,hung.ngothanhhung11,6.0,SCRUM-66
-SCRUM-94,Task,A27 Implement event management,Done,2026-11-20,Minh Phan,18.0,SCRUM-66
-SCRUM-95,Task,A29 Implement event registration & cancellation,Done,2026-11-20,Minh Phan,9.0,SCRUM-66
+SCRUM-94,Task,A27 Implement event management,Done,2026-11-20,Minh Phan,24.0,SCRUM-66
+SCRUM-95,Task,A29 Implement event registration & cancellation,Done,2026-11-20,Minh Phan,12.0,SCRUM-66
 SCRUM-96,Task,A30 Test & demo increment 1,Done,2026-11-20,hung.ngothanhhung11,4.0,SCRUM-66
-SCRUM-97,Task,A32 Plan increment 2 in detail,Done,2026-11-14,nghiahk2005,0.0,SCRUM-67
+SCRUM-97,Task,A32 Plan increment 2 in detail,Done,2026-11-14,nghiahk2005,3.0,SCRUM-67
 SCRUM-98,Task,A33 Implement QR check-in & attendance,Done,2026-11-22,Minh Đức,8.0,SCRUM-67
 SCRUM-99,Task,A34 Implement attendance reports & export,Done,2026-11-22,Minh Phan,10.5,SCRUM-67
-SCRUM-100,Task,A35 Build check-in & report UI,Done,2026-11-24,nghiatucayfai75,0.0,SCRUM-67
+SCRUM-100,Task,A35 Build check-in & report UI,Done,2026-11-24,nghiatucayfai75,8.5,SCRUM-67
 SCRUM-101,Task,A40 Write test cases for increment 2,Done,2026-11-18,hung.ngothanhhung11,5.0,SCRUM-67
-SCRUM-102,Task,A37 Integrate core workflow,Done,2026-11-24,Minh Phan,0.0,SCRUM-67
+SCRUM-102,Task,A37 Integrate core workflow,Done,2026-11-24,Minh Phan,2.0,SCRUM-67
 SCRUM-103,Task,A51 Present progress check,Done,2026-11-09,nghiahk2005,0.0,SCRUM-67
 SCRUM-104,Task,A38 Hold contingency buffer (change event),Done,,nghiahk2005,0.0,SCRUM-68
 SCRUM-105,Task,A39 Test increment 2 & regression,Done,2026-11-24,hung.ngothanhhung11,4.0,SCRUM-68
 SCRUM-106,Task,A53 Fix defects & deploy release,Done,2026-11-26,Minh Phan,3.0,SCRUM-68
 SCRUM-107,Task,A41 Conduct user acceptance test,Done,2026-11-27,hung.ngothanhhung11,7.0,SCRUM-69
-SCRUM-108,Task,A42 Analyse planned vs actual performance,Done,2026-11-25,nghiahk2005,0.0,SCRUM-69
+SCRUM-108,Task,A42 Analyse planned vs actual performance,Done,2026-11-25,nghiahk2005,9.0,SCRUM-69
 SCRUM-109,Task,A43 Prepare closure & handover plan,Done,2026-11-25,hung.ngothanhhung11,10.0,SCRUM-69
 SCRUM-110,Task,A44 Hold retrospective & record lessons,Done,2026-11-26,nghiahk2005,0.0,SCRUM-69
-SCRUM-111,Task,A45 Compile final report,Done,2026-11-27,nghiahk2005,0.0,SCRUM-69
-SCRUM-112,Task,A46 Rehearse demo & viva,Done,2026-11-28,nghiahk2005,0.0,SCRUM-69
-SCRUM-113,Task,A47 Submit final deliverables,Done,2026-11-29,nghiahk2005,0.0,SCRUM-69
+SCRUM-111,Task,A45 Compile final report,Done,2026-11-27,nghiahk2005,17.0,SCRUM-69
+SCRUM-112,Task,A46 Rehearse demo & viva,Done,2026-11-28,nghiahk2005,3.0,SCRUM-69
+SCRUM-113,Task,A47 Submit final deliverables,Done,2026-11-29,nghiahk2005,1.0,SCRUM-69
 SCRUM-114,Task,A54 Present final demo & viva,Done,2026-12-07,nghiahk2005,0.0,SCRUM-69
 SCRUM-115,Subtask,A36.1 Thu giờ thực tế 22/10–08/11 và nhập Time Tracking,Done,,nghiahk2005,0.0,SCRUM-89
 SCRUM-116,Subtask,A36.2 Giới hạn quyền chia sẻ Sheet master và thư mục Drive (R20),Backlog,,nghiahk2005,0.0,SCRUM-89

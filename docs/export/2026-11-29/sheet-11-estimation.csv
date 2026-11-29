@@ -28,33 +28,33 @@ A21,Draft schedule & Gantt,5,4,5,7,"5,2","3,5","-1,7",Quang Minh,Thanh Hùng,AI 
 A20,Prototype QR check-in (spike),6,4,6,6,"5,7","8,0","2,3","Quang Minh, Đức Minh",Thanh Hùng,"AI đề xuất; TV3 review 14/10, P chỉnh 12 → 6 theo timebox; PM áp dụng 20/10"
 A50,Allocate resources & level schedule,6,5,6,"8,5","6,3","4,0","-2,3","Đức Nghĩa, Quang Minh",Đức Minh,AI đề xuất; nhóm đồng ý tại CP2 18/10
 A58,Confirm scope-affecting points with client,2,"1,5",2,3,"2,1","1,5","-0,6",Đức Nghĩa,Đức Minh,AI đề xuất; nhóm đồng ý tại CP2 18/10
-A23,Approve Project Baseline V1.0 (team),5,5,5,6,"5,2","0,0",,"Đức Nghĩa, Thanh Hùng, Quang Minh, Đắc Nghĩa, Đức Minh",Đức Minh,AI đề xuất; nhóm đồng ý tại CP2 18/10
+A23,Approve Project Baseline V1.0 (team),5,5,5,6,"5,2","4,5","-0,7","Đức Nghĩa, Thanh Hùng, Quang Minh, Đắc Nghĩa, Đức Minh",Đức Minh,AI đề xuất; nhóm đồng ý tại CP2 18/10
 A24,"Set up codebase, CI & deployment",8,"5,5",8,16,"8,9","8,0","-0,9",Đức Minh,Đắc Nghĩa,AI đề xuất; ý kiến trái chiều 18/10; PM chốt giữ số 20/10
-A36,Monitor progress & update logs,24,19,24,"33,5","24,8","0,0",,Đức Nghĩa,Đức Minh,AI đề xuất; nhóm đồng ý tại CP2 18/10
-A57,Chair traceability & consistency reviews,10,8,10,14,"10,3","0,0",,Đức Nghĩa,Đức Minh,AI đề xuất; nhóm đồng ý tại CP2 18/10
-A26,Implement authentication & roles,10,7,10,16,"10,5","7,5","-3,0","Quang Minh, Đức Minh",Thanh Hùng,AI đề xuất; TV3 review 14/10; ý kiến trái chiều 18/10; PM chốt giữ số 20/10
-A28,Build UI layout & shared components,10,8,10,15,"10,5","0,0",,"Đắc Nghĩa, Thanh Hùng",Quang Minh,AI đề xuất; ý kiến trái chiều 18/10; PM chốt giữ số 20/10
+A36,Monitor progress & update logs,24,19,24,"33,5","24,8","26,0","1,3",Đức Nghĩa,Đức Minh,AI đề xuất; nhóm đồng ý tại CP2 18/10
+A57,Chair traceability & consistency reviews,10,8,10,14,"10,3","9,0","-1,3",Đức Nghĩa,Đức Minh,AI đề xuất; nhóm đồng ý tại CP2 18/10
+A26,Implement authentication & roles,10,7,10,16,"10,5","10,5","0,0","Quang Minh, Đức Minh",Thanh Hùng,AI đề xuất; TV3 review 14/10; ý kiến trái chiều 18/10; PM chốt giữ số 20/10
+A28,Build UI layout & shared components,10,8,10,15,"10,5","9,5","-1,0","Đắc Nghĩa, Thanh Hùng",Quang Minh,AI đề xuất; ý kiến trái chiều 18/10; PM chốt giữ số 20/10
 A31,Write test cases for increment 1,10,8,10,15,"10,5","6,0","-4,5",Thanh Hùng,Đức Nghĩa,AI đề xuất; ý kiến trái chiều 18/10; PM chốt giữ số 20/10
-A27,Implement event management,24,17,24,"38,5","25,3","18,0","-7,3","Quang Minh, Đắc Nghĩa, Đức Minh",Thanh Hùng,AI đề xuất; TV3 review 14/10; ý kiến trái chiều 18/10; PM chốt giữ số 20/10
-A29,Implement event registration & cancellation,12,"8,5",12,19,"12,6","9,0","-3,6","Quang Minh, Đắc Nghĩa, Đức Minh",Thanh Hùng,AI đề xuất; TV3 review 14/10; ý kiến trái chiều 18/10; PM chốt giữ số 20/10
+A27,Implement event management,24,17,24,"38,5","25,3","24,0","-1,3","Quang Minh, Đắc Nghĩa, Đức Minh",Thanh Hùng,AI đề xuất; TV3 review 14/10; ý kiến trái chiều 18/10; PM chốt giữ số 20/10
+A29,Implement event registration & cancellation,12,"8,5",12,19,"12,6","12,0","-0,6","Quang Minh, Đắc Nghĩa, Đức Minh",Thanh Hùng,AI đề xuất; TV3 review 14/10; ý kiến trái chiều 18/10; PM chốt giữ số 20/10
 A62,Implement waitlist & auto-promotion,12,"8,5",12,24,"13,4","9,5","-3,9","Quang Minh, Đắc Nghĩa, Đức Minh",Thanh Hùng,AI đề xuất; TV3 review 14/10; ý kiến trái chiều 18/10; PM chốt giữ số 20/10
 A30,Test & demo increment 1,10,8,10,15,"10,5","4,0","-6,5","Đức Nghĩa, Thanh Hùng, Quang Minh, Đắc Nghĩa, Đức Minh",Đức Minh,AI đề xuất; ý kiến trái chiều 18/10; PM chốt giữ số 20/10
-A32,Plan increment 2 in detail,4,3,4,"5,5","4,1","0,0",,Đức Nghĩa,Đức Minh,AI đề xuất; nhóm đồng ý tại CP2 18/10
+A32,Plan increment 2 in detail,4,3,4,"5,5","4,1","3,0","-1,1",Đức Nghĩa,Đức Minh,AI đề xuất; nhóm đồng ý tại CP2 18/10
 A33,Implement QR check-in & attendance,16,11,16,32,"17,8","8,0","-9,8","Đức Minh, Thanh Hùng",Đắc Nghĩa,AI đề xuất; ý kiến trái chiều 18/10; PM chốt giữ số 20/10
 A34,Implement attendance reports & export,14,10,14,"22,5","14,8","10,5","-4,3",Quang Minh,Thanh Hùng,AI đề xuất; TV3 review 14/10; ý kiến trái chiều 18/10; PM chốt giữ số 20/10
-A35,Build check-in & report UI,14,10,14,"22,5","14,8","0,0",,Đắc Nghĩa,Quang Minh,AI đề xuất; ý kiến trái chiều 18/10; PM chốt giữ số 20/10
+A35,Build check-in & report UI,14,10,14,"22,5","14,8","8,5","-6,3",Đắc Nghĩa,Quang Minh,AI đề xuất; ý kiến trái chiều 18/10; PM chốt giữ số 20/10
 A40,Write test cases for increment 2,8,"6,5",8,12,"8,4","5,0","-3,4",Thanh Hùng,Đức Nghĩa,AI đề xuất; ý kiến trái chiều 18/10; PM chốt giữ số 20/10
-A37,Integrate core workflow,8,"5,5",8,13,"8,4","0,0",,"Quang Minh, Đắc Nghĩa, Đức Minh",Thanh Hùng,AI đề xuất; TV3 review 14/10; ý kiến trái chiều 18/10; PM chốt giữ số 20/10
+A37,Integrate core workflow,8,"5,5",8,13,"8,4","2,0","-6,4","Quang Minh, Đắc Nghĩa, Đức Minh",Thanh Hùng,AI đề xuất; TV3 review 14/10; ý kiến trái chiều 18/10; PM chốt giữ số 20/10
 A51,Present progress check,5,5,5,6,"5,2","0,0",,"Đức Nghĩa, Thanh Hùng, Quang Minh, Đắc Nghĩa, Đức Minh",Đức Minh,AI đề xuất; nhóm đồng ý tại CP2 18/10
 A38,Hold contingency buffer (change event),30,15,30,45,"30,0","0,0",,"Đức Nghĩa, Thanh Hùng, Quang Minh, Đắc Nghĩa, Đức Minh",Đức Minh,AI đề xuất; nhóm đồng ý tại CP2 18/10
 A39,Test increment 2 & regression,10,8,10,15,"10,5","4,0","-6,5","Thanh Hùng, Đắc Nghĩa",Đức Nghĩa,AI đề xuất; ý kiến trái chiều 18/10; PM chốt giữ số 20/10
 A53,Fix defects & deploy release,12,"8,5",12,19,"12,6","3,0","-9,6","Quang Minh, Đắc Nghĩa, Đức Minh",Thanh Hùng,AI đề xuất; TV3 review 14/10; ý kiến trái chiều 18/10; PM chốt giữ số 20/10
 A41,Conduct user acceptance test,6,5,6,9,"6,3","7,0","0,7","Thanh Hùng, Đức Nghĩa",Đức Nghĩa,AI đề xuất; ý kiến trái chiều 18/10; PM chốt giữ số 20/10
-A42,Analyse planned vs actual performance,10,8,10,14,"10,3","0,0",,"Đức Nghĩa, Quang Minh",Đức Minh,AI đề xuất; nhóm đồng ý tại CP2 18/10
+A42,Analyse planned vs actual performance,10,8,10,14,"10,3","9,0","-1,3","Đức Nghĩa, Quang Minh",Đức Minh,AI đề xuất; nhóm đồng ý tại CP2 18/10
 A43,Prepare closure & handover plan,5,4,5,7,"5,2","10,0","4,8",Đức Minh,Đắc Nghĩa,AI đề xuất; nhóm đồng ý tại CP2 18/10
 A44,Hold retrospective & record lessons,5,5,5,6,"5,2","0,0",,"Đức Nghĩa, Thanh Hùng, Quang Minh, Đắc Nghĩa, Đức Minh",Đức Minh,AI đề xuất; nhóm đồng ý tại CP2 18/10
-A45,Compile final report,15,12,15,21,"15,5","0,0",,"Thanh Hùng, Đắc Nghĩa, Đức Minh",Đức Nghĩa,AI đề xuất; nhóm đồng ý tại CP2 18/10
-A46,Rehearse demo & viva,10,10,10,12,"10,3","0,0",,"Đức Nghĩa, Thanh Hùng, Quang Minh, Đắc Nghĩa, Đức Minh",Đức Minh,AI đề xuất; nhóm đồng ý tại CP2 18/10
-A47,Submit final deliverables,2,2,2,"2,5","2,1","0,0",,Đức Nghĩa,Đức Minh,AI đề xuất; nhóm đồng ý tại CP2 18/10
+A45,Compile final report,15,12,15,21,"15,5","17,0","1,5","Thanh Hùng, Đắc Nghĩa, Đức Minh",Đức Nghĩa,AI đề xuất; nhóm đồng ý tại CP2 18/10
+A46,Rehearse demo & viva,10,10,10,12,"10,3","3,0","-7,3","Đức Nghĩa, Thanh Hùng, Quang Minh, Đắc Nghĩa, Đức Minh",Đức Minh,AI đề xuất; nhóm đồng ý tại CP2 18/10
+A47,Submit final deliverables,2,2,2,"2,5","2,1","1,0","-1,1",Đức Nghĩa,Đức Minh,AI đề xuất; nhóm đồng ý tại CP2 18/10
 A54,Present final demo & viva,5,5,5,6,"5,2","0,0",,"Đức Nghĩa, Thanh Hùng, Quang Minh, Đắc Nghĩa, Đức Minh",Đức Minh,AI đề xuất; nhóm đồng ý tại CP2 18/10
 ,"PERT = (O + 4M + P) / 6. Effort TT tự cộng từ tab 3 (chỉ giờ ghi trên Jira từ 21/10; hoạt động trước 21/10 không có time log nên để trống). Time Tracking theo Activity ID. Ranh giới test (E06): effort implement đã gồm dev tự test, review, sửa lỗi; A31, A40 viết test case; A30, A39 chạy test, regression, demo; A53 sửa lỗi sau kiểm thử và triển khai.",,,,,,,,,,
