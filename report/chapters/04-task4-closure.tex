@@ -197,11 +197,11 @@ Phần đóng góp dưới đây do AI tổng hợp từ bằng chứng có sẵ
   \item \textbf{TV5, backend và DevOps (Hà Cao Đức Minh).} PR \#28 (đăng nhập demo, kiểm tra lịch sự kiện, đã merge 15/11), PR \#6 (tích hợp luồng, Docker, mở 12/11, merge 26/11); A20, A24, A33; 24,0 giờ trên Jira.
 \end{itemize}
 
+Các reflection dưới đây dùng chung một khung (việc đã làm, làm được, chưa làm được, điều sẽ làm khác) và viết ở ngôi thứ ba. Đến lúc nộp, reflection của TV4 và TV5 chưa có.
+
 \subsection*{Reflection của TV1 (Nguyễn Đức Nghĩa)}
 
-Phần reflection của TV1 do AI soạn từ nhật ký dự án theo yêu cầu của TV1 (26/11, khai báo ở Phụ lục~\ref{app:ai-declaration}); TV1 duyệt ngày 26/11/2026.
-
-\textbf{Việc đã làm.} Tôi giữ vai trò quản lý dự án: trao đổi với client qua email và ghi Client Log (vòng P, vòng 1 đến vòng 3), lập lịch, Gantt và cost baseline 394,2 person-hours (A21, A50), chốt Baseline V1.0 (25/10) và V2.0 (23/11), giữ sổ rủi ro, issue log, Weekly Log, đồng bộ Jira và Sheet master, và viết báo cáo.
+\textbf{Việc đã làm.} TV1 giữ vai trò quản lý dự án: trao đổi với client qua email và ghi Client Log (vòng P, vòng 1 đến vòng 3), lập lịch, Gantt và cost baseline 394,2 person-hours (A21, A50), chốt Baseline V1.0 (25/10) và V2.0 (23/11), giữ sổ rủi ro, issue log, Weekly Log, đồng bộ Jira và Sheet master, và viết báo cáo.
 
 \textbf{Làm được.}
 \begin{itemize}
@@ -214,11 +214,11 @@ Phần reflection của TV1 do AI soạn từ nhật ký dự án theo yêu cầ
 
 \textbf{Chưa làm được.}
 \begin{itemize}
-  \item Nhóm hiểu nhầm Milestone 1 là hạn nộp 11/10 trong khi là buổi trình bày 05/10 (I01); tôi chưa đối chiếu mốc với nguồn chính thức trước khi lập kế hoạch.
+  \item Nhóm hiểu nhầm Milestone 1 là hạn nộp 11/10 trong khi là buổi trình bày 05/10 (I01); TV1 chưa đối chiếu mốc với nguồn chính thức trước khi lập kế hoạch.
   \item Không bắt buộc log work từ tuần đầu (I02), nên không có effort thực tế trước 21/10 và không so sánh được effort kế hoạch với thực tế.
   \item Theo dõi tiến độ dựa vào trạng thái Jira vốn lệch thực tế, nên biết muộn việc frontend chưa vào \texttt{main} (I05).
   \item Quy định review chéo và change request trước khi code không được giữ (I07, CR-02, CR-03 ghi sau khi code làm xong).
-  \item Phần lớn tài liệu và báo cáo có AI hỗ trợ (59 lần ghi ở Phụ lục~\ref{app:ai-declaration}); tôi phải duyệt từng phần, và vẫn chưa có vòng ước lượng chéo độc lập cho effort.
+  \item Phần lớn tài liệu và báo cáo có AI hỗ trợ (62 lần ghi ở Phụ lục~\ref{app:ai-declaration}); TV1 phải duyệt từng phần, và vẫn chưa có vòng ước lượng chéo độc lập cho effort.
 \end{itemize}
 
 \textbf{Điều sẽ làm khác.}
@@ -232,26 +232,51 @@ Phần reflection của TV1 do AI soạn từ nhật ký dự án theo yêu cầ
 
 \subsection*{Reflection của TV2 (Ngô Thanh Hùng)}
 
-\textbf{Việc đã làm.} Tôi phụ trách kiểm thử: viết quality plan (A22, chốt v1.0 ngày 19/11), bộ 35 test case (A31, A40), chạy kiểm thử API trước CP3 ngày 18/11 và hồi quy A39 ngày 20/11, chạy lại toàn bộ trên \texttt{main} ngày 27/11, ghi defect D01 đến D03, làm UAT nội bộ (A41) và soạn bản nháp kế hoạch bàn giao (A43).
+\textbf{Việc đã làm.} TV2 phụ trách kiểm thử: viết quality plan (A22, chốt v1.0 ngày 19/11), bộ 35 test case (A31, A40), chạy kiểm thử API trước CP3 ngày 18/11 và hồi quy A39 ngày 20/11, chạy lại toàn bộ trên \texttt{main} ngày 27/11, ghi defect D01 đến D03, làm UAT nội bộ (A41) và soạn bản nháp kế hoạch bàn giao (A43).
 
 \textbf{Làm được.}
 \begin{itemize}
-  \item Khi frontend chưa lên \texttt{main}, tôi kiểm thử thẳng trên API đã merge (114 request), nên nhóm có kết quả kiểm thử đầu tiên từ 18/11 thay vì chờ giao diện.
-  \item T-CI-03 chỉ đo được trên một điện thoại. Tôi ghi đúng số đo từ log máy chủ (trung vị 2,31 giây) và ghi rõ là chưa đủ ba thiết bị, không ghi đạt.
-  \item Ở A39 tôi chạy hai lượt độc lập rồi đối chiếu, nên kết quả hồi quy không dựa vào một lần chạy.
+  \item Khi frontend chưa lên \texttt{main}, TV2 kiểm thử thẳng trên API đã merge (114 request), nên nhóm có kết quả kiểm thử đầu tiên từ 18/11 thay vì chờ giao diện.
+  \item T-CI-03 chỉ đo được trên một điện thoại. TV2 ghi đúng số đo từ log máy chủ (trung vị 2,31 giây) và ghi rõ là chưa đủ ba thiết bị, không ghi đạt.
+  \item Ở A39 TV2 chạy hai lượt độc lập rồi đối chiếu, nên kết quả hồi quy không dựa vào một lần chạy.
   \item D01 được phát hiện trước demo. Test có sẵn của backend vẫn đạt vì nó kiểm hành vi hoàn tác, trong khi Q14 yêu cầu ngược lại; TV3 sửa ở PR \#35.
-  \item Ngày 27/11 tôi tìm ra D03 khi chạy trên máy không có camera, truy được lần merge làm mất đoạn kiểm tra, sửa ở FE PR \#12 và chạy lại đạt 13/13 rồi mới báo đóng.
+  \item Ngày 27/11 TV2 tìm ra D03 khi chạy trên máy không có camera, truy được lần merge làm mất đoạn kiểm tra, sửa ở FE PR \#12 và chạy lại đạt 13/13 rồi mới báo đóng.
 \end{itemize}
 
 \textbf{Chưa làm được.}
 \begin{itemize}
   \item T-AUTH-01 (đăng nhập Google) chưa chạy được vì nhóm chưa có Google Client ID, và T-CI-03 mới đo trên một thiết bị.
-  \item Tôi viết test case từ 18/11, sát CP3, nên kiểm thử trễ và nằm trên đường găng (R26).
+  \item TV2 viết test case từ 18/11, sát CP3, nên kiểm thử trễ và nằm trên đường găng (R26).
 \end{itemize}
 
 \textbf{Điều sẽ làm khác.}
 \begin{itemize}
   \item Viết test case ngay khi chốt yêu cầu, không đợi đến lúc có code.
-  \item Đề xuất CI chạy test backend và E2E cho mỗi PR từ đầu, vì đến 23/11 cả hai repo vẫn chưa có workflow CI, nên test chỉ chạy khi tôi tự chạy trên máy mình chứ không tự chạy sau mỗi PR.
+  \item Đề xuất CI chạy test backend và E2E cho mỗi PR từ đầu, vì đến 23/11 cả hai repo vẫn chưa có workflow CI, nên test chỉ chạy khi TV2 tự chạy trên máy mình chứ không tự chạy sau mỗi PR.
   \item Đặt việc chuẩn bị cấu hình bên ngoài (Google Client ID) thành một việc có hạn trong kế hoạch, để không đến cuối kỳ mới biết ca đó không chạy được.
+\end{itemize}
+
+\subsection*{Reflection của TV3 (Phan Huy Quang Minh)}
+
+\textbf{Việc đã làm.} TV3 chịu trách nhiệm chính về thiết kế dữ liệu và backend: schema PostgreSQL, hợp đồng OpenAPI, xác thực, quản lý và duyệt sự kiện, đăng ký và waitlist, check-in, báo cáo và xuất CSV (A25, A26, A27, A29, A62, A34 và phần backend của A33). TV3 cũng viết hướng dẫn chạy API cho ba vai trò để TV2 kiểm thử khi chưa có giao diện. Với D01 và D02, TV2 phát hiện và kiểm thử lại; TV3 phân tích nguyên nhân và sửa backend ở PR \#34 và \#35.
+
+\textbf{Làm được.}
+\begin{itemize}
+  \item Đưa ràng buộc không đăng ký trùng và không vượt sức chứa vào database và giao dịch, thay vì chỉ kiểm tra ở giao diện hay handler.
+  \item Chuyển chỗ cho người đầu waitlist trong cùng giao dịch với thao tác hủy, nên không cấp một chỗ hai lần.
+  \item Backend merge sớm nên TV2 bắt đầu kiểm thử API trước khi frontend sẵn sàng; hợp đồng API làm mốc bàn giao giữa backend, frontend và kiểm thử.
+  \item Sửa D02 ở PR \#34 (trả đúng mã \texttt{SELF\_APPROVAL\_NOT\_ALLOWED}) và D01 ở PR \#35 (dùng savepoint để lỗi ghi thông báo \texttt{PROMOTED} không hoàn tác việc chuyển chỗ đã hợp lệ).
+\end{itemize}
+
+\textbf{Chưa làm được.}
+\begin{itemize}
+  \item Một PR đã merge chưa có nghĩa là cả luồng đã đạt: backend chặn đúng việc tự duyệt nhưng trả sai mã lỗi (D02), và lỗi ghi thông báo làm mất lượt chuyển chỗ (D01); hai lỗi này chỉ lộ ra ở lượt kiểm thử tích hợp sát demo.
+  \item Chưa phân biệt rõ ba mốc khi báo tiến độ: code đã merge, API đã được kiểm thử và luồng tích hợp đã được xác nhận.
+\end{itemize}
+
+\textbf{Điều sẽ làm khác.}
+\begin{itemize}
+  \item Coi các ca kiểm thử hợp đồng là điều kiện merge ngay từ A25, và cùng TV2 chọn trước các ca như tự duyệt sự kiện, chuyển chỗ khi hủy đăng ký, chuyển chỗ khi ghi thông báo thất bại.
+  \item Kiểm cả mã lỗi HTTP lẫn trạng thái cuối trong database, và chạy trên CI khi PR thay đổi luồng liên quan (nhóm không dựng CI theo CR-04, nên đây là việc sẽ làm).
+  \item Nhờ vậy nhóm phát hiện lệch hợp đồng sớm hơn và giảm việc phải sửa rồi kiểm thử lại sát demo.
 \end{itemize}
