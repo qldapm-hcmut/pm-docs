@@ -10,36 +10,36 @@ Mục này tổng hợp từ GitHub, Jira và Sheet; TV3 xác nhận phần back
 \textbf{Backend đã merge vào \texttt{main} đến 16/11 (Bảng~\ref{tab:backend-merged}).} Luồng nghiệp vụ chính của Q08 đã có ở backend: đăng nhập Google tài khoản trường $\rightarrow$ tạo và duyệt sự kiện $\rightarrow$ đăng ký hoặc vào danh sách chờ FIFO $\rightarrow$ hủy và tự động chuyển chỗ $\rightarrow$ check-in bằng QR, mã hoặc xác nhận thủ công $\rightarrow$ thống kê và xuất CSV.
 
 \begingroup\tblsetup\tblzebra
-\begin{longtable}{L{6.4cm}L{3.4cm}L{3.2cm}}
+\begin{longtable}{L{9.8cm}L{3.2cm}}
 \caption{Chức năng backend đã merge vào \texttt{main} (repo \texttt{ticket-system-uni-be})}\label{tab:backend-merged}\\
 \toprule
-\rowcolor{tblheadbg}\textbf{Chức năng} & \textbf{PR} & \textbf{Ngày merge} \\
+\rowcolor{tblheadbg}\textbf{Chức năng} & \textbf{Ngày merge} \\
 \midrule
 \endfirsthead
 \toprule
-\rowcolor{tblheadbg}\textbf{Chức năng} & \textbf{PR} & \textbf{Ngày merge} \\
+\rowcolor{tblheadbg}\textbf{Chức năng} & \textbf{Ngày merge} \\
 \midrule
 \endhead
 \bottomrule
 \endlastfoot
-Đăng nhập Google OIDC (domain \texttt{hcmut.edu.vn}), JWT, refresh token, phân quyền & \#4--\#8 & 28--29/10 \\
-Tạo, sửa nháp, gửi duyệt, duyệt và công bố sự kiện & \#9, \#10 & 29--30/10 \\
-Đăng ký theo sức chứa, danh sách chờ FIFO, thông báo trong transaction & \#11 & 30/10 \\
-Sửa, hủy sự kiện đã công bố & \#12, \#20 & 30/10, 04/11 \\
-Check-in: nền lưu, mã nhập tay, xác nhận thủ công, hoàn tác, QR riêng từng đăng ký & \#13, \#14, \#15 & 31/10--02/11 \\
-Duyệt, danh mục sự kiện, nhật ký truy cập an toàn & \#16 & 03/11 \\
-Báo cáo tổng hợp và xuất CSV có audit & \#17 & 03/11 \\
-Thông báo trong ứng dụng & \#18 & 04/11 \\
-Worker hết hạn danh sách chờ và hoàn thành sự kiện & \#21 & 04/11 \\
-Danh sách quản lý (đăng ký, check-in, lịch sử duyệt) & \#22 & 05/11 \\
-Quản lý đơn vị và người dùng & \#23 & 09/11 \\
-Xóa nháp, Organizer hủy thay, hợp đồng phản hồi đăng ký, refresh token, va chạm mã check-in, refactor & \#24--\#27, \#29, \#30 & 10--14/11 \\
+Đăng nhập Google OIDC (domain \texttt{hcmut.edu.vn}), JWT, refresh token, phân quyền & 28--29/10 \\
+Tạo, sửa nháp, gửi duyệt, duyệt và công bố sự kiện & 29--30/10 \\
+Đăng ký theo sức chứa, danh sách chờ FIFO, thông báo trong transaction & 30/10 \\
+Sửa, hủy sự kiện đã công bố & 30/10, 04/11 \\
+Check-in: nền lưu, mã nhập tay, xác nhận thủ công, hoàn tác, QR riêng từng đăng ký & 31/10--02/11 \\
+Duyệt, danh mục sự kiện, nhật ký truy cập an toàn & 03/11 \\
+Báo cáo tổng hợp và xuất CSV có audit & 03/11 \\
+Thông báo trong ứng dụng & 04/11 \\
+Worker hết hạn danh sách chờ và hoàn thành sự kiện & 04/11 \\
+Danh sách quản lý (đăng ký, check-in, lịch sử duyệt) & 05/11 \\
+Quản lý đơn vị và người dùng & 09/11 \\
+Xóa nháp, Organizer hủy thay, hợp đồng phản hồi đăng ký, refresh token, va chạm mã check-in, refactor & 10--14/11 \\
 \end{longtable}
 \endgroup
 
-\textbf{Frontend.} Đến 02/11, \texttt{main} của \texttt{ticket-system-uni-fe} chỉ có phần khung (PR \#1); các màn hình đăng nhập, sự kiện, đăng ký và check-in (PR \#2--\#5) nằm ở nhánh xếp chồng. PR \#6 (TV5, mở 12/11) tích hợp luồng, thêm Dockerfile và cấu hình nginx, merge ngày 26/11, trễ 7 ngày so với hạn 19/11. TV4 mở 5 PR giao diện ngày 25/11; PR \#7 và \#11 merge ngày 26/11, các commit của \#8 đến \#10 vào \texttt{main} qua nhánh xếp chồng của \#11 và ba PR này đóng. FE PR \#12 (TV2, merge 27/11) sửa D03, lỗi trang check-in trắng khi camera không chạy (mục~\ref{sec:3-5}).
+\textbf{Frontend.} Đến 02/11, \texttt{main} của \texttt{ticket-system-uni-fe} chỉ có phần khung; các màn hình đăng nhập, sự kiện, đăng ký và check-in nằm ở nhánh xếp chồng chưa vào \texttt{main}. PR \#6 (TV5, mở 12/11) tích hợp luồng, thêm Dockerfile và cấu hình nginx, merge ngày 26/11, trễ 7 ngày so với hạn 19/11. TV4 mở năm PR giao diện ngày 25/11; PR \#11 đưa phần còn lại vào \texttt{main} ngày 26/11 và các PR còn lại đóng. FE PR \#12 (TV2, merge 27/11) sửa D03, lỗi trang check-in trắng khi camera không chạy (mục~\ref{sec:3-5}).
 
-\textbf{Chưa có hoặc chưa hoàn tất.} Email thông báo chưa nằm trên \texttt{main} (Q22: email là Should); PR \#31 (import sinh viên, admin CLI, email) được hoãn theo quyết định TV1 ngày 16/11 và vẫn mở; PR \#28 (đăng nhập demo, kiểm tra lịch sự kiện) đã merge ngày 15/11. Không dựng CI (TV1 chốt 28/11, mục~\ref{sec:3-7}); kết quả kiểm thử nằm ở mục~\ref{sec:3-5}.
+\textbf{Chưa có hoặc chưa hoàn tất.} Email thông báo chưa nằm trên \texttt{main} (Q22: email là Should); PR import sinh viên, admin CLI và email được hoãn theo quyết định TV1 ngày 16/11 và vẫn mở; đăng nhập demo và kiểm tra lịch sự kiện đã merge ngày 15/11. Không dựng CI (TV1 chốt 28/11, mục~\ref{sec:3-7}); kết quả kiểm thử nằm ở mục~\ref{sec:3-5}.
 
 Hình~\ref{fig:demo-screens} là ảnh chụp từ lượt kiểm thử E2E của TV2 trên bản \texttt{main} ngày 27/11 (dữ liệu demo). Repo code ban đầu có tên \texttt{ticket-system-uni} trong các tài liệu cũ; hiện là hai repo \texttt{ticket-system-uni-be} và \texttt{ticket-system-uni-fe}, PR đầu tiên của repo frontend là ngày 02/11 và tên cũ không còn trong tổ chức (kiểm ngày 16/11); ngày tách repo chưa có xác nhận.
 
@@ -59,11 +59,11 @@ Weekly log được ghi theo activity trong tab Weekly Log của Sheet master; b
   \item \textbf{W7 (05--11/10):} ở buổi M1 ngày 05/10 nhóm không được gọi trình bày nên không có nhận xét của client; email vòng 2 gửi 08/10 và được trả lời trong ngày; A16, A17 trễ so với lịch, A19, A22, A25 chưa bắt đầu.
   \item \textbf{W8 (12--18/10):} TV2 duyệt mạng hoạt động và checkpoint, năm PD được duyệt ngày 14/10; CP2 lùi từ 16/10 sang 18/10 và đạt có điều kiện; nhóm chốt stack React, Go, PostgreSQL và phân vai mới.
   \item \textbf{W9 (19--25/10):} phát hiện chưa ai log work trên Jira từ đầu dự án (I02); đồng bộ Jira theo lịch Baseline V1.0 nháp (21/10); phát hiện các thành viên không truy cập được GitLab tự host trên máy cá nhân (I03, 22/10).
-  \item \textbf{W10 (26/10--01/11):} nhóm chuyển repo chung sang GitHub (30/10, TV1 chốt) và I03 chấm dứt; backend merge đăng nhập (\#4--\#8), quản lý sự kiện (\#9, \#10, \#12), đăng ký và danh sách chờ (\#11), nền check-in (\#13); chưa có frontend, CI, deploy trên repo.
-  \item \textbf{W11 (02--08/11):} backend merge check-in (\#14, \#15), báo cáo và CSV (\#17), thông báo trong ứng dụng (\#18), hủy sự kiện đã công bố (\#20), worker (\#21), danh sách quản lý (\#22); repo frontend có PR \#1--\#5 ngày 02/11 nhưng chỉ PR \#1 (khung) vào \texttt{main}; ngày 08/11 TV1 rà tiến độ và ghi R23, R24, CR-02, CR-03.
-  \item \textbf{W12 (09--15/11):} Progress Check 09/11 diễn ra nhưng nhóm 9 không được gọi nên không có nhận xét của giảng viên; backend merge quản trị đơn vị và người dùng (\#23) cùng các sửa về hủy, phản hồi đăng ký, refresh token (\#24--\#30); PR frontend \#6 và backend \#31 đang mở, backend \#28 merge ngày 15/11; A30 (CP3) chưa diễn ra đến hết tuần.
+  \item \textbf{W10 (26/10--01/11):} nhóm chuyển repo chung sang GitHub (30/10, TV1 chốt) và I03 chấm dứt; backend merge đăng nhập, quản lý sự kiện, đăng ký và danh sách chờ, nền check-in; chưa có frontend, CI, deploy trên repo.
+  \item \textbf{W11 (02--08/11):} backend merge check-in, báo cáo và CSV, thông báo trong ứng dụng, hủy sự kiện đã công bố, worker, danh sách quản lý; repo frontend có các PR đầu ngày 02/11 nhưng chỉ phần khung vào \texttt{main}; ngày 08/11 TV1 rà tiến độ và ghi R23, R24, CR-02, CR-03.
+  \item \textbf{W12 (09--15/11):} Progress Check 09/11 diễn ra nhưng nhóm 9 không được gọi nên không có nhận xét của giảng viên; backend merge quản trị đơn vị và người dùng cùng các sửa về hủy, phản hồi đăng ký, refresh token; PR frontend \#6 đang mở, đăng nhập demo và kiểm tra lịch sự kiện merge ngày 15/11; A30 (CP3) chưa diễn ra đến hết tuần.
   \item \textbf{W13 (16--22/11):} giảng viên thông báo hai tuần cuối các nhóm demo và viva; ngày của nhóm 9 chưa biết nên TV1 chốt mốc sẵn sàng 29/11 (chừa một tuần so với 07/12) và lập lịch rút gọn (mục~\ref{sec:3-8}); TV2 chạy kiểm thử API ngày 18/11, giao diện ngày 19/11 và hồi quy ngày 20/11 (mục~\ref{sec:3-5}).
-  \item \textbf{W14 (23--28/11):} Baseline V2.0 chốt ngày 23/11 và vào repo qua \texttt{pm-docs} PR \#12 (mục~\ref{sec:3-7}); FE PR \#6 và \#11 merge ngày 26/11; TV1 duyệt bài học (A44) ngày 26/11 không họp; TV2 kiểm thử lại trên \texttt{main} ngày 27/11 (D01, D02 đóng, D03 sửa ở FE PR \#12) và làm UAT nội bộ; ngày 28/11 TV1 bỏ hạng mục CI (CR-04).
+  \item \textbf{W14 (23--28/11):} Baseline V2.0 chốt ngày 23/11 và vào repo \texttt{pm-docs} (mục~\ref{sec:3-7}); FE PR \#6 và \#11 merge ngày 26/11; TV1 duyệt bài học (A44) ngày 26/11 không họp; TV2 kiểm thử lại trên \texttt{main} ngày 27/11 (D01, D02 đóng, D03 sửa ở FE PR \#12) và làm UAT nội bộ; ngày 28/11 TV1 bỏ hạng mục CI (CR-04).
 \end{itemize}
 Cột effort thực tế trong weekly log chỉ điền từ worklog Jira (từ 21/10); giờ hồi tưởng trước đó để trống theo thống nhất của nhóm (I02, mục~\ref{sec:3-3}).
 
@@ -86,14 +86,14 @@ Bảng~\ref{tab:plan-actual} so sánh lịch Baseline V1.0 (lịch A21 chạy l�
 \endhead
 \bottomrule
 \endlastfoot
-A26 Đăng nhập, phân quyền & 29--30/10 & Backend merge 28--29/10 (PR \#4--\#8) & Sớm 1 ngày (backend); giao diện vào \texttt{main} ngày 26/11 \\
-A27 Quản lý sự kiện & 31/10--04/11 & Backend merge 29/10--05/11 (PR \#9, \#10, \#12, \#16, \#20, \#22) & Trong kế hoạch \\
+A26 Đăng nhập, phân quyền & 29--30/10 & Backend merge 28--29/10 & Sớm 1 ngày (backend); giao diện vào \texttt{main} ngày 26/11 \\
+A27 Quản lý sự kiện & 31/10--04/11 & Backend merge 29/10--05/11 & Trong kế hoạch \\
 A29 Đăng ký, hủy & 05--07/11 & Backend merge 30/10 (PR \#11) & Sớm khoảng 6 ngày (backend) \\
-A62 Danh sách chờ, tự chuyển & 08--10/11 & Backend merge 30/10 (PR \#11), worker 04/11 (PR \#21) & Sớm (backend) \\
-A33 QR check-in & 15--19/11 & Backend merge 31/10--02/11 (PR \#13--\#15); quét QR thật trên một điện thoại Android ngày 19/11 (T-CI-03, T-UI-01) & Sớm ở backend; kiểm chứng trên thiết bị muộn hơn merge 17 ngày, mới một thiết bị \\
+A62 Danh sách chờ, tự chuyển & 08--10/11 & Backend merge 30/10, worker 04/11 & Sớm (backend) \\
+A33 QR check-in & 15--19/11 & Backend merge 31/10--02/11; quét QR thật trên một điện thoại Android ngày 19/11 (T-CI-03, T-UI-01) & Sớm ở backend; kiểm chứng trên thiết bị muộn hơn merge 17 ngày, mới một thiết bị \\
 A34 Báo cáo, CSV & 19--24/11 & Backend merge 03/11 (PR \#17); T-RP-01 đến 03 đạt ngày 18/11 (bộ 500 đăng ký) & Sớm; đã kiểm chứng dữ liệu \\
-A28, A35 Frontend & 21--26/10; 15--22/11 & Khung vào \texttt{main} 02/11 (PR \#1); màn hình ở PR \#6 (mở 12/11) và \#7, \#11 (mở 25/11) merge ngày 26/11 & Trễ 7 ngày so với hạn merge 19/11 của lịch rút gọn; chạy từ \texttt{main} từ 26/11 \\
-A24 Codebase, deploy & 21--28/10 & Không dựng CI (TV1 bỏ hạng mục CI ngày 28/11); PR \#28 (backend) merge 15/11, Docker frontend vào \texttt{main} ở PR \#6 (26/11); Jira: Done & Trễ \\
+A28, A35 Frontend & 21--26/10; 15--22/11 & Khung vào \texttt{main} 02/11; màn hình theo PR tích hợp (mở 12/11) và đợt làm lại (mở 25/11), merge ngày 26/11 & Trễ 7 ngày so với hạn merge 19/11 của lịch rút gọn; chạy từ \texttt{main} từ 26/11 \\
+A24 Codebase, deploy & 21--28/10 & Không dựng CI (TV1 bỏ hạng mục CI ngày 28/11); đăng nhập demo (backend) merge 15/11, Docker frontend vào \texttt{main} ngày 26/11; Jira: Done & Trễ \\
 A20 Spike QR & 22--24/10 & Số đo quét QR ngày 19/11 nằm ở T-CI-03 (1 thiết bị, trung vị 2,31 giây); chưa ghi là kết quả spike & Trễ; Jira: In Review \\
 A22, A31 Quality plan, test case & 20--22/10; 23--28/10 & Quality plan v1.0 chốt 19/11; 35 test case trong \texttt{docs/\allowbreak quality/\allowbreak test-cases.md} (TV2) & Trễ khoảng 3--4 tuần so với hạn A22, A31 \\
 A30 CP3 & 11--16/11 & Kiểm thử API 18/11, chạy giao diện 19/11 trên nhánh PR \#6, hồi quy A39 20/11 (mục~\ref{sec:3-5}); Jira: Done (cập nhật 24/11) & Trễ 2--4 ngày; đúng hạn 20/11 của lịch rút gọn; kiểm thử lại trên \texttt{main} ngày 27/11 \\
@@ -175,9 +175,9 @@ I01 & 02/10/2026 & Milestone 1 là buổi trình bày trên lớp thứ Hai 05/1
 I02 & 20/10/2026 & Chưa thành viên nào log work trên Jira từ đầu dự án; tab Time Tracking trống, không có actual effort cho các activity đã làm (A01--A23) & Mục~\ref{sec:3-2}, \ref{sec:3-3}; báo cáo actual effort tại Progress Check 09/11 & Thu giờ hồi tưởng bằng mẫu Time Tracking, mỗi dòng ghi \enquote{ước tính hồi tưởng}, hạn 23/10; từ W9 log work trên Jira khi làm, rà ở họp 15h Chủ nhật; kết quả 26/11: không thu bù giờ hồi tưởng (không ai nhớ), effort thực tế chỉ tính từ worklog Jira đầu tiên (21/10) & R02, R07 \\
 I03 & 22/10/2026 & GitLab của nhóm chạy trên máy cá nhân, các thành viên khác không truy cập được; chưa có repo chung để dựng codebase, review Merge Request, chạy CI và deploy & A24 (găng), A28, A20; stage \texttt{Baseline frozen} & Tạm đến họp 25/10: tài liệu là file \texttt{.md} trên thư mục Drive \texttt{Sprint 6-7}, code dùng git trên máy từng người; CI, deploy, Merge Request dời sang 26--28/10. Họp A23 ngày 25/10 chọn nơi chứa repo và CI; quá 25/10 thì A24 trễ, kéo theo A26 và demo & R11, R15 \\
 I04 & 16/11/2026 & Thầy thông báo trên lớp các nhóm demo và viva trong hai tuần cuối; ngày của nhóm 9 chưa biết & Mốc nộp và demo đến sớm hơn khoảng một tuần so với 07/12; lịch V1.0 không còn ngày dự trữ & TV1 chốt lịch rút gọn P-A, mốc sẵn sàng 29/11 (D1), lập Baseline V2.0; không gửi email hỏi thêm (mục~\ref{sec:3-6}, \ref{sec:3-7}) & R25, R05, R15 \\
-I05 & 19/11/2026 & Giao diện web không vào \texttt{main} đúng hạn: PR \#6 mở từ 12/11 và chỉ merge ngày 26/11, trễ 7 ngày so với hạn 19/11; trước đó \texttt{main} của frontend chỉ có khung & A37, A39, A41, A53 chưa chạy được trên bản \texttt{main}; kiểm thử giao diện chạy trên bản ghép ở máy TV2 & TV4 mở 5 PR giao diện (\#7--\#11) ngày 25/11; PR \#6 và \#11 merge ngày 26/11, đóng issue (mục~\ref{sec:3-3}) & R23, R15 \\
+I05 & 19/11/2026 & Giao diện web không vào \texttt{main} đúng hạn: PR \#6 mở từ 12/11 và chỉ merge ngày 26/11, trễ 7 ngày so với hạn 19/11; trước đó \texttt{main} của frontend chỉ có khung & A37, A39, A41, A53 chưa chạy được trên bản \texttt{main}; kiểm thử giao diện chạy trên bản ghép ở máy TV2 & TV4 mở 5 PR giao diện ngày 25/11; PR \#6 và \#11 merge ngày 26/11, đóng issue (mục~\ref{sec:3-3}) & R23, R15 \\
 I06 & 20/11/2026 & D01: lưu thông báo \texttt{PROMOTED} thất bại làm hủy đăng ký trả 500 và hoàn tác việc chuyển người chờ, trái Q14 & Luồng hủy và tự chuyển người chờ sai khi thông báo lỗi; T-WL-03 không đạt & TV3 sửa bằng PR \#35 (23/11); TV2 kiểm lại T-WL-03 đạt ngày 27/11 trên \texttt{main}, đóng issue (mục~\ref{sec:3-5}) & R17 \\
-I07 & 23/11/2026 & Các PR backend gần nhất (\#28, \#30, \#32--\#35) vào \texttt{main} khi chưa có phê duyệt của thành viên khác, trái quy định review & Bằng chứng chất lượng yếu; backend phụ thuộc một người & TV1 chấp nhận không bật bảo vệ nhánh \texttt{main} (26/11); ghi giới hạn ở mục~\ref{sec:3-5} & R24 \\
+I07 & 23/11/2026 & Các PR backend gần nhất vào \texttt{main} khi chưa có phê duyệt của thành viên khác, trái quy định review & Bằng chứng chất lượng yếu; backend phụ thuộc một người & TV1 chấp nhận không bật bảo vệ nhánh \texttt{main} (26/11); ghi giới hạn ở mục~\ref{sec:3-5} & R24 \\
 I08 & 27/11/2026 & D03: màn check-in mở sẵn tab Quét QR; khi camera không chạy, chuyển tab làm trắng trang và Organizer mất cả nhập mã lẫn xác nhận thủ công & Check-in bằng mã và thủ công không dùng được khi camera lỗi; CP3 bước 9, C2 và U2 trượt ở lượt mặc định & TV2 tìm ra và sửa ở FE PR \#12 (merge 27/11); kiểm lại đạt 13/13 ca chính, đóng issue (mục~\ref{sec:3-5}) & R04, R21 \\
 \end{longtable}
 \endgroup
@@ -240,7 +240,7 @@ Mục này tổng hợp từ \texttt{docs/\allowbreak quality/\allowbreak result
 
 \textbf{Từ 18/11.} TV2 viết bộ 35 test case mang mã T-\ldots{} (\texttt{docs/\allowbreak quality/\allowbreak test-cases.md}), chốt quality plan v1.0 ngày 19/11 (mục~\ref{sec:2-12}) và chạy theo hai mốc: kiểm thử API trước CP3 (18/11) và kiểm thử hồi quy A39 (20/11). Kết quả, log HTTP đã ẩn token và mã check-in, ảnh từng bước nằm ở \texttt{docs/\allowbreak quality/\allowbreak results/}; defect ở \texttt{docs/\allowbreak quality/\allowbreak defects.md}.
 
-\textbf{Bản được kiểm thử.} Backend \texttt{main} tại commit \texttt{a964e19} (đã có PR \#28, \#33) và frontend \texttt{main} ghép với nhánh PR \#6 (\texttt{84c38cb}) trên máy TV2; PR \#6 chưa merge nên đây chưa phải bản \texttt{main} của frontend. Môi trường: Docker Compose, PostgreSQL 16, \texttt{AUTH\_MODE=local}, tài khoản demo và dữ liệu tổng hợp. PR \#34 (22/11, sửa mã lỗi tự duyệt) và PR \#35 (23/11, sửa D01) merge sau các lượt chạy này và được chạy lại ngày 27/11 (xem đoạn kiểm thử lại trên \texttt{main} bên dưới).
+\textbf{Bản được kiểm thử.} Backend \texttt{main} tại commit \texttt{a964e19} và frontend \texttt{main} ghép với nhánh PR \#6 (\texttt{84c38cb}) trên máy TV2; PR \#6 chưa merge nên đây chưa phải bản \texttt{main} của frontend. Môi trường: Docker Compose, PostgreSQL 16, \texttt{AUTH\_MODE=local}, tài khoản demo và dữ liệu tổng hợp. PR \#34 (22/11, sửa mã lỗi tự duyệt) và PR \#35 (23/11, sửa D01) merge sau các lượt chạy này và được chạy lại ngày 27/11 (xem đoạn kiểm thử lại trên \texttt{main} bên dưới).
 
 \begingroup\tblsetup\tblzebra
 \begin{longtable}{L{3.6cm}L{4.2cm}L{5.2cm}}
@@ -282,7 +282,7 @@ Bảng~\ref{tab:test-results} là kết quả các lượt chạy 18 đến 20/1
 
 \textbf{Quan sát ngoài bộ test case} (không tính là không đạt): frontend chưa gọi \texttt{GET /me/notifications} nên chưa có màn hình thông báo trong ứng dụng trong khi Q22 coi đây là Must của MVP; banner check-in trùng hiển thị UUID thay vì tên; form sửa chưa hiện lý do từ chối; backend bỏ qua \texttt{comment} khi duyệt.
 
-\textbf{Review chéo và kiểm thử tự động.} Trong năm PR backend gần nhất được kiểm tra (\#28, \#30, \#32, \#33, \#34), chỉ PR \#28 có nhận xét tự động của Copilot; chưa thấy phê duyệt của thành viên khác (R24). Nhóm không dựng CI: TV1 quyết ngày 28/11 bỏ hạng mục này vì dự án còn nhỏ, chưa phức tạp, nên các lượt chạy trên do TV2 thực hiện bằng script trong Docker trên máy cá nhân, không phải build tự động. TV2 dùng Claude Code và Codex để dựng môi trường, viết script kiểm thử và soạn báo cáo; các lần này đã ghi ở Phụ lục~\ref{app:ai-declaration}.
+\textbf{Review chéo và kiểm thử tự động.} Trong năm PR backend gần nhất được kiểm tra, chỉ một PR có nhận xét tự động của Copilot; chưa thấy phê duyệt của thành viên khác (R24). Nhóm không dựng CI: TV1 quyết ngày 28/11 bỏ hạng mục này vì dự án còn nhỏ, chưa phức tạp, nên các lượt chạy trên do TV2 thực hiện bằng script trong Docker trên máy cá nhân, không phải build tự động. TV2 dùng Claude Code và Codex để dựng môi trường, viết script kiểm thử và soạn báo cáo; các lần này đã ghi ở Phụ lục~\ref{app:ai-declaration}.
 
 \textbf{Kiểm thử lại trên \texttt{main} (27/11).} Sau khi FE PR \#6 và \#11 merge ngày 26/11, TV2 chạy lại trên \texttt{main} của cả hai repo: API 30/30 nhóm (114 request), test Go 606/606, test frontend 5/5. T-WL-03 và T-AUTH-04 đạt nên D01 (PR \#35) và D02 (PR \#34) được đóng. Playwright 13 ca trên Chrome không có camera chỉ đạt 11/13 vì một lỗi mới, D03 (mức cao): màn check-in mở sẵn tab Quét QR, và khi camera không khởi động được thì chuyển sang tab Nhập mã làm trắng cả trang, Organizer mất đường check-in dự phòng. Lỗi nằm ở frontend: đoạn kiểm tra trước khi tắt camera có trong PR \#6 nhưng mất khi nhánh A35 merge vào \texttt{main}. TV2 sửa ở FE PR \#12 (merge 27/11); chạy lại đạt 13/13 và bốn tình huống camera kiểm riêng không còn trắng trang. Form sự kiện (U3) chặn được dữ liệu sai nhưng chỉ báo lỗi bằng toast; nhóm ghi là quan sát. Số commit đã kiểm, kết quả đầy đủ và biên bản UAT nằm ở \texttt{docs/\allowbreak quality/\allowbreak results/\allowbreak main-2026-11-27.md} và \texttt{docs/\allowbreak quality/\allowbreak uat/}.
 
@@ -316,7 +316,7 @@ Baseline V1.0 (25/10) giữ nguyên ở Phụ lục~\ref{app:baselines}. V2.0 l�
   \item \textbf{Change request:} CR-01 (chỉ Organizer điểm danh, PD-03); CR-02 (Organizer xem sự kiện theo đơn vị được gán, Admin xem toàn trường); CR-03 (đăng nhập Google OIDC kèm tài khoản mẫu cho demo). CR-02 và CR-03 là quyết định của nhóm, code được làm trước khi có CR và nhóm không hỏi giảng viên.
   \item \textbf{Activity:} A32 đóng; A33, A34 đóng sau khi có kết quả kiểm thử; A35 gộp vào PR frontend; A20 đóng bằng kiểm chứng QR trên điện thoại hoặc ghi lý do bỏ spike.
   \item \textbf{Rủi ro:} đóng R11; R15 chấm P5, I4; thêm R23--R26; R20 TV1 chấp nhận rủi ro.
-  \item \textbf{Effort:} tổng 394,2 person-hours của V1.0 (364,2 cộng quỹ A38 30h) giữ làm tham chiếu và không điều chỉnh trong V2.0, vì chủ task chưa cung cấp giờ còn lại của từng activity và giờ thực tế chưa được thu đủ (mục~\ref{sec:3-3}); quỹ A38 đã dùng cho change event 16/11 (TV1 xác nhận 23/11), chưa có số giờ. Effort riêng của CR-02, CR-03 không tách được: PR \#23 (CR-02) không có worklog; Google OIDC (CR-03) nằm trong worklog A26 (PR \#4 đến \#7, 5 giờ) cùng việc khác, và đăng nhập demo (PR \#28) không có worklog riêng.
+  \item \textbf{Effort:} tổng 394,2 person-hours của V1.0 (364,2 cộng quỹ A38 30h) giữ làm tham chiếu và không điều chỉnh trong V2.0, vì chủ task chưa cung cấp giờ còn lại của từng activity và giờ thực tế chưa được thu đủ (mục~\ref{sec:3-3}); quỹ A38 đã dùng cho change event 16/11 (TV1 xác nhận 23/11), chưa có số giờ. Effort riêng của CR-02, CR-03 không tách được: phần quản lý đơn vị và người dùng (CR-02) không có worklog; Google OIDC (CR-03) nằm trong worklog A26 cùng việc khác, và đăng nhập demo không có worklog riêng.
 \end{itemize}
 
 \textbf{Vì sao chọn phương án A cho CR-02, CR-03.} CR-02: code đã làm xong trước CR, giữ theo hợp đồng API thì không phải đổi thiết kế; Organizer cùng đơn vị cùng quét check-in và làm thay khi người tạo vắng; sửa về đúng Q20 (phương án B) cần thêm cách giao người trực check-in và Admin theo đơn vị. Nhược điểm là khác nội dung đã thống nhất với client (Q20), nên được ghi là quyết định của nhóm. CR-03: giữ phần Google OIDC đã làm (PR \#7) thay vì bỏ và sửa lại xác thực; demo không phụ thuộc Google nhờ chế độ đăng nhập tài khoản mẫu cục bộ; phương án B khớp Q02, Q10, ASM-06 nhưng phải bỏ phần đã làm. Nhược điểm là vượt phần ``không làm'' đã thống nhất (Q02, Q10) nên phải khai báo.
@@ -354,7 +354,7 @@ Bảng~\ref{tab:lower-plan} là kế hoạch theo Baseline V2.0 (TV1 chốt 23/1
 16--22/11 & A31, A40: viết và chạy test case trên API đã merge (không chờ giao diện) & TV2 & Test case có mã T-\ldots, kết quả đạt hay không đạt \\
 17/11 & Mỗi người báo hiện trạng thật; TV3 gửi hướng dẫn môi trường test cho TV2 & Cả nhóm; TV3 & Có phản hồi của đủ 5 người \\
 17--27/11 & A45: soạn báo cáo cuối & TV1 (TV2 viết phần kiểm thử, chất lượng) & Báo cáo PDF đủ chương 1--5 và phụ lục \\
-19/11 & A28: merge PR frontend \#6 và backend \#28 sau review chéo & TV3, TV4, TV5 & Có approve của người khác tác giả; Docker chạy luồng chính từ \texttt{main} \\
+19/11 & A28: merge PR frontend \#6 và PR đăng nhập demo của backend sau review chéo & TV3, TV4, TV5 & Có approve của người khác tác giả; Docker chạy luồng chính từ \texttt{main} \\
 20/11 & A30: CP3, luồng chính chạy end-to-end & TV2 chủ trì & Kết quả test lưu trong \texttt{docs/\allowbreak quality/\allowbreak results/} \\
 20--25/11 & A42: so sánh kế hoạch và thực tế & TV1 (TV2 phần chất lượng, kiểm thử) & Mục 4.2 có số liệu và giới hạn ghi rõ \\
 22/11 & A20, A24, A33, A34 (hạn): kiểm chứng QR và CSV, cập nhật Jira & TV2, TV3, TV5 & Có kết quả test T-CI, T-RP \\

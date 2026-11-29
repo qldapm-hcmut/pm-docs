@@ -22,7 +22,7 @@ Chương này tổng hợp từ bằng chứng đến 28/11 (kết quả kiểm 
 \bottomrule
 \endlastfoot
 Backend (Go, PostgreSQL) & \texttt{ticket-system-uni-be}, nhánh \texttt{main} & Có trên \texttt{main}; PR \#31 (import, admin CLI, email) hoãn, chưa merge \\
-Frontend (React) & \texttt{ticket-system-uni-fe} & Có trên \texttt{main}: PR \#6 và \#11 merge 26/11, PR \#12 (sửa D03) merge 27/11 \\
+Frontend (React) & \texttt{ticket-system-uni-fe} & Có trên \texttt{main}: giao diện merge 26/11, sửa D03 merge 27/11 \\
 Hướng dẫn chạy, tài khoản mẫu & Phụ lục~\ref{app:repository}; README hai repo & Có; TV2 dựng và chạy trên máy của TV2; PD-05 đã được TV2 kiểm \\
 Kết quả kiểm thử, test case, defect & \texttt{pm-docs/\allowbreak docs/\allowbreak quality/} & Có kết quả CP3 và hồi quy 18--20/11, kiểm thử lại trên \texttt{main} 27/11; UAT nội bộ 24/11 và 27/11 \\
 Hồ sơ quản lý (PBS, PD, ước lượng, rủi ro, change request, log) & \texttt{pm-docs}, Sheet master, Jira & Có; Sheet và báo cáo còn vài chỗ lệch cần đồng bộ \\
@@ -67,7 +67,7 @@ REQ-21 & Hoàn thành & T-EV-06, 07 đạt (thông báo khi đổi thời gian, 
 \end{longtable}
 \endgroup
 
-\textbf{Ngoài baseline.} Quản lý đơn vị và người dùng ở backend (PR \#23) và đăng nhập Google (CR-03) là phạm vi do nhóm tự quyết, không phải yêu cầu đã thống nhất với client; giao diện quản trị đơn vị và người dùng bị bỏ theo quyết định D2 (16/11). PR \#31 hoãn. Hạng mục \textbf{bị loại hoặc đổi} so với V1.0: hosting free-tier thay bằng Docker local kèm video dự phòng (D3).
+\textbf{Ngoài baseline.} Quản lý đơn vị và người dùng ở backend (CR-02) và đăng nhập Google (CR-03) là phạm vi do nhóm tự quyết, không phải yêu cầu đã thống nhất với client; giao diện quản trị đơn vị và người dùng bị bỏ theo quyết định D2 (16/11). PR import sinh viên và email hoãn. Hạng mục \textbf{bị loại hoặc đổi} so với V1.0: hosting free-tier thay bằng Docker local kèm video dự phòng (D3).
 
 Bảng được cập nhật theo kết quả kiểm thử lại ngày 27/11 (mục~\ref{sec:3-5}); TV1 xác nhận kết luận UAT ngày 28/11 (mục~\ref{sec:4-2}).
 
@@ -194,8 +194,8 @@ Phần đóng góp dưới đây tổng hợp từ bằng chứng có sẵn (Jir
   \item \textbf{TV1, quản lý dự án (Nguyễn Đức Nghĩa).} Quản trị và báo cáo: Client Log, lịch, Baseline V1.0 và V2.0, sổ rủi ro, báo cáo; 34 commit và 16 PR đã merge trên \texttt{pm-docs}; 81,5 giờ trên Jira.
   \item \textbf{TV2, kiểm thử (Ngô Thanh Hùng).} Quality plan, 35 test case, kiểm thử và hồi quy 18--20/11, kiểm thử lại trên \texttt{main} 27/11, ghi defect D01 đến D03 và sửa D03 (FE PR \#12), UAT nội bộ (A41), bản nháp kế hoạch bàn giao (A43); 38,0 giờ trên Jira.
   \item \textbf{TV3, Tech Lead, backend (Phan Huy Quang Minh).} Thiết kế cơ sở dữ liệu và hợp đồng API, backend Go (96 commit, 34 PR, 32 đã merge); 57,5 giờ trên Jira.
-  \item \textbf{TV4, frontend (Nguyễn Đắc Nghĩa).} Giao diện web: 10 PR trên \texttt{ticket-system-uni-fe}, trong đó 7 PR đã merge (PR \#1 đến \#5 ngày 02/11, \#7 và \#11 ngày 26/11) và 3 PR đóng vì đã vào \texttt{main} qua \#11; 32,0 giờ trên Jira.
-  \item \textbf{TV5, backend và DevOps (Hà Cao Đức Minh).} PR \#28 (đăng nhập demo, kiểm tra lịch sự kiện, đã merge 15/11), PR \#6 (tích hợp luồng, Docker, mở 12/11, merge 26/11); A20, A24, A33; 24,0 giờ trên Jira.
+  \item \textbf{TV4, frontend (Nguyễn Đắc Nghĩa).} Giao diện web: 10 PR trên \texttt{ticket-system-uni-fe}, trong đó 7 PR đã merge và 3 PR đóng vì đã vào \texttt{main} qua PR \#11; 32,0 giờ trên Jira.
+  \item \textbf{TV5, backend và DevOps (Hà Cao Đức Minh).} đăng nhập demo và kiểm tra lịch sự kiện (merge 15/11), PR tích hợp luồng và Docker (\#6, mở 12/11, merge 26/11); A20, A24, A33; 24,0 giờ trên Jira.
 \end{itemize}
 
 Các reflection dưới đây dùng chung một khung (việc đã làm, làm được, chưa làm được, điều sẽ làm khác) và viết ở ngôi thứ ba.
@@ -283,7 +283,7 @@ Các reflection dưới đây dùng chung một khung (việc đã làm, làm đ
 
 \subsection*{Reflection của TV4 (Nguyễn Đắc Nghĩa)}
 
-\textbf{Việc đã làm.} TV4 chịu trách nhiệm chính về giao diện web: khung frontend (A28), các màn hình đăng nhập, sự kiện, duyệt và đăng ký (phần frontend của A26, A27, A29), màn hình check-in và báo cáo (A35), và đợt làm lại giao diện ngày 25--26/11 (PR \#7 đến \#11). Ở A37, TV4 dựng backend trên máy và kiểm thử 29 ca API mà giao diện dùng. PR \#6 (tích hợp luồng, Docker, nginx) do TV5 làm; D03 trên màn check-in do TV2 tìm ra và sửa ở PR \#12.
+\textbf{Việc đã làm.} TV4 chịu trách nhiệm chính về giao diện web: khung frontend (A28), các màn hình đăng nhập, sự kiện, duyệt và đăng ký (phần frontend của A26, A27, A29), màn hình check-in và báo cáo (A35), và đợt làm lại giao diện ngày 25--26/11. Ở A37, TV4 dựng backend trên máy và kiểm thử 29 ca API mà giao diện dùng. PR \#6 (tích hợp luồng, Docker, nginx) do TV5 làm; D03 trên màn check-in do TV2 tìm ra và sửa ở PR \#12.
 
 \textbf{Làm được.}
 \begin{itemize}
@@ -308,7 +308,7 @@ Các reflection dưới đây dùng chung một khung (việc đã làm, làm đ
 
 \subsection*{Reflection của TV5 (Hà Cao Đức Minh)}
 
-\textbf{Việc đã làm.} TV5 cùng TV2 soạn bộ câu hỏi vòng 2 (A11, Q10 đến Q20) để TV1 gửi thầy, cùng TV3 dựng prototype quét QR trên điện thoại (A20) để kiểm rủi ro R04 trước khi làm check-in, rồi phụ trách phần tích hợp và môi trường chạy demo: đăng nhập demo và Docker cho backend cùng kiểm tra lịch sự kiện và hạn đăng ký ở backend (A24, BE PR \#28), tích hợp các luồng frontend, xuất CSV, Docker và Nginx cho frontend (A33, FE PR \#6). Ngày 29/11, TV5 chạy thử Docker từ bản clone mới của \texttt{main} theo README. Phần check-in ở backend (BE PR \#14, \#15) do TV3 làm; giao diện check-in sau đợt làm lại do TV4 làm (FE PR \#11).
+\textbf{Việc đã làm.} TV5 cùng TV2 soạn bộ câu hỏi vòng 2 (A11, Q10 đến Q20) để TV1 gửi thầy, cùng TV3 dựng prototype quét QR trên điện thoại (A20) để kiểm rủi ro R04 trước khi làm check-in, rồi phụ trách phần tích hợp và môi trường chạy demo: đăng nhập demo và Docker cho backend cùng kiểm tra lịch sự kiện và hạn đăng ký ở backend (A24), tích hợp các luồng frontend, xuất CSV, Docker và Nginx cho frontend (A33, FE PR \#6). Ngày 29/11, TV5 chạy thử Docker từ bản clone mới của \texttt{main} theo README. Phần check-in ở backend do TV3 làm; giao diện check-in sau đợt làm lại do TV4 làm.
 
 \textbf{Làm được.}
 \begin{itemize}
