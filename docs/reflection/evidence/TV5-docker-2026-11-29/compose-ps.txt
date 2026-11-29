@@ -1,0 +1,7 @@
+BE 24e08ce Merge pull request #35 from qldapm-hcmut/fix/waitlist-promotion-notification
+FE ff9ea2d Merge pull request #12 from qldapm-hcmut/fix/checkin-scanner-stop
+SERVICE    STATUS                        PORTS
+api        Up 59 seconds (healthy)       3000/tcp
+postgres   Up About a minute (healthy)   127.0.0.1:5442->5432/tcp
+web        Up 53 seconds (healthy)       0.0.0.0:5184->80/tcp
+worker     Up 59 seconds                 3000/tcp
